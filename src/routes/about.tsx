@@ -1,5 +1,5 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, HeartHandshake, Leaf, ShieldCheck, Sun, Users } from "lucide-react";
+import { createFileRoute } from "@tanstack/react-router";
+import { ArrowRight, Globe2, HeartHandshake, Leaf, Plane, ShieldCheck, Users } from "lucide-react";
 
 import { SiteLayout } from "@/components/SiteLayout";
 import { VisitFormSection } from "@/components/VisitFormSection";
@@ -10,8 +10,8 @@ export const Route = createFileRoute("/about")({
   component: AboutPage,
   head: () =>
     cedarPageMeta(
-      "About Us | Cedar Retreat Nanyuki",
-      "Learn about Cedar Retreat Nanyuki—our philosophy of compassion, dignity, and independence, and how we welcome both residents and their families.",
+      "About Us | Cedar Retreat Nanyuki – Retirement Living",
+      "Learn about Cedar Retreat Nanyuki—a private luxury retirement community beneath Mount Kenya combining nature, hospitality, wellness, and cosmopolitan convenience.",
       "/about",
     ),
 });
@@ -22,12 +22,13 @@ function AboutPage() {
       <section className="page-hero">
         <div className="container">
           <p className="section-kicker section-kicker-light">
-            <span /> About Cedar Retreat
+            <span /> About Cedar Retreat Nanyuki
           </p>
-          <h1>A home built around dignity, warmth, and belonging.</h1>
+          <h1>Retire Well. Live Fully. Beneath Mount Kenya.</h1>
           <p className="page-hero-lead">
-            Set in the calm highland air of Nanyuki, Cedar Retreat exists for older adults who want
-            a peaceful, homelike place to live—and for families seeking a community they can trust.
+            A private luxury retirement community thoughtfully designed for active adults seeking
+            comfort, independence, wellness, and meaningful connections in one of Africa’s most
+            beautiful destinations.
           </p>
         </div>
       </section>
@@ -36,22 +37,22 @@ function AboutPage() {
         <div className="container welcome-grid">
           <div className="welcome-copy">
             <p className="section-kicker">
-              <span /> Our story &amp; approach
+              <span /> Our Philosophy
             </p>
-            <h2 className="section-heading">Not a hospital. A place to truly live.</h2>
+            <h2 className="section-heading">This is not a retirement home.</h2>
             <p className="body-copy">
-              Too often, families looking for retirement living feel forced to choose between
-              staying isolated at home or moving into a clinical environment. Cedar Retreat Nanyuki
-              offers a gentler, more human alternative.
+              It is a place where independence is celebrated, wellbeing is nurtured, and every day
+              offers new opportunities to connect, explore, and enjoy life.
             </p>
             <p className="body-copy">
-              Here, days unfold at a natural pace—with private spaces to rest, shaded verandas to
-              welcome visitors, nourishing meals, and a caring team who know each resident by name
-              and personal history.
+              At Cedar Retreat, retirement is reimagined as a time of freedom, discovery, and
+              personal fulfillment. Residents enjoy the peace and security of a professionally
+              managed community while maintaining the privacy and dignity of their own residence—
+              surrounded by mature gardens, indigenous trees, and beautiful open spaces.
             </p>
-            <Link className="text-link" to="/living">
-              Explore our living options <ArrowRight aria-hidden="true" />
-            </Link>
+            <a className="text-link" href="/living">
+              Explore our cottages &amp; wellness centre <ArrowRight aria-hidden="true" />
+            </a>
           </div>
           <figure className="welcome-figure">
             <img src={cedarPhotos.gardenPatio.src} alt={cedarPhotos.gardenPatio.alt} loading="lazy" />
@@ -60,8 +61,8 @@ function AboutPage() {
                 <Leaf aria-hidden="true" />
               </span>
               <span>
-                <strong>Peaceful grounds in Nanyuki</strong>
-                <small>Designed for unhurried outdoor time</small>
+                <strong>Mature gardens &amp; open spaces</strong>
+                <small>Framed by the backdrop of Mount Kenya</small>
               </span>
             </figcaption>
           </figure>
@@ -73,38 +74,42 @@ function AboutPage() {
           <div className="living-heading-row">
             <div>
               <p className="section-kicker">
-                <span /> Who we serve
+                <span /> Location &amp; Connectivity
               </p>
-              <h2 className="section-heading">Designed for residents and their loved ones.</h2>
+              <h2 className="section-heading">Cosmopolitan Nanyuki &amp; effortless access.</h2>
             </div>
             <p className="body-copy living-intro">
-              Moving into a retirement community is a shared family step. We honour both the
-              resident’s independence and the family’s need for reassurance.
+              Enjoy the tranquility of life beneath Mount Kenya while staying connected to everyday
+              conveniences, an international community, and air travel.
             </p>
           </div>
 
           <div className="two-col-cards">
             <article className="info-card">
               <span className="card-icon">
-                <Sun aria-hidden="true" />
+                <Globe2 aria-hidden="true" />
               </span>
-              <h3>For Prospective Residents</h3>
+              <h3>Vibrant Nanyuki Town</h3>
               <p>
-                Keep your own daily rhythm—wake when you wish, enjoy quiet mornings by the window,
-                garden, read, or share tea with neighbours. You bring your own personality and
-                cherished belongings, and we respect your privacy every day.
+                Cedar Retreat benefits from its location within Nanyuki, one of Kenya’s most
+                attractive and cosmopolitan towns. Residents enjoy access to banking services,
+                shopping centres, pharmacies, restaurants, healthcare facilities, and professional
+                services—all within a short distance—alongside a welcoming international population
+                of expatriates, conservation professionals, business leaders, entrepreneurs, and
+                retirees.
               </p>
             </article>
 
             <article className="info-card">
               <span className="card-icon">
-                <Users aria-hidden="true" />
+                <Plane aria-hidden="true" />
               </span>
-              <h3>For Families &amp; Caregivers</h3>
+              <h3>Connected to Nairobi &amp; the World</h3>
               <p>
-                Gain confidence knowing your parent or relative is safe, well cared for, and never
-                alone. Whether you live in Nanyuki, Nairobi, or abroad, we keep communication open
-                and welcome family visits anytime.
+                Accessibility is a key advantage. Nanyuki Airstrip provides convenient connections
+                to Nairobi and beyond, while international travel is readily accessible through
+                Nairobi’s major airports. Whether welcoming family from overseas or embarking on a
+                new adventure, residents remain effortlessly connected.
               </p>
             </article>
           </div>
@@ -115,12 +120,12 @@ function AboutPage() {
         <div className="container values-layout">
           <div className="values-intro">
             <p className="section-kicker">
-              <span /> Our guiding values
+              <span /> What distinguishes Cedar Retreat
             </p>
-            <h2 className="section-heading">Compassion. Dignity. Independence.</h2>
+            <h2 className="section-heading">A lifestyle, not simply accommodation.</h2>
             <p className="body-copy">
-              Every decision—from how a room is arranged to how a conversation is held—is shaped by
-              these three commitments.
+              Cedar Retreat Nanyuki – Retirement Living is more than a place to live. It is a place
+              to belong, to thrive, and to enjoy one of life’s most rewarding chapters.
             </p>
           </div>
           <div className="values-list">
@@ -129,8 +134,11 @@ function AboutPage() {
                 <HeartHandshake aria-hidden="true" />
               </span>
               <div>
-                <h3>Compassion</h3>
-                <p>Warm, attentive presence that treats every resident like family.</p>
+                <h3>Independence &amp; Privacy</h3>
+                <p>
+                  Professionally managed community peace and security while preserving the privacy
+                  and dignity of your own cottage.
+                </p>
               </div>
               <span className="value-index">01</span>
             </article>
@@ -139,18 +147,24 @@ function AboutPage() {
                 <ShieldCheck aria-hidden="true" />
               </span>
               <div>
-                <h3>Dignity</h3>
-                <p>Honouring privacy, personal preferences, and lifelong stories.</p>
+                <h3>Comprehensive Wellness &amp; Care</h3>
+                <p>
+                  Heated pool, wellness centre, daily nursing support, weekly doctor clinics, and
+                  emergency response partnerships.
+                </p>
               </div>
               <span className="value-index">02</span>
             </article>
             <article className="value-row">
               <span className="value-icon">
-                <Leaf aria-hidden="true" />
+                <Users aria-hidden="true" />
               </span>
               <div>
-                <h3>Independence</h3>
-                <p>Supporting autonomy so later life still feels entirely your own.</p>
+                <h3>Family at the Heart</h3>
+                <p>
+                  Dedicated family guest accommodation, children’s play areas, and outdoor
+                  recreation for multi-generational memories.
+                </p>
               </div>
               <span className="value-index">03</span>
             </article>
@@ -159,8 +173,8 @@ function AboutPage() {
       </section>
 
       <VisitFormSection
-        heading="Come meet us in Nanyuki."
-        description="The best way to know if Cedar Retreat feels right for you or your family member is to walk the grounds and talk with us in person."
+        heading="Experience Cedar Retreat Nanyuki in person."
+        description="Contact us at info@cedarretreat.org or +254 702 868 888 to arrange a private visit."
       />
     </SiteLayout>
   );

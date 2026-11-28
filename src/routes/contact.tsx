@@ -1,5 +1,5 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, Clock, MapPin, MessageCircle, Phone } from "lucide-react";
+import { createFileRoute } from "@tanstack/react-router";
+import { ArrowRight, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 
 import { SiteLayout } from "@/components/SiteLayout";
 import { VisitFormSection } from "@/components/VisitFormSection";
@@ -10,8 +10,8 @@ export const Route = createFileRoute("/contact")({
   component: ContactPage,
   head: () =>
     cedarPageMeta(
-      "Contact & Plan a Visit | Cedar Retreat Nanyuki",
-      "Contact Cedar Retreat Nanyuki by phone or WhatsApp to ask questions or arrange a personal visit for you or your family.",
+      "Contact & Plan a Visit | Cedar Retreat Nanyuki – Retirement Living",
+      "Contact Cedar Retreat Nanyuki at info@cedarretreat.org or +254 702 868 888 to enquire about cottages, wellness services, or to arrange a visit.",
       "/contact",
     ),
 });
@@ -24,10 +24,10 @@ function ContactPage() {
           <p className="section-kicker section-kicker-light">
             <span /> Contact Us
           </p>
-          <h1>We’d love to welcome you to Cedar Retreat.</h1>
+          <h1>We’d love to welcome you beneath Mount Kenya.</h1>
           <p className="page-hero-lead">
-            Whether you are planning ahead for yourself or exploring options for a loved one, reach
-            out by phone or WhatsApp to start a warm, no-pressure conversation.
+            Whether you are planning your own next chapter or exploring Cedar Retreat Nanyuki for a
+            loved one, reach out by email, phone, or WhatsApp to start a conversation.
           </p>
         </div>
       </section>
@@ -37,44 +37,50 @@ function ContactPage() {
           <div className="activities-grid">
             <article className="info-card">
               <span className="card-icon">
-                <Phone aria-hidden="true" />
+                <Mail aria-hidden="true" />
               </span>
-              <h3>Call Us Directly</h3>
-              <p>Speak with our team to ask questions or arrange a personal tour.</p>
-              <a className="text-link" href={`tel:${cedarContact.phoneLink}`}>
-                {cedarContact.phoneNumber} <ArrowRight aria-hidden="true" />
+              <h3>Email Us</h3>
+              <p>Send enquiries about cottages, wellness, family stays, or relocating to Nanyuki.</p>
+              <a className="text-link" href={`mailto:${cedarContact.email}`}>
+                {cedarContact.email} <ArrowRight aria-hidden="true" />
               </a>
             </article>
 
             <article className="info-card">
               <span className="card-icon">
-                <MessageCircle aria-hidden="true" />
+                <Phone aria-hidden="true" />
               </span>
-              <h3>WhatsApp Enquiries</h3>
-              <p>Message us anytime—helpful for families coordinating from Nairobi or abroad.</p>
-              <a
-                className="text-link"
-                href={`https://wa.me/${cedarContact.whatsappLink}`}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Open WhatsApp <ArrowRight aria-hidden="true" />
+              <h3>Call or WhatsApp</h3>
+              <p>Speak directly with our team or message us from Nairobi or abroad.</p>
+              <a className="text-link" href={`tel:${cedarContact.phoneLink}`}>
+                {cedarContact.phoneNumber} <ArrowRight aria-hidden="true" />
               </a>
+              <div style={{ marginTop: "10px" }}>
+                <a
+                  className="text-link"
+                  style={{ marginTop: 0 }}
+                  href={`https://wa.me/${cedarContact.whatsappLink}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <MessageCircle aria-hidden="true" /> Open WhatsApp <ArrowRight aria-hidden="true" />
+                </a>
+              </div>
             </article>
 
             <article className="info-card">
               <span className="card-icon">
                 <MapPin aria-hidden="true" />
               </span>
-              <h3>Location &amp; Visits</h3>
+              <h3>Location &amp; Travel</h3>
               <p>{cedarContact.location}</p>
               <p className="contact-sub">
-                <Clock aria-hidden="true" style={{ display: "inline", width: 14, marginRight: 6 }} />
-                Visits arranged by appointment so we can give your family our full attention.
+                Conveniently connected via Nanyuki Airstrip to Nairobi’s domestic and international
+                airports.
               </p>
-              <Link className="text-link" to="/resources">
-                Read our family guide <ArrowRight aria-hidden="true" />
-              </Link>
+              <a className="text-link" href="/resources">
+                Read our family &amp; travel guide <ArrowRight aria-hidden="true" />
+              </a>
             </article>
           </div>
         </div>

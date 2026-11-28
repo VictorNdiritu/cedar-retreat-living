@@ -1,13 +1,21 @@
 import { useState, type ReactNode } from "react";
-import { Link } from "@tanstack/react-router";
-import { ArrowDown, ArrowRight, CalendarDays, Menu, Phone, X } from "lucide-react";
+import { useRouterState } from "@tanstack/react-router";
+import { ArrowDown, ArrowRight, CalendarDays, Mail, Menu, Phone, X } from "lucide-react";
 
-import cedarRetreatLogo from "@/assets/Cedar_Retreat_Logo-removebg-preview.png";
+import cedarRetreatLogo from "@/assets/cedar-retreat-logo-new.png";
 import { Button } from "@/components/ui/button";
 import { cedarContact, cedarNavigation } from "@/lib/cedar-content";
 
 export function SiteLayout({ children }: { children: ReactNode }) {
   const [menuOpen, setMenuOpen] = useState(false);
+  const pathname = useRouterState({ select: (state) => state.location.pathname });
+
+  function isActive(to: string) {
+    if (to === "/") {
+      return pathname === "/";
+    }
+    return pathname === to || pathname.startsWith(`${to}/`);
+  }
 
   function closeMenu() {
     setMenuOpen(false);
@@ -17,28 +25,32 @@ export function SiteLayout({ children }: { children: ReactNode }) {
     <div className="site-shell" id="top">
       <header className="site-header">
         <div className="container nav-inner">
-          <Link className="brand-link" to="/" aria-label="Cedar Retreat Nanyuki home">
-            <img className="brand-logo" src={cedarRetreatLogo} alt="Cedar Retreat Nanyuki" />
-          </Link>
+          <a className="brand-link" href="/" aria-label="Cedar Retreat Nanyuki home">
+            <img
+              className="brand-logo"
+              src={cedarRetreatLogo}
+              alt="Cedar Retreat Nanyuki"
+            />
+          </a>
 
           <nav className="desktop-nav" aria-label="Main navigation">
             {cedarNavigation.map((item) => (
-              <Link
+              <a
                 key={item.to}
-                to={item.to}
-                activeOptions={{ exact: item.to === "/" }}
-                activeProps={{ className: "nav-link-active" }}
+                href={item.to}
+                className={isActive(item.to) ? "nav-link-active" : undefined}
+                aria-current={isActive(item.to) ? "page" : undefined}
               >
                 {item.label}
-              </Link>
+              </a>
             ))}
           </nav>
 
           <Button asChild variant="default" className="nav-visit">
-            <Link to="/contact">
+            <a href="/contact">
               <CalendarDays aria-hidden="true" />
               Plan a visit
-            </Link>
+            </a>
           </Button>
 
           <details
@@ -51,19 +63,19 @@ export function SiteLayout({ children }: { children: ReactNode }) {
             </summary>
             <nav className="mobile-nav" aria-label="Mobile navigation">
               {cedarNavigation.map((item) => (
-                <Link
+                <a
                   key={item.to}
-                  to={item.to}
-                  activeOptions={{ exact: item.to === "/" }}
-                  activeProps={{ className: "nav-link-active" }}
+                  href={item.to}
+                  className={isActive(item.to) ? "nav-link-active" : undefined}
+                  aria-current={isActive(item.to) ? "page" : undefined}
                   onClick={closeMenu}
                 >
                   {item.label}
-                </Link>
+                </a>
               ))}
-              <Link className="mobile-nav-cta" to="/contact" onClick={closeMenu}>
+              <a className="mobile-nav-cta" href="/contact" onClick={closeMenu}>
                 Plan a visit <ArrowRight aria-hidden="true" />
-              </Link>
+              </a>
             </nav>
           </details>
         </div>
@@ -74,12 +86,13 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       <footer className="site-footer">
         <div className="container footer-grid">
           <div className="footer-brand-col">
-            <Link className="footer-brand" to="/" aria-label="Back to Cedar Retreat home">
+            <a className="footer-brand" href="/" aria-label="Back to Cedar Retreat home">
               <img src={cedarRetreatLogo} alt="Cedar Retreat Nanyuki" loading="lazy" />
-            </Link>
-            <p className="footer-tagline">Compassion. Dignity. Independence</p>
+            </a>
+            <p className="footer-tagline">Retire Well. Live Fully. Beneath Mount Kenya.</p>
             <span className="footer-sub">
-              Thoughtful retirement living for older adults and peace of mind for families in Nanyuki, Kenya.
+              A private luxury retirement community in Nanyuki, Kenya—where independence, wellness,
+              hospitality, and family connection come together.
             </span>
           </div>
 
@@ -88,23 +101,28 @@ export function SiteLayout({ children }: { children: ReactNode }) {
             <ul>
               {cedarNavigation.map((item) => (
                 <li key={item.to}>
-                  <Link to={item.to}>{item.label}</Link>
+                  <a href={item.to}>{item.label}</a>
                 </li>
               ))}
             </ul>
           </div>
 
           <div className="footer-links-col">
-            <h4>For Families</h4>
+            <h4>Contact &amp; Resources</h4>
             <ul>
               <li>
-                <Link to="/resources">Family Guide &amp; FAQs</Link>
+                <a href="/resources">Wellness &amp; Family Guide</a>
               </li>
               <li>
-                <Link to="/living">Independent &amp; Supported Living</Link>
+                <a href="/living">Cottages &amp; Guest Suites</a>
               </li>
               <li>
-                <Link to="/media">Photos &amp; Video Tours</Link>
+                <a href="/media">Photos &amp; Video Tours</a>
+              </li>
+              <li>
+                <a href={`mailto:${cedarContact.email}`}>
+                  <Mail aria-hidden="true" /> {cedarContact.email}
+                </a>
               </li>
               <li>
                 <a href={`tel:${cedarContact.phoneLink}`}>
@@ -112,16 +130,19 @@ export function SiteLayout({ children }: { children: ReactNode }) {
                 </a>
               </li>
               <li>
-                <Link to="/contact" className="footer-cta-link">
+                <a href="/contact" className="footer-cta-link">
                   Arrange a visit <ArrowRight aria-hidden="true" />
-                </Link>
+                </a>
               </li>
             </ul>
           </div>
         </div>
 
         <div className="container footer-bottom">
-          <span>© {new Date().getFullYear()} Cedar Retreat Nanyuki. All rights reserved.</span>
+          <span>
+            © {new Date().getFullYear()} Cedar Retreat Nanyuki – Retirement Living. All rights
+            reserved.
+          </span>
           <a href="#top">
             Back to top <ArrowDown aria-hidden="true" />
           </a>

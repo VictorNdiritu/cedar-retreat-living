@@ -1,13 +1,11 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute } from "@tanstack/react-router";
 import {
-  ArrowDown,
   ArrowRight,
   HeartHandshake,
   Home,
-  Leaf,
   MapPin,
   ShieldCheck,
-  Sun,
+  Sparkles,
   Users,
 } from "lucide-react";
 
@@ -21,8 +19,8 @@ export const Route = createFileRoute("/")({
   component: HomePage,
   head: () =>
     cedarPageMeta(
-      "Cedar Retreat Nanyuki | Retirement Living",
-      "Discover Cedar Retreat Nanyuki, a peaceful retirement living community in Kenya guided by compassion, dignity, and independence for residents and peace of mind for families.",
+      "Cedar Retreat Nanyuki – Retirement Living | Retire Well. Live Fully.",
+      "Welcome to Cedar Retreat Nanyuki, a private luxury retirement community beneath Mount Kenya designed for active adults seeking comfort, independence, wellness, and meaningful connections.",
       "/",
     ),
 });
@@ -33,79 +31,82 @@ function HomePage() {
   return (
     <SiteLayout>
       <section className="hero-section" id="home" aria-labelledby="hero-title">
-        <img
-          className="hero-photo"
-          src={cedarPhotos.hero.src}
-          alt={cedarPhotos.hero.alt}
-          fetchPriority="high"
-        />
-        <div className="hero-shade" aria-hidden="true" />
-        <div className="container hero-content">
-          <p className="hero-location">
-            <MapPin aria-hidden="true" /> Nanyuki, Kenya
-          </p>
-          <p className="hero-tagline">Compassion. Dignity. Independence</p>
-          <h1 id="hero-title">
-            Cedar Retreat <span>Nanyuki</span>
-          </h1>
-          <p className="hero-description">
-            A welcoming retirement community in Nanyuki where older adults keep their independence,
-            and families find genuine peace of mind.
-          </p>
-          <div className="hero-actions">
-            <Button asChild variant="accent" size="lg" className="hero-cta">
-              <Link to="/contact">
-                Plan a visit <ArrowRight aria-hidden="true" />
-              </Link>
-            </Button>
-            <Link className="hero-secondary" to="/living">
-              Explore living options <ArrowRight aria-hidden="true" />
-            </Link>
+        <div className="hero-split">
+          <div className="hero-content">
+            <p className="hero-location">
+              <MapPin aria-hidden="true" /> Nanyuki, Kenya — Beneath Mount Kenya
+            </p>
+            <p className="hero-tagline">Retire Well. Live Fully. Beneath Mount Kenya.</p>
+            <h1 id="hero-title">
+              Cedar Retreat <span>Nanyuki</span>
+            </h1>
+            <p className="hero-description">
+              A private luxury retirement community thoughtfully designed for active adults seeking
+              comfort, independence, wellness, and meaningful connections in one of Africa’s most
+              beautiful destinations.
+            </p>
+            <div className="hero-actions">
+              <Button asChild variant="accent" size="lg" className="hero-cta">
+                <a href="/contact">
+                  Plan a visit <ArrowRight aria-hidden="true" />
+                </a>
+              </Button>
+              <a className="hero-secondary" href="/living">
+                Explore cottages &amp; wellness <ArrowRight aria-hidden="true" />
+              </a>
+            </div>
+          </div>
+
+          <div className="hero-media">
+            <img
+              className="hero-photo"
+              src={cedarPhotos.hero.src}
+              alt={cedarPhotos.hero.alt}
+              fetchPriority="high"
+            />
           </div>
         </div>
-        <a className="hero-scroll" href="#welcome" aria-label="Scroll to learn about Cedar Retreat">
-          <span>Discover Cedar Retreat</span>
-          <ArrowDown aria-hidden="true" />
-        </a>
       </section>
 
       <section className="welcome-section section-space" id="welcome" aria-labelledby="welcome-title">
         <div className="container welcome-grid">
           <div className="welcome-copy">
             <p className="section-kicker">
-              <span /> For residents &amp; families
+              <span /> Cedar Retreat Nanyuki – Retirement Living
             </p>
             <h2 className="section-heading" id="welcome-title">
-              A place to feel at home—and still be yourself.
+              This is not a retirement home. It is a place to thrive.
             </h2>
             <p className="body-copy">
-              Choosing a retirement home—whether for yourself or for a parent you love—is one of
-              the most meaningful decisions a family can make. At Cedar Retreat Nanyuki, later life
-              is built around familiar rituals, unhurried gardens, warm companionship, and the
-              freedom to live at your own pace.
+              Set within the tranquil landscapes of Nanyuki and framed by the magnificent backdrop
+              of Mount Kenya, Cedar Retreat offers a unique lifestyle where nature, hospitality,
+              wellness, and community come together to create an enriching and fulfilling retirement
+              experience.
             </p>
             <p className="body-copy">
-              We are a residential community, not an institution: a place where residents enjoy
-              privacy and independence alongside dependable daily support whenever it is needed.
+              At Cedar Retreat, retirement is reimagined as a time of freedom, discovery, and
+              personal fulfillment. Residents enjoy the peace and security of a professionally
+              managed community while maintaining the privacy and dignity of their own residence,
+              surrounded by mature gardens, indigenous trees, and open spaces.
             </p>
             <div className="inline-links">
-              <Link className="text-link" to="/about">
-                Read our story &amp; approach <ArrowRight aria-hidden="true" />
-              </Link>
-              <Link className="text-link" to="/resources">
-                Guide for families <ArrowRight aria-hidden="true" />
-              </Link>
+              <a className="text-link" href="/about">
+                Discover our lifestyle &amp; Nanyuki <ArrowRight aria-hidden="true" />
+              </a>
+              <a className="text-link" href="/resources">
+                Wellness &amp; family guide <ArrowRight aria-hidden="true" />
+              </a>
             </div>
           </div>
           <figure className="welcome-figure">
             <img src={cedarPhotos.veranda.src} alt={cedarPhotos.veranda.alt} loading="lazy" />
             <figcaption>
               <span className="figure-mark">
-                <Leaf aria-hidden="true" />
+                <Sparkles aria-hidden="true" />
               </span>
               <span>
-                <strong>Calm, unhurried living</strong>
-                <small>Shaded verandas &amp; gardens in Nanyuki</small>
+                <strong>Freedom, discovery &amp; nature</strong>
+                <small>Mature gardens &amp; shaded verandas beneath Mount Kenya</small>
               </span>
             </figcaption>
           </figure>
@@ -117,53 +118,53 @@ function HomePage() {
           <div className="living-heading-row">
             <div>
               <p className="section-kicker">
-                <span /> Living at Cedar
+                <span /> Designed for Living Well
               </p>
               <h2 className="section-heading" id="living-title">
-                Independence with reassurance built in.
+                Residences, wellness, and family at the heart.
               </h2>
             </div>
             <p className="body-copy living-intro">
-              Every resident brings their own story, preferences, and rhythm. Our spaces and daily
-              support adapt gently around the person—not the other way around.
+              What truly distinguishes Cedar Retreat is its commitment to creating a vibrant
+              lifestyle rather than simply providing accommodation.
             </p>
           </div>
           <div className="living-rhythm">
             <article className="rhythm-item">
               <span className="rhythm-number">01</span>
               <Home aria-hidden="true" />
-              <h3>Independent living</h3>
+              <h3>Private Cottages</h3>
               <p>
-                Comfortable private rooms, bright sitting areas, and garden verandas where you set
-                your own daily routine.
+                Single Ensuite Cottages, One-Bedroom Cottages, and Signature Rondavel Cottages
+                blending seamlessly into the natural surroundings with modern comforts.
               </p>
             </article>
             <article className="rhythm-item">
               <span className="rhythm-number">02</span>
               <ShieldCheck aria-hidden="true" />
-              <h3>Thoughtful daily support</h3>
+              <h3>Wellness &amp; Healthcare</h3>
               <p>
-                Respectful assistance with meals, housekeeping, and everyday wellbeing—available
-                with warmth and discretion.
+                Heated swimming pool, physiotherapy, fitness programmes, daily nursing support,
+                weekly doctor clinics, and emergency response arrangements.
               </p>
             </article>
             <article className="rhythm-item">
               <span className="rhythm-number">03</span>
               <Users aria-hidden="true" />
-              <h3>Connected with family</h3>
+              <h3>Family &amp; Adventure</h3>
               <p>
-                Welcoming spaces for relatives to visit, share tea outdoors, and stay closely
-                involved in their loved one’s life.
+                Dedicated family guest accommodation, children’s play areas, and excursions to Ol
+                Pejeta, Lewa, Ngare Ndare Forest, and Mount Kenya National Park.
               </p>
             </article>
           </div>
           <div className="section-action-row">
-            <Link className="text-link" to="/living">
-              See rooms &amp; living options <ArrowRight aria-hidden="true" />
-            </Link>
-            <Link className="text-link" to="/activities">
-              Explore daily life &amp; activities <ArrowRight aria-hidden="true" />
-            </Link>
+            <a className="text-link" href="/living">
+              View all cottage options &amp; amenities <ArrowRight aria-hidden="true" />
+            </a>
+            <a className="text-link" href="/activities">
+              Explore wellness &amp; excursions <ArrowRight aria-hidden="true" />
+            </a>
           </div>
         </div>
       </section>
@@ -172,14 +173,16 @@ function HomePage() {
         <div className="container values-layout">
           <div className="values-intro">
             <p className="section-kicker">
-              <span /> The Cedar promise
+              <span /> A place to belong
             </p>
             <h2 className="section-heading" id="values-title">
-              Three words. One way of seeing people.
+              Comfort, security, friendship, and purpose.
             </h2>
             <p className="body-copy">
-              These are more than words beneath our name. They are the principles residents and
-              families feel in every conversation, every meal, and every quiet afternoon.
+              Whether enjoying a quiet morning walk through the gardens, sharing stories with
+              friends over lunch, spending time with visiting grandchildren, relaxing by the heated
+              pool, or embarking on a wildlife excursion, every day offers the opportunity to live
+              fully and age gracefully.
             </p>
           </div>
           <div className="values-list">
@@ -188,28 +191,37 @@ function HomePage() {
                 <HeartHandshake aria-hidden="true" />
               </span>
               <div>
-                <h3>Compassion</h3>
-                <p>Listen with warmth. Meet each resident and family member with genuine care.</p>
+                <h3>Cosmopolitan Nanyuki</h3>
+                <p>
+                  Close to banking, shopping centres, pharmacies, restaurants, and a welcoming
+                  international community, with Nanyuki Airstrip connecting to Nairobi and beyond.
+                </p>
               </div>
               <span className="value-index">01</span>
             </article>
             <article className="value-row">
               <span className="value-icon">
-                <Sun aria-hidden="true" />
+                <ShieldCheck aria-hidden="true" />
               </span>
               <div>
-                <h3>Dignity</h3>
-                <p>Respect each person’s voice, privacy, cultural traditions, and life story.</p>
+                <h3>Healthcare Peace of Mind</h3>
+                <p>
+                  On-site nursing support, regular wellness assessments, weekly doctor clinics, and
+                  coordinated access to Nanyuki healthcare facilities.
+                </p>
               </div>
               <span className="value-index">02</span>
             </article>
             <article className="value-row">
               <span className="value-icon">
-                <Leaf aria-hidden="true" />
+                <Users aria-hidden="true" />
               </span>
               <div>
-                <h3>Independence</h3>
-                <p>Make room for personal choices, hobbies, and a life that remains your own.</p>
+                <h3>Multi-Generational Family Life</h3>
+                <p>
+                  Dedicated guest accommodation, family gathering spaces, and children’s play areas
+                  so visiting children and grandchildren feel right at home.
+                </p>
               </div>
               <span className="value-index">03</span>
             </article>
@@ -229,8 +241,7 @@ function HomePage() {
               </h2>
             </div>
             <p className="body-copy living-intro">
-              Real spaces designed for light, calm, and comfort—browse our photo gallery and video
-              walkthroughs.
+              Explore our photo gallery and video walkthroughs of Cedar Retreat Nanyuki.
             </p>
           </div>
           <div className="media-preview-grid">
@@ -242,9 +253,9 @@ function HomePage() {
             ))}
           </div>
           <div className="section-action-row">
-            <Link className="text-link" to="/media">
+            <a className="text-link" href="/media">
               View all photos &amp; videos <ArrowRight aria-hidden="true" />
-            </Link>
+            </a>
           </div>
         </div>
       </section>

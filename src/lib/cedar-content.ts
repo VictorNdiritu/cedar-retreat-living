@@ -83,36 +83,42 @@ export const cedarNavigation = [
 ] as const;
 
 export const cedarContact = {
+  email: "info@cedarretreat.org",
   phoneNumber: "+254 702 868 888",
   phoneLink: "+254702868888",
   whatsappLink: "254702868888",
-  location: "Nanyuki, Kenya",
+  location: "Nanyuki, Kenya — Beneath Mount Kenya",
 } as const;
 
 export const cedarFaqs = [
   {
-    question: "Who is Cedar Retreat Nanyuki designed for?",
+    question: "What accommodation options are available at Cedar Retreat Nanyuki?",
     answer:
-      "Cedar Retreat Nanyuki welcomes older adults seeking a peaceful, homelike place to live—whether they are fully independent and looking for community, or would appreciate thoughtful daily support in a calm setting.",
+      "Cedar Retreat offers thoughtfully designed private residences including Single Ensuite Cottages, One-Bedroom Cottages, and Signature Rondavel Cottages—each blending into mature gardens and indigenous trees while providing modern comforts and personalized services.",
   },
   {
-    question: "Can residents keep their own daily routine and personal belongings?",
+    question: "What wellness and healthcare services are available on site?",
     answer:
-      "Yes. We believe retirement living should still feel entirely like your own life. Residents are encouraged to bring cherished personal touches, keep their preferred waking and dining rhythms, and enjoy quiet time or company as they choose.",
+      "Residents enjoy a heated swimming pool for relaxation, hydrotherapy, and low-impact exercise, alongside a comprehensive wellness centre offering physiotherapy, fitness programmes, mobility support, massage therapy, health education, and preventative wellness. Regular wellness assessments, daily nursing support, weekly doctor clinics, and emergency response arrangements provide complete peace of mind.",
   },
   {
-    question: "How does Cedar Retreat support families who live nearby or abroad?",
+    question: "Can family and grandchildren visit and stay within the community?",
     answer:
-      "Families are always welcome to visit, share tea on the veranda, or call us directly. For relatives living further away, we prioritise clear, warm communication so you always feel connected to your loved one's wellbeing.",
+      "Yes. Family remains at the heart of life at Cedar Retreat. Dedicated family guest accommodation allows children, grandchildren, relatives, and friends to stay comfortably within the community, supported by children's play areas, family gathering spaces, and outdoor recreation facilities.",
   },
   {
-    question: "What makes Cedar Retreat different from a clinical facility?",
+    question: "What is there to do in and around Nanyuki?",
     answer:
-      "Cedar Retreat is a residential home and community, not a hospital. Our spaces—from shaded garden verandas to bright sitting rooms and private bedrooms—are designed for comfort, dignity, and everyday belonging.",
+      "Residents enjoy easy access to golf courses, social clubs, nature trails, and equestrian facilities, plus excursions to Ol Pejeta Conservancy, Lewa Wildlife Conservancy, Solio Ranch, Ngare Ndare Forest, Mount Kenya National Park, and Samburu National Reserve. Nanyuki town also offers banking, shopping centres, pharmacies, restaurants, and healthcare.",
   },
   {
-    question: "How can we arrange a visit or ask about availability?",
+    question: "How accessible is Cedar Retreat for international residents and visiting family?",
     answer:
-      "You can call us directly on +254 702 868 888 or use the Plan a Visit form on our Contact page to message us via WhatsApp. We will happily arrange a personal tour for you and your family.",
+      "Nanyuki Airstrip provides convenient flights to Nairobi and beyond, with international travel readily accessible through Nairobi's major airports. Nanyuki itself is home to a vibrant international community of expatriates, conservation professionals, entrepreneurs, and retirees.",
+  },
+  {
+    question: "How can we arrange a visit or request more information?",
+    answer:
+      "You can email us at info@cedarretreat.org, call +254 702 868 888, or use the Plan a Visit form on our Contact page to message us via WhatsApp.",
   },
 ] as const;

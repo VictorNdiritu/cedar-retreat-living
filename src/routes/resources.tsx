@@ -1,5 +1,5 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, CalendarCheck, Compass, Phone } from "lucide-react";
+import { createFileRoute } from "@tanstack/react-router";
+import { ArrowRight, CalendarCheck, Compass, Mail, Phone } from "lucide-react";
 
 import { SiteLayout } from "@/components/SiteLayout";
 import { VisitFormSection } from "@/components/VisitFormSection";
@@ -17,7 +17,7 @@ export const Route = createFileRoute("/resources")({
   head: () =>
     cedarPageMeta(
       "Resources & Family Guide | Cedar Retreat Nanyuki",
-      "Helpful guidance, step-by-step visit planning, and frequently asked questions for prospective residents and families considering Cedar Retreat Nanyuki.",
+      "Information on wellness, daily nursing, weekly doctor clinics, Nanyuki Airstrip travel, family guest accommodation, and FAQs for Cedar Retreat Nanyuki.",
       "/resources",
     ),
 });
@@ -26,27 +26,27 @@ function ResourcesPage() {
   const steps = [
     {
       step: "01",
-      title: "Start with a conversation",
+      title: "Connect with our team",
       description:
-        "Call us on +254 702 868 888 or send a WhatsApp enquiry. Share what matters most to you or your family member.",
+        "Email info@cedarretreat.org, call +254 702 868 888, or message us on WhatsApp to discuss your lifestyle goals or family needs.",
     },
     {
       step: "02",
-      title: "Visit Cedar Retreat in Nanyuki",
+      title: "Visit Nanyuki & tour the cottages",
       description:
-        "Walk the gardens, view the rooms and verandas, and experience the calm pace of the community firsthand.",
+        "Fly via Nanyuki Airstrip or drive up from Nairobi to walk the mature gardens, view our cottages, and see the heated pool and wellness centre.",
     },
     {
       step: "03",
-      title: "Discuss personal preferences & support",
+      title: "Choose your ideal residence",
       description:
-        "Together, we talk through daily routines, dining preferences, and any day-to-day support that would be helpful.",
+        "Select from Single Ensuite Cottages, One-Bedroom Cottages, or Signature Rondavel Cottages, and review personalized wellness and nursing support.",
     },
     {
       step: "04",
-      title: "Settle in at a gentle pace",
+      title: "Move in & welcome family",
       description:
-        "Bring favourite personal belongings so the space feels like home from day one, with ongoing family communication.",
+        "Settle into a vibrant international community beneath Mount Kenya—knowing dedicated guest suites are ready whenever family visits.",
     },
   ];
 
@@ -57,10 +57,10 @@ function ResourcesPage() {
           <p className="section-kicker section-kicker-light">
             <span /> Resources &amp; Family Guide
           </p>
-          <h1>Helpful answers for residents and families.</h1>
+          <h1>Everything residents and families need to plan with confidence.</h1>
           <p className="page-hero-lead">
-            Considering a move—for yourself or a loved one—brings thoughtful questions. Here is a
-            clear guide to what to expect and how to begin.
+            From healthcare support and Nanyuki Airstrip connections to cottage options and family
+            guest stays, find clear answers below.
           </p>
         </div>
       </section>
@@ -70,13 +70,13 @@ function ResourcesPage() {
           <div className="living-heading-row">
             <div>
               <p className="section-kicker">
-                <span /> Step-by-step guide
+                <span /> Getting Started
               </p>
-              <h2 className="section-heading">How families get started with Cedar Retreat.</h2>
+              <h2 className="section-heading">How to join the Cedar Retreat community.</h2>
             </div>
             <p className="body-copy living-intro">
-              There is no rush and no pressure. We take the time to listen and help you decide what
-              feels right.
+              Whether you are relocating from within Kenya or retiring from overseas, our team makes
+              every step seamless.
             </p>
           </div>
 
@@ -98,21 +98,24 @@ function ResourcesPage() {
             <p className="section-kicker">
               <span /> Frequently asked questions
             </p>
-            <h2 className="section-heading">Questions families often ask us.</h2>
+            <h2 className="section-heading">Questions residents and families ask us.</h2>
             <p className="body-copy" style={{ marginTop: "18px" }}>
-              Don’t see your question here? Call us directly or send a message on WhatsApp—we are
-              always glad to talk things through.
+              Need more details on cottages, healthcare partnerships, or visiting Nanyuki? Reach out
+              directly by email, phone, or WhatsApp.
             </p>
             <div className="resource-quick-links">
+              <a className="text-link" href={`mailto:${cedarContact.email}`}>
+                <Mail aria-hidden="true" /> {cedarContact.email}
+              </a>
               <a className="text-link" href={`tel:${cedarContact.phoneLink}`}>
                 <Phone aria-hidden="true" /> Call {cedarContact.phoneNumber}
               </a>
-              <Link className="text-link" to="/living">
-                <Compass aria-hidden="true" /> View living options <ArrowRight aria-hidden="true" />
-              </Link>
-              <Link className="text-link" to="/contact">
+              <a className="text-link" href="/living">
+                <Compass aria-hidden="true" /> View cottages &amp; wellness <ArrowRight aria-hidden="true" />
+              </a>
+              <a className="text-link" href="/contact">
                 <CalendarCheck aria-hidden="true" /> Arrange a visit <ArrowRight aria-hidden="true" />
-              </Link>
+              </a>
             </div>
           </div>
 
@@ -131,7 +134,7 @@ function ResourcesPage() {
 
       <VisitFormSection
         heading="Have a specific question for our team?"
-        description="Send us a note below or call us directly. We’re happy to answer questions about rooms, support, or arranging a family visit."
+        description="Email info@cedarretreat.org, call +254 702 868 888, or send a WhatsApp enquiry below."
       />
     </SiteLayout>
   );

@@ -78,8 +78,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
+      { name: "robots", content: "index, follow" },
       { property: "og:type", content: "website" },
-      { property: "og:site_name", content: "Cedar Retreat Nanyuki" },
+      { property: "og:locale", content: "en_US" },
+      { property: "og:site_name", content: "Cedar Retreat Nanyuki – Retirement Living" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
@@ -94,6 +96,28 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         href: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap",
       },
       { rel: "icon", href: "/favicon.png", type: "image/png" },
+      { rel: "apple-touch-icon", href: "/favicon.png" },
+    ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          name: "Cedar Retreat Nanyuki – Retirement Living",
+          description:
+            "A private luxury retirement community in Nanyuki, beneath Mount Kenya, designed for active adults seeking comfort, independence, wellness, and meaningful connections.",
+          url: "https://cedarretreat.org",
+          email: "info@cedarretreat.org",
+          telephone: "+254702868888",
+          address: {
+            "@type": "PostalAddress",
+            addressLocality: "Nanyuki",
+            addressRegion: "Laikipia",
+            addressCountry: "KE",
+          },
+        }),
+      },
     ],
   }),
   shellComponent: RootShell,
@@ -106,6 +130,12 @@ function RootShell({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
       <head>
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P9FCPHZ3" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag('js', new Date());`,
+          }}
+        />
         <HeadContent />
       </head>
       <body>

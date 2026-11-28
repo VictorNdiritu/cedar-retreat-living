@@ -1,4 +1,4 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute } from "@tanstack/react-router";
 import { ArrowRight, Film, ImageIcon } from "lucide-react";
 
 import { SiteLayout } from "@/components/SiteLayout";
@@ -10,8 +10,8 @@ export const Route = createFileRoute("/media")({
   component: MediaPage,
   head: () =>
     cedarPageMeta(
-      "Photos & Videos | Cedar Retreat Nanyuki",
-      "View real photos and video walkthroughs of Cedar Retreat Nanyuki—our rooms, verandas, bathrooms, and garden spaces.",
+      "Photos & Videos | Cedar Retreat Nanyuki – Retirement Living",
+      "View real photos and video walkthroughs of Cedar Retreat Nanyuki—our cottages, verandas, bathrooms, and tranquil gardens beneath Mount Kenya.",
       "/media",
     ),
 });
@@ -26,8 +26,8 @@ function MediaPage() {
           </p>
           <h1>See Cedar Retreat Nanyuki for yourself.</h1>
           <p className="page-hero-lead">
-            Explore real video walkthroughs and photographs of our rooms, verandas, and peaceful
-            garden setting in Nanyuki.
+            Explore video walkthroughs and photographs of our cottages, verandas, and mature
+            gardens beneath Mount Kenya.
           </p>
         </div>
       </section>
@@ -44,8 +44,8 @@ function MediaPage() {
               </h2>
             </div>
             <p className="body-copy living-intro">
-              Especially helpful for family members living abroad or outside Nanyuki who want to
-              get a true feel for the retreat before visiting.
+              Ideal for prospective residents and families in Nairobi or overseas who want a true
+              feel for Cedar Retreat before visiting.
             </p>
           </div>
 
@@ -77,7 +77,7 @@ function MediaPage() {
                 <span /> <ImageIcon aria-hidden="true" /> Photo gallery
               </p>
               <h2 className="section-heading" id="photos-title">
-                Rooms, verandas, and quiet corners.
+                Residences, verandas, and garden spaces.
               </h2>
             </div>
             <p className="body-copy living-intro">
@@ -95,19 +95,19 @@ function MediaPage() {
           </div>
 
           <div className="section-action-row">
-            <Link className="text-link" to="/living">
-              Read about our living options <ArrowRight aria-hidden="true" />
-            </Link>
-            <Link className="text-link" to="/contact">
+            <a className="text-link" href="/living">
+              Explore cottages &amp; wellness <ArrowRight aria-hidden="true" />
+            </a>
+            <a className="text-link" href="/contact">
               Schedule an in-person tour <ArrowRight aria-hidden="true" />
-            </Link>
+            </a>
           </div>
         </div>
       </section>
 
       <VisitFormSection
         heading="Ready to visit in person?"
-        description="Photos and videos are a wonderful start—and nothing compares to feeling the calm of Nanyuki for yourself."
+        description="Email info@cedarretreat.org or arrange a personal tour beneath Mount Kenya."
       />
     </SiteLayout>
   );

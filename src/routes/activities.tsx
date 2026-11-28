@@ -1,5 +1,5 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, BookOpen, Coffee, Leaf, Sparkles, Sun, Users } from "lucide-react";
+import { createFileRoute } from "@tanstack/react-router";
+import { ArrowRight, Compass, Dumbbell, Leaf, Mountain, Sparkles, Users } from "lucide-react";
 
 import { SiteLayout } from "@/components/SiteLayout";
 import { VisitFormSection } from "@/components/VisitFormSection";
@@ -10,49 +10,49 @@ export const Route = createFileRoute("/activities")({
   component: ActivitiesPage,
   head: () =>
     cedarPageMeta(
-      "Activities & Daily Life | Cedar Retreat Nanyuki",
-      "Discover everyday life at Cedar Retreat Nanyuki—from morning tea and garden walks to family visits, quiet reading, and community gatherings.",
+      "Activities, Wellness & Excursions | Cedar Retreat Nanyuki",
+      "Explore fitness programmes, hydrotherapy, social clubs, multi-generational family facilities, and wildlife excursions around Nanyuki and Mount Kenya.",
       "/activities",
     ),
 });
 
 function ActivitiesPage() {
-  const rhythms = [
+  const lifestyle = [
     {
-      icon: Coffee,
-      title: "Morning Tea & Unhurried Starts",
+      icon: Dumbbell,
+      title: "Heated Pool & Fitness Programmes",
       description:
-        "Begin the day at your own pace with fresh tea on the shaded veranda, crisp Nanyuki air, and relaxed morning conversation.",
-    },
-    {
-      icon: Leaf,
-      title: "Garden Walks & Birdwatching",
-      description:
-        "Stroll through leafy garden paths, sit among mature trees, and enjoy the natural calm of Nanyuki’s highland surroundings.",
-    },
-    {
-      icon: BookOpen,
-      title: "Reading, Writing & Personal Hobbies",
-      description:
-        "Sunlit window nooks and quiet sitting rooms make space for books, letter-writing, puzzles, knitting, or quiet reflection.",
+        "Enjoy the heated swimming pool for relaxation, hydrotherapy, and low-impact exercise, alongside physiotherapy, mobility support, and massage therapy.",
     },
     {
       icon: Users,
-      title: "Shared Meals & Fellowship",
+      title: "Social Clubs & Community Events",
       description:
-        "Unhurried mealtimes and afternoon tea bring neighbours together for good food, laughter, and genuine companionship.",
+        "Vibrant community events, social clubs, cultural activities, educational talks, and resident-led interests weave friendship and purpose into everyday life.",
+    },
+    {
+      icon: Leaf,
+      title: "Garden Walks & Quiet Reflection",
+      description:
+        "Take morning walks through mature gardens and indigenous trees, share stories with friends over lunch, or relax in sunlit reading corners.",
     },
     {
       icon: Sparkles,
-      title: "Birthdays & Seasonal Gatherings",
+      title: "Multi-Generational Family Recreation",
       description:
-        "We love marking milestones—birthdays, holidays, and special afternoons with cake, music, and visiting relatives.",
+        "Children’s play areas, family gathering spaces, and outdoor recreation facilities create cherished memories when children and grandchildren visit.",
     },
     {
-      icon: Sun,
-      title: "Family Visits Anytime",
+      icon: Compass,
+      title: "Golf, Equestrian & Nature Trails",
       description:
-        "Children, grandchildren, and friends are always welcome to drop by, share a meal, or spend the afternoon outdoors.",
+        "Beyond the community lies easy access to golf courses, social clubs, scenic nature trails, and equestrian facilities in Nanyuki.",
+    },
+    {
+      icon: Mountain,
+      title: "Wildlife & Conservation Excursions",
+      description:
+        "Embark on unforgettable excursions to Ol Pejeta Conservancy, Lewa Wildlife Conservancy, Solio Ranch, Ngare Ndare Forest, Mount Kenya National Park, and Samburu National Reserve.",
     },
   ];
 
@@ -61,12 +61,12 @@ function ActivitiesPage() {
       <section className="page-hero">
         <div className="container">
           <p className="section-kicker section-kicker-light">
-            <span /> Activities &amp; Daily Life
+            <span /> Activities &amp; Lifestyle
           </p>
-          <h1>Days shaped by purpose, connection, and calm.</h1>
+          <h1>Every day offers new opportunities to connect, explore, and live fully.</h1>
           <p className="page-hero-lead">
-            Life at Cedar Retreat Nanyuki is never rushed or regimented. Residents choose how they
-            spend their time—whether in lively company or peaceful solitude.
+            From morning walks and heated pool hydrotherapy to wildlife excursions across Laikipia
+            and Mount Kenya, life at Cedar Retreat is rich with choice and discovery.
           </p>
         </div>
       </section>
@@ -76,18 +76,18 @@ function ActivitiesPage() {
           <div className="living-heading-row">
             <div>
               <p className="section-kicker">
-                <span /> Everyday rhythm
+                <span /> Everyday Engagement
               </p>
-              <h2 className="section-heading">Simple joys that make each day feel full.</h2>
+              <h2 className="section-heading">Wellness, friendship, and adventure.</h2>
             </div>
             <p className="body-copy living-intro">
-              From quiet mornings to warm community gatherings, activities at Cedar grow naturally
-              from what our residents enjoy most.
+              Residents become part of an active, welcoming community where personal interests and
+              outdoor discovery thrive.
             </p>
           </div>
 
           <div className="activities-grid">
-            {rhythms.map((item) => {
+            {lifestyle.map((item) => {
               const Icon = item.icon;
               return (
                 <article key={item.title} className="info-card">
@@ -107,17 +107,18 @@ function ActivitiesPage() {
         <div className="container welcome-grid">
           <div className="welcome-copy">
             <p className="section-kicker">
-              <span /> Family connection
+              <span /> An Extraordinary Destination
             </p>
-            <h2 className="section-heading">A welcoming place for loved ones to visit.</h2>
+            <h2 className="section-heading">East Africa’s finest conservancies at your doorstep.</h2>
             <p className="body-copy">
-              Moving to Cedar Retreat never means stepping back from family life. Our verandas and
-              gardens are designed so visits feel natural, relaxed, and unhurried—just like
-              visiting a loved one’s own home.
+              Whether spending a quiet afternoon with visiting grandchildren or joining fellow
+              residents on an excursion to Ol Pejeta, Lewa, Solio Ranch, Ngare Ndare Forest, Mount
+              Kenya National Park, or Samburu National Reserve, every day invites lifelong learning
+              and joy.
             </p>
-            <Link className="text-link" to="/contact">
-              Arrange a family visit <ArrowRight aria-hidden="true" />
-            </Link>
+            <a className="text-link" href="/contact">
+              Plan a visit to Cedar Retreat <ArrowRight aria-hidden="true" />
+            </a>
           </div>
           <figure className="welcome-figure">
             <img src={cedarPhotos.hero.src} alt={cedarPhotos.hero.alt} loading="lazy" />
@@ -126,8 +127,8 @@ function ActivitiesPage() {
                 <Users aria-hidden="true" />
               </span>
               <span>
-                <strong>Time together</strong>
-                <small>Unhurried moments on the veranda</small>
+                <strong>A place to belong &amp; thrive</strong>
+                <small>Surrounded by comfort, friendship, and Mount Kenya</small>
               </span>
             </figcaption>
           </figure>
@@ -135,8 +136,8 @@ function ActivitiesPage() {
       </section>
 
       <VisitFormSection
-        heading="Experience the atmosphere for yourself."
-        description="Join us for tea, see the gardens, and get a feel for daily life at Cedar Retreat Nanyuki."
+        heading="Experience the Cedar Retreat lifestyle."
+        description="Walk the gardens, see our wellness facilities, and meet our community in Nanyuki."
       />
     </SiteLayout>
   );

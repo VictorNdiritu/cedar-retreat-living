@@ -1,12 +1,12 @@
 import type { FormEvent } from "react";
-import { ArrowRight, CalendarDays, MapPin, Phone } from "lucide-react";
+import { ArrowRight, CalendarDays, Mail, MapPin, Phone } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { cedarContact } from "@/lib/cedar-content";
 
 export function VisitFormSection({
   heading = "A visit is a lovely place to begin.",
-  description = "Whether you are exploring retirement living for yourself or for a loved one, we welcome unhurried conversations and personal tours of Cedar Retreat Nanyuki.",
+  description = "Whether you are exploring Cedar Retreat Nanyuki for yourself or for a loved one, we welcome unhurried conversations and personal tours beneath Mount Kenya.",
 }: {
   heading?: string;
   description?: string;
@@ -56,6 +56,15 @@ export function VisitFormSection({
             <span>
               <small>Call Cedar Retreat</small>
               <strong>{cedarContact.phoneNumber}</strong>
+            </span>
+          </a>
+          <a className="visit-phone" href={`mailto:${cedarContact.email}`}>
+            <span>
+              <Mail aria-hidden="true" />
+            </span>
+            <span>
+              <small>Email us</small>
+              <strong>{cedarContact.email}</strong>
             </span>
           </a>
           <p className="visit-location">

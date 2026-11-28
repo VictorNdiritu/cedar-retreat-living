@@ -1,5 +1,5 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, CheckCircle2, Home, ShieldCheck, Sun } from "lucide-react";
+import { createFileRoute } from "@tanstack/react-router";
+import { ArrowRight, CheckCircle2, HeartPulse, Home, Users, Waves } from "lucide-react";
 
 import { SiteLayout } from "@/components/SiteLayout";
 import { VisitFormSection } from "@/components/VisitFormSection";
@@ -10,49 +10,49 @@ export const Route = createFileRoute("/living")({
   component: LivingOptionsPage,
   head: () =>
     cedarPageMeta(
-      "Living Options & Amenities | Cedar Retreat Nanyuki",
-      "Explore private rooms, bright sitting areas, shaded verandas, and daily support options at Cedar Retreat Nanyuki.",
+      "Living Options & Wellness | Cedar Retreat Nanyuki",
+      "Explore Single Ensuite Cottages, One-Bedroom Cottages, Signature Rondavel Cottages, family guest accommodation, heated swimming pool, and healthcare support at Cedar Retreat Nanyuki.",
       "/living",
     ),
 });
 
 function LivingOptionsPage() {
-  const spaces = [
+  const cottages = [
     {
-      title: "Private Bedrooms & Suites",
+      title: "Single Ensuite Cottages",
       description:
-        "Calm, well-lit rooms with comfortable bedding, seating space, and room to add your own personal touches from home.",
+        "Thoughtfully designed private residences offering comfort, convenience, and security with personalized services and seamless garden access.",
       photo: cedarPhotos.bedroom,
     },
     {
-      title: "Bright Sitting & Living Areas",
+      title: "One-Bedroom Cottages",
       description:
-        "Inviting indoor spaces for quiet reading, hosting visiting family, or enjoying unhurried conversation with neighbours.",
+        "Spacious cottages featuring separate living and sleeping quarters, bright sitting areas, and modern comforts tailored for independent living.",
       photo: cedarPhotos.livingRoom,
     },
     {
-      title: "Shaded Garden Verandas",
+      title: "Signature Rondavel Cottages",
       description:
-        "Fresh Nanyuki air and lush greenery right outside your door—ideal for morning tea, birdwatching, and relaxed afternoons.",
+        "Distinctive residences carefully crafted to blend into mature gardens and indigenous trees beneath Mount Kenya.",
       photo: cedarPhotos.veranda,
     },
     {
-      title: "Accessible Bathrooms",
+      title: "Dedicated Family Guest Accommodation",
       description:
-        "Spacious bathrooms with walk-in showers and thoughtful twin-sink vanities designed for comfort and everyday ease.",
+        "Comfortable guest suites allowing children, grandchildren, relatives, and friends to stay within the community during their visit.",
+      photo: cedarPhotos.sittingArea,
+    },
+    {
+      title: "Accessible Bathrooms & Comforts",
+      description:
+        "Spacious bathrooms with walk-in showers and twin-sink vanities designed for effortless everyday living.",
       photo: cedarPhotos.bathroom,
     },
     {
-      title: "Quiet Writing & Reading Nooks",
+      title: "Quiet Writing & Garden Corners",
       description:
-        "Sunlit corners beside the window for journaling, letters, books, or video calls with family near and far.",
+        "Sunlit window nooks and shaded outdoor seating surrounded by indigenous trees and tranquil greenery.",
       photo: cedarPhotos.writingNook,
-    },
-    {
-      title: "Outdoor Garden Seating",
-      description:
-        "Peaceful outdoor seating tucked among mature trees and garden plants where residents and families gather.",
-      photo: cedarPhotos.gardenPatio,
     },
   ];
 
@@ -61,12 +61,13 @@ function LivingOptionsPage() {
       <section className="page-hero">
         <div className="container">
           <p className="section-kicker section-kicker-light">
-            <span /> Living Options &amp; Amenities
+            <span /> Living Options &amp; Wellness
           </p>
-          <h1>Comfortable spaces tailored for calm, independent living.</h1>
+          <h1>Private cottages, wellness facilities, and family guest suites.</h1>
           <p className="page-hero-lead">
-            Every room and garden corner at Cedar Retreat Nanyuki is designed to feel like home—with
-            the reassurance of thoughtful daily support close by.
+            Our thoughtfully designed residences provide comfort, convenience, and security while
+            allowing residents to continue living independently—supported by comprehensive wellness
+            and healthcare services.
           </p>
         </div>
       </section>
@@ -76,57 +77,59 @@ function LivingOptionsPage() {
           <div className="living-heading-row">
             <div>
               <p className="section-kicker">
-                <span /> Pathways of support
+                <span /> Wellness &amp; Healthcare Pillars
               </p>
-              <h2 className="section-heading">Care that adapts to your stage of life.</h2>
+              <h2 className="section-heading">Life at Cedar revolves around wellness.</h2>
             </div>
             <p className="body-copy living-intro">
-              Whether you are seeking active, independent retirement living or gentle daily
-              assistance, we tailor support respectfully around each resident.
+              Residents maintain healthy, active lifestyles with confidence and peace of mind for
+              both themselves and their families.
             </p>
           </div>
 
           <div className="two-col-cards">
             <article className="info-card">
               <span className="card-icon">
-                <Home aria-hidden="true" />
+                <Waves aria-hidden="true" />
               </span>
-              <h3>Independent Living</h3>
+              <h3>Heated Pool &amp; Wellness Centre</h3>
               <p>
-                Ideal for older adults who enjoy managing their own day while leaving home
-                maintenance and chores behind.
+                Access a heated swimming pool designed for relaxation, hydrotherapy, and low-impact
+                exercise alongside our comprehensive wellness centre.
               </p>
               <ul className="check-list">
                 <li>
-                  <CheckCircle2 aria-hidden="true" /> Private, homelike accommodation
+                  <CheckCircle2 aria-hidden="true" /> Physiotherapy &amp; mobility support
                 </li>
                 <li>
-                  <CheckCircle2 aria-hidden="true" /> Freedom to keep your own routine
+                  <CheckCircle2 aria-hidden="true" /> Fitness programmes &amp; massage therapy
                 </li>
                 <li>
-                  <CheckCircle2 aria-hidden="true" /> Access to gardens, verandas, and community tea
+                  <CheckCircle2 aria-hidden="true" /> Health education &amp; preventative wellness
                 </li>
               </ul>
             </article>
 
             <article className="info-card">
               <span className="card-icon">
-                <ShieldCheck aria-hidden="true" />
+                <HeartPulse aria-hidden="true" />
               </span>
-              <h3>Supported Daily Living</h3>
+              <h3>Healthcare Accessibility</h3>
               <p>
-                Designed for residents who benefit from reliable, respectful help with everyday
-                routines and family peace of mind.
+                Reassurance that quality medical support is always within reach while preserving the
+                independence and lifestyle you value most.
               </p>
               <ul className="check-list">
                 <li>
-                  <CheckCircle2 aria-hidden="true" /> Nutritious daily meals &amp; housekeeping
+                  <CheckCircle2 aria-hidden="true" /> Daily nursing support &amp; regular wellness
+                  assessments
                 </li>
                 <li>
-                  <CheckCircle2 aria-hidden="true" /> Gentle, dignified personal assistance
+                  <CheckCircle2 aria-hidden="true" /> Weekly doctor clinics on site
                 </li>
                 <li>
-                  <CheckCircle2 aria-hidden="true" /> Regular communication with family members
+                  <CheckCircle2 aria-hidden="true" /> Emergency response &amp; Nanyuki hospital
+                  proximity
                 </li>
               </ul>
             </article>
@@ -139,17 +142,18 @@ function LivingOptionsPage() {
           <div className="living-heading-row">
             <div>
               <p className="section-kicker">
-                <span /> Spaces &amp; comforts
+                <span /> Residences &amp; Spaces
               </p>
-              <h2 className="section-heading">Inside &amp; around Cedar Retreat.</h2>
+              <h2 className="section-heading">Cottages designed to blend into nature.</h2>
             </div>
             <p className="body-copy living-intro">
-              Explore our real rooms, accessible bathrooms, and tranquil outdoor spaces.
+              Choose from Single Ensuite Cottages, One-Bedroom Cottages, and Signature Rondavel
+              Cottages—plus dedicated guest accommodation for visiting family.
             </p>
           </div>
 
           <div className="spaces-grid">
-            {spaces.map((space) => (
+            {cottages.map((space) => (
               <article key={space.title} className="space-card">
                 <img src={space.photo.src} alt={space.photo.alt} loading="lazy" />
                 <div className="space-card-body">
@@ -161,12 +165,12 @@ function LivingOptionsPage() {
           </div>
 
           <div className="section-action-row">
-            <Link className="text-link" to="/media">
+            <a className="text-link" href="/media">
               Watch video walkthroughs <ArrowRight aria-hidden="true" />
-            </Link>
-            <Link className="text-link" to="/resources">
-              Read family FAQs <ArrowRight aria-hidden="true" />
-            </Link>
+            </a>
+            <a className="text-link" href="/resources">
+              Read family &amp; healthcare FAQs <ArrowRight aria-hidden="true" />
+            </a>
           </div>
         </div>
       </section>
@@ -175,26 +179,28 @@ function LivingOptionsPage() {
         <div className="container welcome-grid">
           <div className="welcome-copy">
             <p className="section-kicker">
-              <span /> Personalised comfort
+              <span /> Family-Friendly Community
             </p>
-            <h2 className="section-heading">Bring the things that make a room yours.</h2>
+            <h2 className="section-heading">Built to strengthen family relationships.</h2>
             <p className="body-copy">
-              A favourite armchair, framed family photographs, a beloved quilt—we encourage
-              residents to personalise their rooms so Cedar Retreat feels familiar from day one.
+              Dedicated family guest accommodation allows children, grandchildren, relatives, and
+              friends to visit comfortably and remain within the community during their stay—
+              complete with children’s play areas, family gathering spaces, and outdoor recreation
+              facilities.
             </p>
-            <Link className="text-link" to="/contact">
-              Ask about room availability <ArrowRight aria-hidden="true" />
-            </Link>
+            <a className="text-link" href="/contact">
+              Enquire about cottages &amp; visits <ArrowRight aria-hidden="true" />
+            </a>
           </div>
           <figure className="welcome-figure">
-            <img src={cedarPhotos.sittingArea.src} alt={cedarPhotos.sittingArea.alt} loading="lazy" />
+            <img src={cedarPhotos.gardenPatio.src} alt={cedarPhotos.gardenPatio.alt} loading="lazy" />
             <figcaption>
               <span className="figure-mark">
-                <Sun aria-hidden="true" />
+                <Users aria-hidden="true" />
               </span>
               <span>
-                <strong>Light-filled interiors</strong>
-                <small>Warm, welcoming rooms in Nanyuki</small>
+                <strong>Multi-generational spaces</strong>
+                <small>Guest suites, play areas &amp; outdoor gatherings</small>
               </span>
             </figcaption>
           </figure>
@@ -202,8 +208,8 @@ function LivingOptionsPage() {
       </section>
 
       <VisitFormSection
-        heading="Tour our rooms in person."
-        description="See the living spaces, walk the veranda, and discuss which living option best suits you or your loved one."
+        heading="Tour our cottages and wellness centre."
+        description="See the accommodation options, heated pool, and grounds in person. Reach us at info@cedarretreat.org or +254 702 868 888."
       />
     </SiteLayout>
   );
