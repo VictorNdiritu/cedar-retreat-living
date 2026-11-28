@@ -11,7 +11,7 @@ export const Route = createFileRoute("/contact")({
   head: () =>
     cedarPageMeta(
       "Contact & Plan a Visit | Cedar Retreat Nanyuki – Retirement Living",
-      "Contact Cedar Retreat Nanyuki at info@cedarretreat.org or +254 702 868 888 to enquire about cottages, wellness services, or to arrange a visit.",
+      "Contact Cedar Retreat Nanyuki at info@cedarretreat.org or +254 185 424 632 to enquire about cottages, wellness services, or to arrange a visit.",
       "/contact",
     ),
 });
