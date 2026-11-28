@@ -84,9 +84,9 @@ export const cedarNavigation = [
 
 export const cedarContact = {
   email: "info@cedarretreat.org",
-  phoneNumber: "+254 702 868 888",
-  phoneLink: "+254702868888",
-  whatsappLink: "254702868888",
+  phoneNumber: "+254 185 424 632",
+  phoneLink: "+254185424632",
+  whatsappLink: "254185424632",
   location: "Nanyuki, Kenya — Beneath Mount Kenya",
 } as const;
 
@@ -119,6 +119,6 @@ export const cedarFaqs = [
   {
     question: "How can we arrange a visit or request more information?",
     answer:
-      "You can email us at info@cedarretreat.org, call +254 702 868 888, or use the Plan a Visit form on our Contact page to message us via WhatsApp.",
+    "You can email us at info@cedarretreat.org, call +254 185 424 632, or use the Plan a Visit form on our Contact page to message us via WhatsApp.",
   },
 ] as const;

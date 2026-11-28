@@ -28,7 +28,7 @@ function ResourcesPage() {
       step: "01",
       title: "Connect with our team",
       description:
-        "Email info@cedarretreat.org, call +254 702 868 888, or message us on WhatsApp to discuss your lifestyle goals or family needs.",
+      "Email info@cedarretreat.org, call +254 185 424 632, or message us on WhatsApp to discuss your lifestyle goals or family needs.",
     },
     {
       step: "02",
@@ -134,7 +134,7 @@ function ResourcesPage() {
 
       <VisitFormSection
         heading="Have a specific question for our team?"
-        description="Email info@cedarretreat.org, call +254 702 868 888, or send a WhatsApp enquiry below."
+        description="Email info@cedarretreat.org, call +254 185 424 632, or send a WhatsApp enquiry below."
       />
     </SiteLayout>
   );

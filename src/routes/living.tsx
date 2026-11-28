@@ -209,7 +209,7 @@ function LivingOptionsPage() {
 
       <VisitFormSection
         heading="Tour our cottages and wellness centre."
-        description="See the accommodation options, heated pool, and grounds in person. Reach us at info@cedarretreat.org or +254 702 868 888."
+        description="See the accommodation options, heated pool, and grounds in person. Reach us at info@cedarretreat.org or +254 185 424 632."
       />
     </SiteLayout>
   );

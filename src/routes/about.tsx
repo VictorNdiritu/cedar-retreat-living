@@ -174,7 +174,7 @@ function AboutPage() {
 
       <VisitFormSection
         heading="Experience Cedar Retreat Nanyuki in person."
-        description="Contact us at info@cedarretreat.org or +254 702 868 888 to arrange a private visit."
+        description="Contact us at info@cedarretreat.org or +254 185 424 632 to arrange a private visit."
       />
     </SiteLayout>
   );
