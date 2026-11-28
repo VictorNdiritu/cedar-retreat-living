@@ -1,5 +1,5 @@
 import type { FormEvent } from "react";
-import { ArrowRight, CalendarDays, MapPin, Phone } from "lucide-react";
+import { ArrowRight, CalendarDays, Mail, MapPin, Phone } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { cedarContact } from "@/lib/cedar-content";
@@ -56,6 +56,15 @@ export function VisitFormSection({
             <span>
               <small>Call Cedar Retreat</small>
               <strong>{cedarContact.phoneNumber}</strong>
+            </span>
+          </a>
+          <a className="visit-phone" href={`mailto:${cedarContact.email}`}>
+            <span>
+              <Mail aria-hidden="true" />
+            </span>
+            <span>
+              <small>Email Cedar Retreat</small>
+              <strong>{cedarContact.email}</strong>
             </span>
           </a>
           <p className="visit-location">

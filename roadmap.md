@@ -1,6 +1,7 @@
 # Cedar Retreat website roadmap
 
-- [ ] Create independent Home, About, Living Options, Activities, Resources, Media, and Contact pages with shared navigation and distinct page details.
-- [ ] Replace generated photos with Cedar photos, add both Cloudinary videos, and apply Cedar's favicon globally.
-- [ ] Make copy useful to prospective residents and families, reflecting both independent living and daily support.
-- [ ] Verify each page and the visit request on desktop and mobile; run the route tests.
+- [ ] Use the new logo, improve hero photo visibility, and add info@cedarretreat.org to contact points.
+- [ ] Replace page copy with the supplied retirement-living details while preserving both living options and the approved tagline.
+- [ ] Make every public page link request a complete page load while keeping all seven routes independently addressable.
+- [ ] Create a sitemap and connect it to robots.txt once the public website address is confirmed.
+- [ ] Verify desktop/mobile rendering, full-page navigation, contact details, and route tests.

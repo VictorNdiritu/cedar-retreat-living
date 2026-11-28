@@ -86,6 +86,7 @@ export const cedarContact = {
   phoneNumber: "+254 185 424 632",
   phoneLink: "+254185424632",
   whatsappLink: "254185424632",
+  email: "info@cedarretreat.org",
   location: "Nanyuki, Kenya",
 } as const;
 
@@ -93,26 +94,31 @@ export const cedarFaqs = [
   {
     question: "Who is Cedar Retreat Nanyuki designed for?",
     answer:
-      "Cedar Retreat Nanyuki welcomes older adults seeking a peaceful, homelike place to live—whether they are fully independent and looking for community, or would appreciate thoughtful daily support in a calm setting.",
+      "Cedar Retreat welcomes active adults looking for comfort, independence, wellbeing, and meaningful connection in a professionally managed community beneath Mount Kenya.",
   },
   {
-    question: "Can residents keep their own daily routine and personal belongings?",
+    question: "What accommodation options are available?",
     answer:
-      "Yes. We believe retirement living should still feel entirely like your own life. Residents are encouraged to bring cherished personal touches, keep their preferred waking and dining rhythms, and enjoy quiet time or company as they choose.",
+      "Cedar Retreat offers Single Ensuite Cottages, One-Bedroom Cottages, and Signature Rondavel Cottages. Residents can make their private residence feel personal while enjoying the community's shared spaces and gardens.",
   },
   {
-    question: "How does Cedar Retreat support families who live nearby or abroad?",
+    question: "What wellness and daily support is available?",
     answer:
-      "Families are always welcome to visit, share tea on the veranda, or call us directly. For relatives living further away, we prioritise clear, warm communication so you always feel connected to your loved one's wellbeing.",
+      "The supplied programme includes a heated pool, a wellness centre with physiotherapy, fitness programmes, mobility support, massage therapy, health education, and preventative wellness services. Daily nursing support and weekly doctor clinics are also part of the offering.",
   },
   {
-    question: "What makes Cedar Retreat different from a clinical facility?",
+    question: "How can residents access healthcare?",
     answer:
-      "Cedar Retreat is a residential home and community, not a hospital. Our spaces—from shaded garden verandas to bright sitting rooms and private bedrooms—are designed for comfort, dignity, and everyday belonging.",
+      "Cedar Retreat coordinates access to medical professionals and is close to healthcare facilities in Nanyuki. The team can discuss the available arrangements with residents and families directly.",
+  },
+  {
+    question: "Can family and friends stay or visit?",
+    answer:
+      "Family remains central to life at Cedar Retreat. The community includes family guest accommodation, gathering spaces, children's play areas, and outdoor recreation for multi-generational visits.",
   },
   {
     question: "How can we arrange a visit or ask about availability?",
     answer:
-      "You can call us directly on +254 185 424 632 or use the Plan a Visit form on our Contact page to message us via WhatsApp. We will happily arrange a personal tour for you and your family.",
+      "Call +254 185 424 632, email info@cedarretreat.org, or send a WhatsApp enquiry. The team can help arrange a personal visit for you and your family.",
   },
 ] as const;

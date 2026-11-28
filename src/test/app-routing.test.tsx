@@ -24,4 +24,8 @@ describe("Cedar Retreat contact details", () => {
     expect(cedarContact.phoneLink).toBe("+254185424632");
     expect(cedarContact.whatsappLink).toBe("254185424632");
   });
+
+  it("publishes the supplied contact email", () => {
+    expect(cedarContact.email).toBe("info@cedarretreat.org");
+  });
 });

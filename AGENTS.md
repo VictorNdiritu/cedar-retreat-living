@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Cedar Retreat navigation
+- Use native same-origin anchors for public page-to-page navigation so each choice requests the full rendered page rather than swapping only route content.
