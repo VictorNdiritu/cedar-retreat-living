@@ -1,12 +1,10 @@
 import type { FormEvent } from "react";
-import { ArrowRight, CalendarDays, Mail, MapPin, Phone } from "lucide-react";
 
-import { Button } from "@/components/ui/button";
 import { cedarContact } from "@/lib/cedar-content";
 
 export function VisitFormSection({
-  heading = "A visit is a lovely place to begin.",
-  description = "Whether you are exploring Cedar Retreat Nanyuki for yourself or for a loved one, we welcome unhurried conversations and personal tours beneath Mount Kenya.",
+  heading = "Plan a visit to Cedar Retreat Nanyuki",
+  description = "Whether you are considering Cedar Retreat for yourself or on behalf of a parent, our team welcomes personal visits and unhurried conversations.",
 }: {
   heading?: string;
   description?: string;
@@ -39,57 +37,44 @@ export function VisitFormSection({
   }
 
   return (
-    <section className="visit-section section-space" id="visit" aria-labelledby="visit-title">
+    <section className="section-band section-band-forest" id="visit" aria-labelledby="visit-title">
       <div className="container visit-grid">
-        <div className="visit-copy">
-          <p className="section-kicker section-kicker-light">
-            <span /> Come see for yourself
-          </p>
-          <h2 className="section-heading" id="visit-title">
+        <div>
+          <h2 className="editorial-heading" id="visit-title">
             {heading}
           </h2>
-          <p className="visit-description">{description}</p>
-          <a className="visit-phone" href={`tel:${cedarContact.phoneLink}`}>
-            <span>
-              <Phone aria-hidden="true" />
-            </span>
-            <span>
-              <small>Call Cedar Retreat</small>
-              <strong>{cedarContact.phoneNumber}</strong>
-            </span>
-          </a>
-          <a className="visit-phone" href={`mailto:${cedarContact.email}`}>
-            <span>
-              <Mail aria-hidden="true" />
-            </span>
-            <span>
-              <small>Email us</small>
-              <strong>{cedarContact.email}</strong>
-            </span>
-          </a>
-          <p className="visit-location">
-            <MapPin aria-hidden="true" /> {cedarContact.location}
-          </p>
+          <p style={{ marginTop: "18px", maxWidth: "46ch", opacity: 0.9 }}>{description}</p>
+
+          <ul className="visit-contact-list">
+            <li>
+              <small>Telephone &amp; WhatsApp</small>
+              <a href={`tel:${cedarContact.phoneLink}`}>{cedarContact.phoneNumber}</a>
+            </li>
+            <li>
+              <small>Email</small>
+              <a href={`mailto:${cedarContact.email}`}>{cedarContact.email}</a>
+            </li>
+            <li>
+              <small>Location</small>
+              <strong>{cedarContact.location}</strong>
+            </li>
+          </ul>
         </div>
 
-        <form className="visit-form" onSubmit={handleVisitRequest}>
-          <div className="form-heading">
-            <span className="form-icon">
-              <CalendarDays aria-hidden="true" />
-            </span>
-            <div>
-              <h3>Plan a visit</h3>
-              <p>Tell us a little, and we’ll take it from there.</p>
-            </div>
-          </div>
+        <form className="visit-form-card" onSubmit={handleVisitRequest}>
+          <h3>Plan a visit</h3>
+          <p className="visit-form-sub">Tell us a little, and we’ll take it from there.</p>
+
           <label className="form-field">
             <span>Your name</span>
             <input name="name" type="text" autoComplete="name" required />
           </label>
+
           <label className="form-field">
             <span>Your phone number</span>
             <input name="phone" type="tel" autoComplete="tel" required />
           </label>
+
           <label className="form-field">
             <span>
               Who are you enquiring for? <em>Optional</em>
@@ -101,21 +86,25 @@ export function VisitFormSection({
               <option value="A couple">A couple</option>
             </select>
           </label>
+
           <label className="form-field">
             <span>
               Preferred visit date <em>Optional</em>
             </span>
             <input name="visit-date" type="date" />
           </label>
+
           <label className="form-field">
             <span>
               Anything you’d like us to know? <em>Optional</em>
             </span>
             <textarea name="message" rows={3} />
           </label>
-          <Button type="submit" variant="default" className="form-submit">
-            Continue in WhatsApp <ArrowRight aria-hidden="true" />
-          </Button>
+
+          <button type="submit" className="btn-primary form-submit-btn">
+            Continue in WhatsApp
+          </button>
+
           <p className="form-note">
             WhatsApp opens with your visit request ready to send. Please leave out private health
             details.

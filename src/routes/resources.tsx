@@ -1,5 +1,4 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowRight, CalendarCheck, Compass, Mail, Phone } from "lucide-react";
 
 import { SiteLayout } from "@/components/SiteLayout";
 import { VisitFormSection } from "@/components/VisitFormSection";
@@ -23,100 +22,100 @@ export const Route = createFileRoute("/resources")({
 });
 
 function ResourcesPage() {
-  const steps = [
-    {
-      step: "01",
-      title: "Connect with our team",
-      description:
-      "Email info@cedarretreat.org, call +254 185 424 632, or message us on WhatsApp to discuss your lifestyle goals or family needs.",
-    },
-    {
-      step: "02",
-      title: "Visit Nanyuki & tour the cottages",
-      description:
-        "Fly via Nanyuki Airstrip or drive up from Nairobi to walk the mature gardens, view our cottages, and see the heated pool and wellness centre.",
-    },
-    {
-      step: "03",
-      title: "Choose your ideal residence",
-      description:
-        "Select from Single Ensuite Cottages, One-Bedroom Cottages, or Signature Rondavel Cottages, and review personalized wellness and nursing support.",
-    },
-    {
-      step: "04",
-      title: "Move in & welcome family",
-      description:
-        "Settle into a vibrant international community beneath Mount Kenya—knowing dedicated guest suites are ready whenever family visits.",
-    },
-  ];
-
   return (
     <SiteLayout>
-      <section className="page-hero">
+      <section className="page-header-band">
         <div className="container">
-          <p className="section-kicker section-kicker-light">
-            <span /> Resources &amp; Family Guide
-          </p>
-          <h1>Everything residents and families need to plan with confidence.</h1>
-          <p className="page-hero-lead">
-            From healthcare support and Nanyuki Airstrip connections to cottage options and family
-            guest stays, find clear answers below.
+          <h1>Resources &amp; Family Guide</h1>
+          <p className="page-header-lead">
+            Practical information for adults considering Cedar Retreat Nanyuki and for adult
+            children coordinating a visit or relocation from Nairobi or abroad.
           </p>
         </div>
       </section>
 
-      <section className="section-space">
+      <section className="section-band" id="guide">
         <div className="container">
-          <div className="living-heading-row">
+          <h2 className="editorial-heading">Planning a Visit or Relocation</h2>
+          <p className="prose-measure" style={{ marginTop: "14px" }}>
+            Whether you are exploring retirement living for yourself or on behalf of a parent, our
+            team guides every step without pressure.
+          </p>
+
+          <div className="editorial-cols-2">
             <div>
-              <p className="section-kicker">
-                <span /> Getting Started
-              </p>
-              <h2 className="section-heading">How to join the Cedar Retreat community.</h2>
+              <ul className="ruled-list">
+                <li className="ruled-list-item">
+                  <h3>1. Connect with our team</h3>
+                  <p>
+                    Email <a className="quiet-link" style={{ minHeight: "auto" }} href={`mailto:${cedarContact.email}`}>{cedarContact.email}</a>,
+                    call <a className="quiet-link" style={{ minHeight: "auto" }} href={`tel:${cedarContact.phoneLink}`}>{cedarContact.phoneNumber}</a>,
+                    or send a WhatsApp enquiry to discuss your questions.
+                  </p>
+                </li>
+                <li className="ruled-list-item">
+                  <h3>2. Travel via Nanyuki Airstrip or road</h3>
+                  <p>
+                    Nanyuki Airstrip provides convenient connections to Nairobi and beyond, while
+                    international travel is readily accessible through Nairobi’s major airports.
+                  </p>
+                </li>
+              </ul>
             </div>
-            <p className="body-copy living-intro">
-              Whether you are relocating from within Kenya or retiring from overseas, our team makes
-              every step seamless.
-            </p>
+
+            <div>
+              <ul className="ruled-list">
+                <li className="ruled-list-item">
+                  <h3>3. Tour cottages &amp; wellness facilities</h3>
+                  <p>
+                    View Single Ensuite Cottages, One-Bedroom Cottages, and Signature Rondavel
+                    Cottages, along with the heated swimming pool and wellness centre.
+                  </p>
+                </li>
+                <li className="ruled-list-item">
+                  <h3>4. Family guest stays &amp; settling in</h3>
+                  <p>
+                    Dedicated family guest accommodation, children’s play areas, and gathering spaces
+                    ensure loved ones can visit comfortably whenever they travel.
+                  </p>
+                </li>
+              </ul>
+            </div>
           </div>
 
-          <div className="steps-grid">
-            {steps.map((item) => (
-              <article key={item.step} className="info-card">
-                <span className="rhythm-number">{item.step}</span>
-                <h3>{item.title}</h3>
-                <p>{item.description}</p>
-              </article>
-            ))}
+          <div className="photo-placeholder-note" style={{ marginTop: "36px" }}>
+            <strong>Brochure &amp; Downloads:</strong> Printed information packs, floor plans, and
+            fee schedules are shared directly upon enquiry. Request a copy at{" "}
+            <a className="quiet-link" style={{ minHeight: "auto" }} href={`mailto:${cedarContact.email}`}>
+              {cedarContact.email}
+            </a>{" "}
+            or via{" "}
+            <a className="quiet-link" style={{ minHeight: "auto" }} href="/contact">
+              our Contact page
+            </a>
+            .
           </div>
         </div>
       </section>
 
-      <section className="living-section section-space" id="faqs">
+      <section className="section-band section-band-muted" id="faqs">
         <div className="container faq-layout">
           <div>
-            <p className="section-kicker">
-              <span /> Frequently asked questions
+            <h2 className="editorial-heading">Frequently Asked Questions</h2>
+            <p className="prose-measure" style={{ marginTop: "16px" }}>
+              Answers to common questions about accommodation, healthcare, family visits, and life
+              in Nanyuki.
             </p>
-            <h2 className="section-heading">Questions residents and families ask us.</h2>
-            <p className="body-copy" style={{ marginTop: "18px" }}>
-              Need more details on cottages, healthcare partnerships, or visiting Nanyuki? Reach out
-              directly by email, phone, or WhatsApp.
+            <p style={{ marginTop: "20px" }}>
+              <a className="quiet-link" href={`tel:${cedarContact.phoneLink}`}>
+                Call {cedarContact.phoneNumber}
+              </a>
             </p>
-            <div className="resource-quick-links">
-              <a className="text-link" href={`mailto:${cedarContact.email}`}>
-                <Mail aria-hidden="true" /> {cedarContact.email}
+            <p style={{ marginTop: "6px" }}>
+              <a className="quiet-link" href={`mailto:${cedarContact.email}`}>
+                Email {cedarContact.email}
               </a>
-              <a className="text-link" href={`tel:${cedarContact.phoneLink}`}>
-                <Phone aria-hidden="true" /> Call {cedarContact.phoneNumber}
-              </a>
-              <a className="text-link" href="/living">
-                <Compass aria-hidden="true" /> View cottages &amp; wellness <ArrowRight aria-hidden="true" />
-              </a>
-              <a className="text-link" href="/contact">
-                <CalendarCheck aria-hidden="true" /> Arrange a visit <ArrowRight aria-hidden="true" />
-              </a>
-            </div>
+            </p>
           </div>
 
           <div className="faq-box">
@@ -132,10 +131,18 @@ function ResourcesPage() {
         </div>
       </section>
 
-      <VisitFormSection
-        heading="Have a specific question for our team?"
-        description="Email info@cedarretreat.org, call +254 185 424 632, or send a WhatsApp enquiry below."
-      />
+      <section className="section-band" id="privacy">
+        <div className="container prose-measure">
+          <h2 className="editorial-heading">Privacy &amp; Enquiry Standards</h2>
+          <p>
+            Cedar Retreat Nanyuki respects the privacy and dignity of every resident and family.
+            When you submit a visit enquiry, your details are used solely to arrange your visit and
+            answer your questions—please omit private health details from initial online messages.
+          </p>
+        </div>
+      </section>
+
+      <VisitFormSection />
     </SiteLayout>
   );
 }

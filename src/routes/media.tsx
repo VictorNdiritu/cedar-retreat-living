@@ -1,5 +1,5 @@
+import { useEffect, useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowRight, Film, ImageIcon } from "lucide-react";
 
 import { SiteLayout } from "@/components/SiteLayout";
 import { VisitFormSection } from "@/components/VisitFormSection";
@@ -17,41 +17,51 @@ export const Route = createFileRoute("/media")({
 });
 
 function MediaPage() {
+  const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
+
+  useEffect(() => {
+    if (lightboxIndex === null) return;
+    function onKeyDown(event: KeyboardEvent) {
+      if (event.key === "Escape") setLightboxIndex(null);
+      if (event.key === "ArrowRight") {
+        setLightboxIndex((prev) => (prev === null ? null : (prev + 1) % cedarGallery.length));
+      }
+      if (event.key === "ArrowLeft") {
+        setLightboxIndex((prev) =>
+          prev === null ? null : (prev - 1 + cedarGallery.length) % cedarGallery.length,
+        );
+      }
+    }
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [lightboxIndex]);
+
+  const activePhoto = lightboxIndex !== null ? cedarGallery[lightboxIndex] : null;
+
   return (
     <SiteLayout>
-      <section className="page-hero">
+      <section className="page-header-band">
         <div className="container">
-          <p className="section-kicker section-kicker-light">
-            <span /> Media &amp; Gallery
-          </p>
-          <h1>See Cedar Retreat Nanyuki for yourself.</h1>
-          <p className="page-hero-lead">
-            Explore video walkthroughs and photographs of our cottages, verandas, and mature
-            gardens beneath Mount Kenya.
+          <h1>Photos &amp; Video Walkthroughs</h1>
+          <p className="page-header-lead">
+            Explore Cedar Retreat Nanyuki—especially helpful for adult children and families
+            reviewing residences from Nairobi or abroad.
           </p>
         </div>
       </section>
 
-      <section className="section-space" aria-labelledby="videos-title">
+      <section className="section-band" aria-labelledby="videos-title">
         <div className="container">
-          <div className="living-heading-row">
-            <div>
-              <p className="section-kicker">
-                <span /> <Film aria-hidden="true" /> Video walkthroughs
-              </p>
-              <h2 className="section-heading" id="videos-title">
-                Walk through the grounds and spaces.
-              </h2>
-            </div>
-            <p className="body-copy living-intro">
-              Ideal for prospective residents and families in Nairobi or overseas who want a true
-              feel for Cedar Retreat before visiting.
-            </p>
-          </div>
+          <h2 className="editorial-heading" id="videos-title">
+            Video Walkthroughs
+          </h2>
+          <p className="prose-measure" style={{ marginTop: "14px" }}>
+            Walk through the grounds, verandas, and residences at Cedar Retreat Nanyuki.
+          </p>
 
           <div className="video-grid">
             {cedarVideos.map((video) => (
-              <figure key={video.src} className="video-card">
+              <figure key={video.src} className="video-figure">
                 <video
                   controls
                   playsInline
@@ -69,46 +79,90 @@ function MediaPage() {
         </div>
       </section>
 
-      <section className="living-section section-space" aria-labelledby="photos-title">
+      <section className="section-band section-band-muted" aria-labelledby="photos-title">
         <div className="container">
-          <div className="living-heading-row">
-            <div>
-              <p className="section-kicker">
-                <span /> <ImageIcon aria-hidden="true" /> Photo gallery
-              </p>
-              <h2 className="section-heading" id="photos-title">
-                Residences, verandas, and garden spaces.
-              </h2>
-            </div>
-            <p className="body-copy living-intro">
-              Every photograph below is from Cedar Retreat Nanyuki.
-            </p>
-          </div>
+          <h2 className="editorial-heading" id="photos-title">
+            Photo Gallery
+          </h2>
+          <p className="prose-measure" style={{ marginTop: "14px" }}>
+            Select any photograph to view it in full size.
+          </p>
 
-          <div className="gallery-grid">
-            {cedarGallery.map((photo) => (
-              <figure key={photo.title} className="gallery-card">
-                <img src={photo.src} alt={photo.alt} loading="lazy" />
+          <div className="gallery-grid-3">
+            {cedarGallery.map((photo, index) => (
+              <figure key={photo.title} className="photo-tile">
+                <button
+                  type="button"
+                  className="photo-tile-btn"
+                  onClick={() => setLightboxIndex(index)}
+                  aria-label={`View larger image: ${photo.title}`}
+                >
+                  <img src={photo.src} alt={photo.alt} loading="lazy" />
+                </button>
                 <figcaption>{photo.title}</figcaption>
               </figure>
             ))}
           </div>
 
-          <div className="section-action-row">
-            <a className="text-link" href="/living">
-              Explore cottages &amp; wellness <ArrowRight aria-hidden="true" />
-            </a>
-            <a className="text-link" href="/contact">
-              Schedule an in-person tour <ArrowRight aria-hidden="true" />
-            </a>
-          </div>
+          <p className="photo-placeholder-note" style={{ marginTop: "32px" }}>
+            Photography note: Additional professional photographs of the heated swimming pool,
+            wellness centre, and Signature Rondavel Cottages are planned for future addition.
+          </p>
         </div>
       </section>
 
-      <VisitFormSection
-        heading="Ready to visit in person?"
-        description="Email info@cedarretreat.org or arrange a personal tour beneath Mount Kenya."
-      />
+      {activePhoto && (
+        <div
+          className="lightbox-backdrop"
+          role="dialog"
+          aria-modal="true"
+          aria-label={activePhoto.title}
+          onClick={() => setLightboxIndex(null)}
+        >
+          <div className="lightbox-frame" onClick={(e) => e.stopPropagation()}>
+            <img src={activePhoto.src} alt={activePhoto.alt} />
+            <div className="lightbox-bar">
+              <div>
+                <strong>{activePhoto.title}</strong>
+                <div style={{ fontSize: "15px", opacity: 0.8 }}>{activePhoto.alt}</div>
+              </div>
+              <div className="lightbox-controls">
+                <button
+                  type="button"
+                  className="lightbox-btn"
+                  onClick={() =>
+                    setLightboxIndex((prev) =>
+                      prev === null ? null : (prev - 1 + cedarGallery.length) % cedarGallery.length,
+                    )
+                  }
+                >
+                  Previous
+                </button>
+                <button
+                  type="button"
+                  className="lightbox-btn"
+                  onClick={() =>
+                    setLightboxIndex((prev) =>
+                      prev === null ? null : (prev + 1) % cedarGallery.length,
+                    )
+                  }
+                >
+                  Next
+                </button>
+                <button
+                  type="button"
+                  className="lightbox-btn"
+                  onClick={() => setLightboxIndex(null)}
+                >
+                  Close
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+
+      <VisitFormSection />
     </SiteLayout>
   );
 }

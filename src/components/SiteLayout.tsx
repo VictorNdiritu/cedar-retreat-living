@@ -1,9 +1,8 @@
 import { useState, type ReactNode } from "react";
 import { useRouterState } from "@tanstack/react-router";
-import { ArrowDown, ArrowRight, CalendarDays, Mail, Menu, Phone, X } from "lucide-react";
+import { Menu, Phone, X } from "lucide-react";
 
 import cedarRetreatLogo from "@/assets/cedar-retreat-logo-new.png";
-import { Button } from "@/components/ui/button";
 import { cedarContact, cedarNavigation } from "@/lib/cedar-content";
 
 export function SiteLayout({ children }: { children: ReactNode }) {
@@ -17,20 +16,12 @@ export function SiteLayout({ children }: { children: ReactNode }) {
     return pathname === to || pathname.startsWith(`${to}/`);
   }
 
-  function closeMenu() {
-    setMenuOpen(false);
-  }
-
   return (
     <div className="site-shell" id="top">
       <header className="site-header">
         <div className="container nav-inner">
           <a className="brand-link" href="/" aria-label="Cedar Retreat Nanyuki home">
-            <img
-              className="brand-logo"
-              src={cedarRetreatLogo}
-              alt="Cedar Retreat Nanyuki"
-            />
+            <img className="brand-logo" src={cedarRetreatLogo} alt="Cedar Retreat Nanyuki" />
           </a>
 
           <nav className="desktop-nav" aria-label="Main navigation">
@@ -46,58 +37,109 @@ export function SiteLayout({ children }: { children: ReactNode }) {
             ))}
           </nav>
 
-          <Button asChild variant="default" className="nav-visit">
-            <a href="/contact">
-              <CalendarDays aria-hidden="true" />
+          <div className="nav-actions">
+            <a className="nav-phone" href={`tel:${cedarContact.phoneLink}`}>
+              <Phone size={17} aria-hidden="true" />
+              <span>{cedarContact.phoneNumber}</span>
+            </a>
+            <a className="nav-visit-btn" href="/contact">
               Plan a visit
             </a>
-          </Button>
+          </div>
 
-          <details
-            className="mobile-menu"
-            open={menuOpen}
-            onToggle={(event) => setMenuOpen(event.currentTarget.open)}
+          <button
+            type="button"
+            className="mobile-menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded={menuOpen}
+            onClick={() => setMenuOpen(true)}
           >
-            <summary aria-label={menuOpen ? "Close navigation" : "Open navigation"}>
-              {menuOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
-            </summary>
-            <nav className="mobile-nav" aria-label="Mobile navigation">
-              {cedarNavigation.map((item) => (
-                <a
-                  key={item.to}
-                  href={item.to}
-                  className={isActive(item.to) ? "nav-link-active" : undefined}
-                  aria-current={isActive(item.to) ? "page" : undefined}
-                  onClick={closeMenu}
-                >
-                  {item.label}
-                </a>
-              ))}
-              <a className="mobile-nav-cta" href="/contact" onClick={closeMenu}>
-                Plan a visit <ArrowRight aria-hidden="true" />
-              </a>
-            </nav>
-          </details>
+            <Menu size={24} aria-hidden="true" />
+          </button>
         </div>
       </header>
+
+      {menuOpen && (
+        <div className="mobile-fullscreen-menu" role="dialog" aria-modal="true" aria-label="Navigation menu">
+          <div className="mobile-menu-header">
+            <a className="brand-link" href="/" onClick={() => setMenuOpen(false)}>
+              <img className="brand-logo" src={cedarRetreatLogo} alt="Cedar Retreat Nanyuki" />
+            </a>
+            <button
+              type="button"
+              className="mobile-menu-toggle"
+              style={{ display: "inline-flex" }}
+              aria-label="Close navigation menu"
+              onClick={() => setMenuOpen(false)}
+            >
+              <X size={24} aria-hidden="true" />
+            </button>
+          </div>
+
+          <nav className="mobile-menu-links" aria-label="Mobile navigation">
+            {cedarNavigation.map((item) => (
+              <a
+                key={item.to}
+                href={item.to}
+                className={isActive(item.to) ? "nav-link-active" : undefined}
+                aria-current={isActive(item.to) ? "page" : undefined}
+                onClick={() => setMenuOpen(false)}
+              >
+                {item.label}
+              </a>
+            ))}
+          </nav>
+
+          <div className="mobile-menu-footer">
+            <a className="btn-outline" href={`tel:${cedarContact.phoneLink}`}>
+              Call {cedarContact.phoneNumber}
+            </a>
+            <a className="btn-primary" href="/contact" onClick={() => setMenuOpen(false)}>
+              Plan a visit
+            </a>
+          </div>
+        </div>
+      )}
 
       <main>{children}</main>
 
       <footer className="site-footer">
         <div className="container footer-grid">
-          <div className="footer-brand-col">
+          <div>
             <a className="footer-brand" href="/" aria-label="Back to Cedar Retreat home">
               <img src={cedarRetreatLogo} alt="Cedar Retreat Nanyuki" loading="lazy" />
             </a>
-            <p className="footer-tagline">Retire Well. Live Fully. Beneath Mount Kenya.</p>
-            <span className="footer-sub">
-              A private luxury retirement community in Nanyuki, Kenya—where independence, wellness,
-              hospitality, and family connection come together.
-            </span>
+            <p className="footer-about-blurb">
+              Cedar Retreat Nanyuki is a private luxury retirement community beneath Mount Kenya,
+              thoughtfully designed for active adults seeking comfort, independence, wellness, and
+              meaningful connections.
+            </p>
           </div>
 
-          <div className="footer-links-col">
-            <h4>Explore</h4>
+          <div className="footer-col">
+            <h4>Address &amp; Contact</h4>
+            <ul>
+              <li>Nanyuki, Laikipia County, Kenya</li>
+              <li>
+                <a
+                  href="https://maps.google.com/?q=Nanyuki,Kenya"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View Nanyuki on Google Maps
+                </a>
+              </li>
+              <li>
+                <a href={`tel:${cedarContact.phoneLink}`}>{cedarContact.phoneNumber}</a>
+              </li>
+              <li>
+                <a href={`mailto:${cedarContact.email}`}>{cedarContact.email}</a>
+              </li>
+            </ul>
+          </div>
+
+          <div className="footer-col">
+            <h4>Quick Links</h4>
             <ul>
               {cedarNavigation.map((item) => (
                 <li key={item.to}>
@@ -107,32 +149,20 @@ export function SiteLayout({ children }: { children: ReactNode }) {
             </ul>
           </div>
 
-          <div className="footer-links-col">
-            <h4>Contact &amp; Resources</h4>
+          <div className="footer-col">
+            <h4>Information</h4>
             <ul>
               <li>
-                <a href="/resources">Wellness &amp; Family Guide</a>
+                <a href="/resources#faqs">FAQs</a>
               </li>
               <li>
-                <a href="/living">Cottages &amp; Guest Suites</a>
+                <a href="/resources#guide">Visit &amp; Relocation Guide</a>
               </li>
               <li>
-                <a href="/media">Photos &amp; Video Tours</a>
+                <a href="/resources#privacy">Privacy &amp; Standards</a>
               </li>
               <li>
-                <a href={`mailto:${cedarContact.email}`}>
-                  <Mail aria-hidden="true" /> {cedarContact.email}
-                </a>
-              </li>
-              <li>
-                <a href={`tel:${cedarContact.phoneLink}`}>
-                  <Phone aria-hidden="true" /> {cedarContact.phoneNumber}
-                </a>
-              </li>
-              <li>
-                <a href="/contact" className="footer-cta-link">
-                  Arrange a visit <ArrowRight aria-hidden="true" />
-                </a>
+                <a href="/contact">Plan a visit</a>
               </li>
             </ul>
           </div>
@@ -140,12 +170,10 @@ export function SiteLayout({ children }: { children: ReactNode }) {
 
         <div className="container footer-bottom">
           <span>
-            © {new Date().getFullYear()} Cedar Retreat Nanyuki – Retirement Living. All rights
-            reserved.
+            © {new Date().getFullYear()} Cedar Retreat Nanyuki – Retirement Living. Retire Well.
+            Live Fully. Beneath Mount Kenya.
           </span>
-          <a href="#top">
-            Back to top <ArrowDown aria-hidden="true" />
-          </a>
+          <a href="#top">Back to top</a>
         </div>
       </footer>
     </div>

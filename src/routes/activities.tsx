@@ -1,5 +1,4 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowRight, Compass, Dumbbell, Leaf, Mountain, Sparkles, Users } from "lucide-react";
 
 import { SiteLayout } from "@/components/SiteLayout";
 import { VisitFormSection } from "@/components/VisitFormSection";
@@ -17,128 +16,106 @@ export const Route = createFileRoute("/activities")({
 });
 
 function ActivitiesPage() {
-  const lifestyle = [
-    {
-      icon: Dumbbell,
-      title: "Heated Pool & Fitness Programmes",
-      description:
-        "Enjoy the heated swimming pool for relaxation, hydrotherapy, and low-impact exercise, alongside physiotherapy, mobility support, and massage therapy.",
-    },
-    {
-      icon: Users,
-      title: "Social Clubs & Community Events",
-      description:
-        "Vibrant community events, social clubs, cultural activities, educational talks, and resident-led interests weave friendship and purpose into everyday life.",
-    },
-    {
-      icon: Leaf,
-      title: "Garden Walks & Quiet Reflection",
-      description:
-        "Take morning walks through mature gardens and indigenous trees, share stories with friends over lunch, or relax in sunlit reading corners.",
-    },
-    {
-      icon: Sparkles,
-      title: "Multi-Generational Family Recreation",
-      description:
-        "Children’s play areas, family gathering spaces, and outdoor recreation facilities create cherished memories when children and grandchildren visit.",
-    },
-    {
-      icon: Compass,
-      title: "Golf, Equestrian & Nature Trails",
-      description:
-        "Beyond the community lies easy access to golf courses, social clubs, scenic nature trails, and equestrian facilities in Nanyuki.",
-    },
-    {
-      icon: Mountain,
-      title: "Wildlife & Conservation Excursions",
-      description:
-        "Embark on unforgettable excursions to Ol Pejeta Conservancy, Lewa Wildlife Conservancy, Solio Ranch, Ngare Ndare Forest, Mount Kenya National Park, and Samburu National Reserve.",
-    },
-  ];
-
   return (
     <SiteLayout>
-      <section className="page-hero">
+      <section className="page-header-band">
         <div className="container">
-          <p className="section-kicker section-kicker-light">
-            <span /> Activities &amp; Lifestyle
-          </p>
-          <h1>Every day offers new opportunities to connect, explore, and live fully.</h1>
-          <p className="page-hero-lead">
-            From morning walks and heated pool hydrotherapy to wildlife excursions across Laikipia
-            and Mount Kenya, life at Cedar Retreat is rich with choice and discovery.
+          <h1>Activities, Wellness &amp; Discovery</h1>
+          <p className="page-header-lead">
+            What truly distinguishes Cedar Retreat is its commitment to creating a lifestyle rather
+            than simply providing accommodation—where wellness, friendship, security, and purpose
+            are woven into everyday life.
           </p>
         </div>
       </section>
 
-      <section className="section-space">
-        <div className="container">
-          <div className="living-heading-row">
-            <div>
-              <p className="section-kicker">
-                <span /> Everyday Engagement
-              </p>
-              <h2 className="section-heading">Wellness, friendship, and adventure.</h2>
-            </div>
-            <p className="body-copy living-intro">
-              Residents become part of an active, welcoming community where personal interests and
-              outdoor discovery thrive.
+      <section className="section-band">
+        <div className="container split-grid">
+          <div className="prose-measure">
+            <h2 className="editorial-heading">Wellness, Community &amp; Everyday Life</h2>
+            <p>
+              Whether enjoying a quiet morning walk through the gardens, sharing stories with
+              friends over lunch, relaxing by the heated pool, or participating in resident-led
+              interests, every day offers the opportunity to live fully and age gracefully.
             </p>
+            <ul className="ruled-list">
+              <li className="ruled-list-item">
+                <h3>Heated Pool &amp; Wellness Programmes</h3>
+                <p>
+                  Hydrotherapy, low-impact exercise, physiotherapy, fitness programmes, mobility
+                  support, and massage therapy.
+                </p>
+              </li>
+              <li className="ruled-list-item">
+                <h3>Social Clubs &amp; Cultural Events</h3>
+                <p>
+                  Community events, social clubs, cultural activities, educational talks, and
+                  resident-led interest groups.
+                </p>
+              </li>
+              <li className="ruled-list-item">
+                <h3>Multi-Generational Family Spaces</h3>
+                <p>
+                  Children’s play areas, family gathering spaces, and outdoor recreation facilities
+                  for visiting children and grandchildren.
+                </p>
+              </li>
+            </ul>
           </div>
-
-          <div className="activities-grid">
-            {lifestyle.map((item) => {
-              const Icon = item.icon;
-              return (
-                <article key={item.title} className="info-card">
-                  <span className="card-icon">
-                    <Icon aria-hidden="true" />
-                  </span>
-                  <h3>{item.title}</h3>
-                  <p>{item.description}</p>
-                </article>
-              );
-            })}
+          <div className="split-media">
+            <figure>
+              <img
+                src={cedarPhotos.writingNook.src}
+                alt={cedarPhotos.writingNook.alt}
+                loading="lazy"
+              />
+              <figcaption>Quiet sunlit corner for reading, writing, and personal hobbies</figcaption>
+            </figure>
           </div>
         </div>
       </section>
 
-      <section className="living-section section-space">
-        <div className="container welcome-grid">
-          <div className="welcome-copy">
-            <p className="section-kicker">
-              <span /> An Extraordinary Destination
+      <section className="section-band section-band-muted">
+        <div className="container split-grid split-grid-reverse">
+          <div className="prose-measure">
+            <h2 className="editorial-heading">Wildlife Excursions &amp; Outdoor Recreation</h2>
+            <p>
+              Beyond the community itself lies an extraordinary lifestyle destination. Residents
+              enjoy easy access to golf courses, social clubs, nature trails, equestrian facilities,
+              and some of East Africa’s most spectacular wildlife and conservation areas.
             </p>
-            <h2 className="section-heading">East Africa’s finest conservancies at your doorstep.</h2>
-            <p className="body-copy">
-              Whether spending a quiet afternoon with visiting grandchildren or joining fellow
-              residents on an excursion to Ol Pejeta, Lewa, Solio Ranch, Ngare Ndare Forest, Mount
-              Kenya National Park, or Samburu National Reserve, every day invites lifelong learning
-              and joy.
+            <ul className="ruled-list">
+              <li className="ruled-list-item">
+                <h3>Conservancies &amp; National Parks</h3>
+                <p>
+                  Excursions to Ol Pejeta Conservancy, Lewa Wildlife Conservancy, Solio Ranch, Ngare
+                  Ndare Forest, Mount Kenya National Park, and Samburu National Reserve.
+                </p>
+              </li>
+              <li className="ruled-list-item">
+                <h3>Local Clubs &amp; Trails</h3>
+                <p>
+                  Easy access to Nanyuki golf courses, social clubs, scenic nature trails, and
+                  equestrian facilities.
+                </p>
+              </li>
+            </ul>
+            <p className="photo-placeholder-note">
+              Photography note: Additional on-site activity and excursion photography can be added
+              here when available.
             </p>
-            <a className="text-link" href="/contact">
-              Plan a visit to Cedar Retreat <ArrowRight aria-hidden="true" />
-            </a>
           </div>
-          <figure className="welcome-figure">
-            <img src={cedarPhotos.hero.src} alt={cedarPhotos.hero.alt} loading="lazy" />
-            <figcaption>
-              <span className="figure-mark">
-                <Users aria-hidden="true" />
-              </span>
-              <span>
-                <strong>A place to belong &amp; thrive</strong>
-                <small>Surrounded by comfort, friendship, and Mount Kenya</small>
-              </span>
-            </figcaption>
-          </figure>
+
+          <div className="split-media">
+            <figure>
+              <img src={cedarPhotos.hero.src} alt={cedarPhotos.hero.alt} loading="lazy" />
+              <figcaption>Sharing conversation and relaxed afternoons outdoors</figcaption>
+            </figure>
+          </div>
         </div>
       </section>
 
-      <VisitFormSection
-        heading="Experience the Cedar Retreat lifestyle."
-        description="Walk the gardens, see our wellness facilities, and meet our community in Nanyuki."
-      />
+      <VisitFormSection />
     </SiteLayout>
   );
 }
