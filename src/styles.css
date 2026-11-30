@@ -414,16 +414,13 @@
 
 .hero-panel-wrap {
   position: relative;
-  margin-top: -128px;
+  margin-top: 0;
   padding-bottom: 56px;
 }
 
 .hero-panel {
-  max-width: 720px;
-  padding: 40px 44px;
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 4px;
+  max-width: 860px;
+  padding: 42px 0 0;
 }
 
 .hero-panel h1 {
@@ -1115,11 +1112,11 @@
   }
 
   .hero-panel-wrap {
-    margin-top: -64px;
+    margin-top: 0;
   }
 
   .hero-panel {
-    padding: 28px 22px;
+    padding: 28px 0 0;
   }
 
   .section-band {
