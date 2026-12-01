@@ -16,6 +16,13 @@ import { Route as ContactRouteImport } from './routes/contact'
 import { Route as LivingRouteImport } from './routes/living'
 import { Route as MediaRouteImport } from './routes/media'
 import { Route as ResourcesRouteImport } from './routes/resources'
+import { Route as LangIndexRouteImport } from './routes/$lang/index'
+import { Route as LangAboutRouteImport } from './routes/$lang/about'
+import { Route as LangActivitiesRouteImport } from './routes/$lang/activities'
+import { Route as LangContactRouteImport } from './routes/$lang/contact'
+import { Route as LangLivingRouteImport } from './routes/$lang/living'
+import { Route as LangMediaRouteImport } from './routes/$lang/media'
+import { Route as LangResourcesRouteImport } from './routes/$lang/resources'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -52,6 +59,41 @@ const ResourcesRoute = ResourcesRouteImport.update({
   path: '/resources',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LangIndexRoute = LangIndexRouteImport.update({
+  id: '/$lang/',
+  path: '/$lang/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LangAboutRoute = LangAboutRouteImport.update({
+  id: '/$lang/about',
+  path: '/$lang/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LangActivitiesRoute = LangActivitiesRouteImport.update({
+  id: '/$lang/activities',
+  path: '/$lang/activities',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LangContactRoute = LangContactRouteImport.update({
+  id: '/$lang/contact',
+  path: '/$lang/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LangLivingRoute = LangLivingRouteImport.update({
+  id: '/$lang/living',
+  path: '/$lang/living',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LangMediaRoute = LangMediaRouteImport.update({
+  id: '/$lang/media',
+  path: '/$lang/media',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LangResourcesRoute = LangResourcesRouteImport.update({
+  id: '/$lang/resources',
+  path: '/$lang/resources',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -61,6 +103,13 @@ export interface FileRoutesByFullPath {
   '/living': typeof LivingRoute
   '/media': typeof MediaRoute
   '/resources': typeof ResourcesRoute
+  '/$lang/about': typeof LangAboutRoute
+  '/$lang/activities': typeof LangActivitiesRoute
+  '/$lang/contact': typeof LangContactRoute
+  '/$lang/living': typeof LangLivingRoute
+  '/$lang/media': typeof LangMediaRoute
+  '/$lang/resources': typeof LangResourcesRoute
+  '/$lang/': typeof LangIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -70,6 +119,13 @@ export interface FileRoutesByTo {
   '/living': typeof LivingRoute
   '/media': typeof MediaRoute
   '/resources': typeof ResourcesRoute
+  '/$lang/about': typeof LangAboutRoute
+  '/$lang/activities': typeof LangActivitiesRoute
+  '/$lang/contact': typeof LangContactRoute
+  '/$lang/living': typeof LangLivingRoute
+  '/$lang/media': typeof LangMediaRoute
+  '/$lang/resources': typeof LangResourcesRoute
+  '/$lang': typeof LangIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -80,6 +136,13 @@ export interface FileRoutesById {
   '/living': typeof LivingRoute
   '/media': typeof MediaRoute
   '/resources': typeof ResourcesRoute
+  '/$lang/about': typeof LangAboutRoute
+  '/$lang/activities': typeof LangActivitiesRoute
+  '/$lang/contact': typeof LangContactRoute
+  '/$lang/living': typeof LangLivingRoute
+  '/$lang/media': typeof LangMediaRoute
+  '/$lang/resources': typeof LangResourcesRoute
+  '/$lang/': typeof LangIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -91,6 +154,13 @@ export interface FileRouteTypes {
     | '/living'
     | '/media'
     | '/resources'
+    | '/$lang/about'
+    | '/$lang/activities'
+    | '/$lang/contact'
+    | '/$lang/living'
+    | '/$lang/media'
+    | '/$lang/resources'
+    | '/$lang/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -100,6 +170,13 @@ export interface FileRouteTypes {
     | '/living'
     | '/media'
     | '/resources'
+    | '/$lang/about'
+    | '/$lang/activities'
+    | '/$lang/contact'
+    | '/$lang/living'
+    | '/$lang/media'
+    | '/$lang/resources'
+    | '/$lang'
   id:
     | '__root__'
     | '/'
@@ -109,6 +186,13 @@ export interface FileRouteTypes {
     | '/living'
     | '/media'
     | '/resources'
+    | '/$lang/about'
+    | '/$lang/activities'
+    | '/$lang/contact'
+    | '/$lang/living'
+    | '/$lang/media'
+    | '/$lang/resources'
+    | '/$lang/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -119,6 +203,13 @@ export interface RootRouteChildren {
   LivingRoute: typeof LivingRoute
   MediaRoute: typeof MediaRoute
   ResourcesRoute: typeof ResourcesRoute
+  LangAboutRoute: typeof LangAboutRoute
+  LangActivitiesRoute: typeof LangActivitiesRoute
+  LangContactRoute: typeof LangContactRoute
+  LangLivingRoute: typeof LangLivingRoute
+  LangMediaRoute: typeof LangMediaRoute
+  LangResourcesRoute: typeof LangResourcesRoute
+  LangIndexRoute: typeof LangIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -172,6 +263,55 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ResourcesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/$lang/': {
+      id: '/$lang/'
+      path: '/$lang'
+      fullPath: '/$lang/'
+      preLoaderRoute: typeof LangIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/$lang/about': {
+      id: '/$lang/about'
+      path: '/$lang/about'
+      fullPath: '/$lang/about'
+      preLoaderRoute: typeof LangAboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/$lang/activities': {
+      id: '/$lang/activities'
+      path: '/$lang/activities'
+      fullPath: '/$lang/activities'
+      preLoaderRoute: typeof LangActivitiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/$lang/contact': {
+      id: '/$lang/contact'
+      path: '/$lang/contact'
+      fullPath: '/$lang/contact'
+      preLoaderRoute: typeof LangContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/$lang/living': {
+      id: '/$lang/living'
+      path: '/$lang/living'
+      fullPath: '/$lang/living'
+      preLoaderRoute: typeof LangLivingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/$lang/media': {
+      id: '/$lang/media'
+      path: '/$lang/media'
+      fullPath: '/$lang/media'
+      preLoaderRoute: typeof LangMediaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/$lang/resources': {
+      id: '/$lang/resources'
+      path: '/$lang/resources'
+      fullPath: '/$lang/resources'
+      preLoaderRoute: typeof LangResourcesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -183,6 +323,13 @@ const rootRouteChildren: RootRouteChildren = {
   LivingRoute: LivingRoute,
   MediaRoute: MediaRoute,
   ResourcesRoute: ResourcesRoute,
+  LangAboutRoute: LangAboutRoute,
+  LangActivitiesRoute: LangActivitiesRoute,
+  LangContactRoute: LangContactRoute,
+  LangLivingRoute: LangLivingRoute,
+  LangMediaRoute: LangMediaRoute,
+  LangResourcesRoute: LangResourcesRoute,
+  LangIndexRoute: LangIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

@@ -1,0 +1,337 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "about": "Über uns",
+    "living": "Wohnen",
+    "activities": "Aktivitäten",
+    "resources": "Ratgeber",
+    "media": "Medien",
+    "contact": "Kontakt",
+    "planVisit": "Besuch planen",
+    "openMenu": "Navigationsmenü öffnen",
+    "closeMenu": "Navigationsmenü schließen",
+    "call": "{{phone}} anrufen",
+    "languageLabel": "Sprache"
+  },
+  "footer": {
+    "aboutBlurb": "Cedar Retreat Nanyuki ist eine private Luxus-Seniorenresidenz am Fuße des Mount Kenya, sorgfältig gestaltet für aktive Menschen, die Komfort, Selbstbestimmung, Wohlbefinden und echte Gemeinschaft schätzen.",
+    "addressHeading": "Adresse & Kontakt",
+    "addressLine": "Nanyuki, Laikipia County, Kenia",
+    "mapLink": "Nanyuki auf Google Maps ansehen",
+    "quickLinksHeading": "Schnellzugriff",
+    "infoHeading": "Informationen",
+    "faqs": "Häufige Fragen",
+    "guide": "Besuchs- & Umzugsratgeber",
+    "privacy": "Datenschutz & Standards",
+    "copyright": "© {{year}} Cedar Retreat Nanyuki – Retirement Living. Gut im Ruhestand leben. Am Mount Kenya.",
+    "backToTop": "Nach oben"
+  },
+  "visitForm": {
+    "defaultHeading": "Besuch im Cedar Retreat Nanyuki planen",
+    "defaultDescription": "Ob Sie Cedar Retreat für sich selbst oder für Ihre Eltern in Betracht ziehen – unser Team freut sich auf persönliche Besuche und ruhige Gespräche.",
+    "telLabel": "Telefon & WhatsApp",
+    "emailLabel": "E-Mail",
+    "locationLabel": "Standort",
+    "locationValue": "Nanyuki, Kenia — Am Fuße des Mount Kenya",
+    "formTitle": "Besuch planen",
+    "formSubtitle": "Geben Sie uns kurz Bescheid – wir melden uns umgehend.",
+    "nameLabel": "Ihr Name",
+    "namePlaceholder": "Vollständiger Name",
+    "phoneLabel": "Ihre Telefonnummer",
+    "phonePlaceholder": "+49 ...",
+    "forLabel": "Für wen fragen Sie an?",
+    "optional": "Optional",
+    "forSelect": "Bitte wählen",
+    "forSelf": "Für mich selbst",
+    "forParent": "Für ein Elternteil oder Familienmitglied",
+    "forCouple": "Für ein Paar",
+    "dateLabel": "Gewünschtes Besuchsdatum",
+    "messageLabel": "Möchten Sie uns noch etwas mitteilen?",
+    "messagePlaceholder": "Ihre Fragen, Wunschtermine oder bevorzugte Wohnform",
+    "submit": "In WhatsApp fortfahren",
+    "note": "WhatsApp öffnet sich mit Ihrer vorbereiteten Anfrage. Bitte geben Sie keine vertraulichen Gesundheitsdaten an.",
+    "waGreeting": "Guten Tag Cedar Retreat Nanyuki, ich möchte gerne einen Besuch vereinbaren.",
+    "waName": "Name: {{name}}",
+    "waPhone": "Telefon: {{phone}}",
+    "waFor": "Anfrage für: {{forWho}}",
+    "waDate": "Wunschdatum: {{date}}",
+    "waMessage": "Nachricht: {{message}}"
+  },
+  "home": {
+    "meta": {
+      "title": "Cedar Retreat Nanyuki – Retirement Living | Gut leben am Mount Kenya",
+      "description": "Willkommen im Cedar Retreat Nanyuki, einer privaten Luxus-Ruhestandsgemeinschaft am Mount Kenya für aktive Erwachsene mit Fokus auf Komfort, Selbstständigkeit und Wohlbefinden."
+    },
+    "heroTitle": "Cedar Retreat Nanyuki",
+    "heroTagline": "Gut im Ruhestand leben. Voll und ganz. Am Mount Kenya.",
+    "heroCopy": "Willkommen im Cedar Retreat Nanyuki, einer privaten Luxus-Seniorengemeinschaft für aktive Menschen, die Komfort, Unabhängigkeit, Gesundheit und echte Begegnungen in einer der schönsten Regionen Afrikas suchen.",
+    "heroExplore": "Wohnformen entdecken",
+    "welcomeHeading": "Kein klassisches Altersheim. Ein Ort zum Aufblühen.",
+    "welcomeP1": "Eingebettet in die ruhige Landschaft von Nanyuki vor der eindrucksvollen Kulisse des Mount Kenya verbindet Cedar Retreat Natur, Gastfreundschaft, Wellness und Gemeinschaft zu einem erfüllenden Lebensabschnitt.",
+    "welcomeP2": "Die Bewohner genießen die Ruhe und Sicherheit einer professionell geführten Anlage und bewahren zugleich die Privatsphäre und Würde ihres eigenen Hauses – umgeben von gewachsenen Gärten, heimischen Bäumen und weiten Grünflächen.",
+    "welcomeLink": "Mehr über das Leben in Nanyuki",
+    "verandaCaption": "Schattige Veranda an den gepflegten Gärten von Cedar Retreat Nanyuki",
+    "quote": "„Im Cedar Retreat wird der Ruhestand als Zeit der Freiheit, Entdeckung und persönlichen Erfüllung neu gedacht – wo Selbstständigkeit geschätzt, Gesundheit gefördert und jeder Tag aktiv genossen wird.“",
+    "quoteCite": "Cedar Retreat Nanyuki – Retirement Living",
+    "residencesHeading": "Residenzen für selbstbestimmtes Wohnen",
+    "residencesIntro": "Jede Unterkunft fügt sich harmonisch in die Natur ein und bietet modernen Komfort, Sicherheit und individuellen Service.",
+    "residences": {
+      "singleTitle": "Single Ensuite Cottages",
+      "singleDesc": "Private, komfortable Cottages mit eigenem Bad und direktem Zugang zum Garten.",
+      "oneBedTitle": "One-Bedroom Cottages",
+      "oneBedDesc": "Großzügige Wohn- und Schlafbereiche für einen entspannten Alltag.",
+      "rondavelTitle": "Signature Rondavel Cottages",
+      "rondavelDesc": "Charaktervolle Rundhäuser unter heimischen Bäumen mit Blick Richtung Mount Kenya.",
+      "guestTitle": "Eigene Gästeunterkünfte für Familien",
+      "guestDesc": "Private Gästesuiten, damit Kinder, Enkel und Freunde komfortabel vor Ort übernachten können."
+    },
+    "residencesLink": "Details & Ausstattung der Cottages ansehen",
+    "livingRoomCaption": "Heller Wohnbereich im Cedar Retreat Nanyuki",
+    "wellnessFamilyHeading": "Gesundheit, Pflege und Familie im Mittelpunkt",
+    "wellnessTitle": "Wellness & Medizinische Versorgung",
+    "wellnessCopy": "Im Cedar Retreat dreht sich alles um Wohlbefinden: Ein beheizter Swimmingpool für Entspannung, Hydrotherapie und gelenkschonende Bewegung ergänzt ein umfassendes Wellness-Zentrum mit Physiotherapie, Fitnessprogrammen, Mobilitätsunterstützung, Massagen, Gesundheitsbildung und Prävention. Regelmäßige Gesundheitschecks, tägliche Pflegeunterstützung, wöchentliche Arztsprechstunden und Notfallpartnerschaften bieten verlässliche Sicherheit.",
+    "wellnessLink": "Gesundheits- & Familienratgeber",
+    "familyTitle": "Familienleben & Ausflüge in Laikipia",
+    "familyCopy": "Der Ruhestand soll Familienbande stärken. Gästeunterkünfte für Angehörige, Kinderspielbereiche, Treffpunkte und Freizeitanlagen heißen Generationenbesuche herzlich willkommen. Außerhalb der Anlage locken Golfplätze, Clubs, Naturpfade, Reitanlagen sowie Ausflüge nach Ol Pejeta, Lewa, Solio Ranch, Ngare Ndare Forest, in den Mount-Kenya-Nationalpark und ins Samburu-Reservat.",
+    "familyLink": "Aktivitäten & Ausflüge entdecken",
+    "galleryHeading": "Einblicke in Cedar Retreat",
+    "galleryLink": "Alle Fotos & Videos ansehen"
+  },
+  "about": {
+    "meta": {
+      "title": "Über uns | Cedar Retreat Nanyuki – Retirement Living",
+      "description": "Erfahren Sie mehr über Cedar Retreat Nanyuki – eine private Luxus-Seniorenresidenz am Mount Kenya mit Natur, Gastfreundschaft, Wellness und internationaler Atmosphäre."
+    },
+    "headerTitle": "Gut im Ruhestand leben. Voll und ganz. Am Mount Kenya.",
+    "headerLead": "Willkommen im Cedar Retreat Nanyuki, einer privaten Luxus-Ruhestandsgemeinschaft für aktive Menschen mit Anspruch auf Komfort, Selbstständigkeit, Gesundheit und Gemeinschaft.",
+    "storyHeading": "Kein klassisches Altersheim.",
+    "storyP1": "Es ist ein Ort, an dem Selbstständigkeit gefeiert, Wohlbefinden gefördert wird und jeder Tag neue Möglichkeiten für Begegnungen, Entdeckungen und Lebensfreude bietet.",
+    "storyP2": "Im Cedar Retreat wird der Ruhestand als Zeit der Freiheit und persönlichen Entfaltung neu definiert. Bewohner genießen die Geborgenheit einer professionell geführten Gemeinschaft bei voller Privatsphäre im eigenen Cottage, umgeben von Gärten, alten Bäumen und offenen Grünflächen.",
+    "storyLink": "Cottages & Wellness-Zentrum entdecken",
+    "gardenCaption": "Ruhige Sitzgelegenheiten im Garten unter schattigen Bäumen",
+    "locationHeading": "Kosmopolitisches Nanyuki & Gute Erreichbarkeit",
+    "nanyukiTitle": "Leben in Nanyuki",
+    "nanyukiCopy": "Cedar Retreat profitiert von seiner Lage in Nanyuki, einer der attraktivsten und weltoffensten Städte Kenias. Banken, Einkaufszentren, Apotheken, Restaurants, medizinische Einrichtungen und Dienstleister sind schnell erreichbar. Eine lebendige internationale Gemeinschaft aus Expats, Naturschützern, Unternehmern und Ruheständlern sorgt für ein offenes, vielfältiges Umfeld.",
+    "accessTitle": "Anbindung an Nairobi und weltweit",
+    "accessCopy": "Auch die Erreichbarkeit überzeugt: Der Flugplatz Nanyuki bietet bequeme Verbindungen nach Nairobi und darüber hinaus, während die internationalen Flughäfen Nairobis weltweite Reisen ermöglichen. So bleiben Sie für Familie aus dem Ausland und eigene Reisen stets bestens angebunden.",
+    "pillarsHeading": "Ein Lebensstil, nicht nur eine Unterkunft",
+    "pillarsIntro": "Cedar Retreat Nanyuki – Retirement Living ist ein Ort der Zugehörigkeit und Lebensqualität – um einen der schönsten Lebensabschnitte in Sicherheit, Freundschaft und vor der Kulisse des Mount Kenya zu genießen.",
+    "pillar1Title": "Selbstständigkeit & Privatsphäre",
+    "pillar1Copy": "Professionell betreute Sicherheit bei voller Wahrung Ihrer persönlichen Privatsphäre und Würde.",
+    "pillar2Title": "Medizinische Verlässlichkeit",
+    "pillar2Copy": "Tägliche Pflegeunterstützung vor Ort, wöchentliche Arztsprechstunden, Wellness-Checks und Notfallbereitschaft.",
+    "pillar3Title": "Familiennähe",
+    "pillar3Copy": "Eigene Gästeunterkünfte, Kinderspielbereiche und Begegnungsräume für entspannte Familienbesuche."
+  },
+  "living": {
+    "meta": {
+      "title": "Wohnen & Wellness | Cedar Retreat Nanyuki",
+      "description": "Entdecken Sie Single Ensuite Cottages, One-Bedroom Cottages, Signature Rondavel Cottages, Familiensuiten, beheizten Pool und Pflegeangebot im Cedar Retreat Nanyuki."
+    },
+    "headerTitle": "Wohnformen & Residenzen",
+    "headerLead": "Unsere durchdachten Residenzen bieten Komfort, Bequemlichkeit und Sicherheit für ein selbstbestimmtes Leben inmitten gepflegter Gärten.",
+    "cottages": [
+      {
+        "title": "Single Ensuite Cottages",
+        "description": "Private, geschmackvolle Residenzen mit hohem Wohnkomfort und Sicherheit für ein eigenständiges Leben.",
+        "specs": [
+          "Privates Schlafzimmer mit eigenem Bad und ebenerdiger Dusche",
+          "Direkte Einbindung in die Gartenanlage und Spazierwege",
+          "Moderner Wohnkomfort und individueller Service",
+          "Tägliche Pflegeunterstützung und Notfallzugang"
+        ]
+      },
+      {
+        "title": "One-Bedroom Cottages",
+        "description": "Geräumige Cottages mit getrenntem Wohn- und Schlafbereich – ideal für Einzelpersonen oder Paare mit Platzbedarf für Gäste und Hobbys.",
+        "specs": [
+          "Separater Wohnbereich und privates Schlafzimmer mit Bad",
+          "Helle Sitz- und Schreibbereiche am Tageslicht",
+          "Platz für eigene Möbel und persönliche Erinnerungsstücke",
+          "Voller Zugang zu beheiztem Pool, Wellness-Zentrum und Gastronomie"
+        ]
+      },
+      {
+        "title": "Signature Rondavel Cottages",
+        "description": "Charakteristische Rundhäuser, harmonisch eingebettet zwischen heimischen Bäumen am Fuße des Mount Kenya.",
+        "specs": [
+          "Unverwechselbare Architektur im grünen Gartenumfeld",
+          "Schattige Veranda für den Morgentee und entspannte Nachmittage",
+          "Moderne Ausstattung mit barrierefreundlichem Bad",
+          "Professionelle Sicherheit und Gartenpflege inklusive"
+        ]
+      },
+      {
+        "title": "Eigene Gästeunterkünfte für Familien",
+        "description": "Familie bleibt im Mittelpunkt: Eigene Gästesuiten ermöglichen Kindern, Enkeln und Freunden einen komfortablen Aufenthalt direkt in der Gemeinschaft.",
+        "specs": [
+          "Private Gästezimmer auf dem Gelände von Cedar Retreat",
+          "Zugang zu Kinderspielbereichen und Familientreffpunkten",
+          "Freizeitmöglichkeiten im Freien für alle Generationen",
+          "Kurze Wege zum Flugplatz Nanyuki für anreisende Angehörige"
+        ]
+      }
+    ],
+    "photoNote": "Fotohinweis: Weitere Außenaufnahmen der Signature Rondavel Cottages und des beheizten Pools folgen nach dem nächsten Fototermin vor Ort.",
+    "photoNoteLink": "Aktuelle Fotos und Videos ansehen",
+    "wellnessHeading": "Wellness-Zentrum & Medizinische Versorgung",
+    "wellnessIntro": "Im Cedar Retreat steht Ihre Gesundheit im Mittelpunkt – mit medizinischer Begleitung, die Selbstständigkeit erhält und Familien Sicherheit gibt.",
+    "poolTitle": "Beheizter Swimmingpool",
+    "poolDesc": "Für Entspannung, Hydrotherapie und gelenkschonende Bewegung.",
+    "centreTitle": "Umfassendes Wellness-Zentrum",
+    "centreDesc": "Physiotherapie, Fitnessprogramme, Mobilitätshilfe, Massagen, Gesundheitsbildung und Prävention.",
+    "nursingTitle": "Tägliche Pflege & Wöchentliche Arztsprechstunde",
+    "nursingDesc": "Regelmäßige Gesundheitschecks, tägliche Pflegepräsenz und wöchentliche Arztvisiten vor Ort.",
+    "hospitalTitle": "Klinik- & Notfallpartnerschaften",
+    "hospitalDesc": "Koordinierter Zugang zu Fachärzten, Nähe zu Kliniken in Nanyuki und verlässliche Notfallversorgung.",
+    "visitHeading": "Cottages und Wellness-Bereich besichtigen",
+    "visitDesc": "Vereinbaren Sie einen persönlichen Termin, um die Cottages und Gärten kennenzulernen."
+  },
+  "activities": {
+    "meta": {
+      "title": "Aktivitäten, Wellness & Ausflüge | Cedar Retreat Nanyuki",
+      "description": "Entdecken Sie Fitnessprogramme, Hydrotherapie, Clubs, Familienangebote und Safari-Ausflüge rund um Nanyuki und den Mount Kenya."
+    },
+    "headerTitle": "Aktivitäten, Wellness & Entdeckungen",
+    "headerLead": "Was Cedar Retreat auszeichnet, ist ein gelebter Lebensstil voller Gesundheit, Freundschaft, Sicherheit und Sinn.",
+    "everydayHeading": "Wellness, Gemeinschaft & Alltag",
+    "everydayCopy": "Ob beim ruhigen Morgenspaziergang durch die Gärten, beim gemeinsamen Mittagessen mit Freunden, am beheizten Pool oder in eigenen Interessengruppen – jeder Tag lädt zum aktiven Leben ein.",
+    "poolTitle": "Beheizter Pool & Wellness-Programme",
+    "poolDesc": "Hydrotherapie, gelenkschonendes Training, Physiotherapie, Fitness, Mobilitätsförderung und Massagen.",
+    "clubsTitle": "Clubs & Kulturelle Veranstaltungen",
+    "clubsDesc": "Gemeinschaftsevents, soziale Clubs, kulturelle Programme, Vorträge und von Bewohnern initiierte Gruppen.",
+    "familyTitle": "Generationenübergreifende Familienbereiche",
+    "familyDesc": "Kinderspielplätze, Familien-Treffpunkte und Outdoor-Freizeitflächen für Kinder und Enkelkinder.",
+    "nookCaption": "Ruhige, lichtdurchflutete Ecke zum Lesen und Schreiben",
+    "excursionsHeading": "Naturausflüge & Freizeitgestaltung",
+    "excursionsCopy": "Direkt vor der Tür erwarten Sie Golfplätze, Clubs, Wanderwege, Reitmöglichkeiten und einige der beeindruckendsten Schutzgebiete Ostafrikas.",
+    "parksTitle": "Schutzgebiete & Nationalparks",
+    "parksDesc": "Ausflüge zu Ol Pejeta Conservancy, Lewa Wildlife Conservancy, Solio Ranch, Ngare Ndare Forest, Mount Kenya Nationalpark und Samburu National Reserve.",
+    "localTitle": "Lokale Clubs & Wege",
+    "localDesc": "Bequemer Zugang zu Golfplätzen in Nanyuki, Clubs, Naturpfaden und Reitanlagen.",
+    "photoNote": "Fotohinweis: Weitere Aufnahmen von Aktivitäten und Ausflügen werden ergänzt, sobald sie vorliegen.",
+    "outdoorsCaption": "Gemeinsame Gespräche und entspannte Nachmittage im Freien"
+  },
+  "resources": {
+    "meta": {
+      "title": "Ratgeber & Informationen | Cedar Retreat Nanyuki",
+      "description": "Praktische Infos zu Wellness, Pflege, Arztsprechstunden, Anreise über den Flugplatz Nanyuki, Gästeunterkünften und häufigen Fragen."
+    },
+    "headerTitle": "Ratgeber & Familieninformationen",
+    "headerLead": "Hilfreiche Orientierung für künftige Bewohner sowie für erwachsene Kinder, die einen Besuch oder Umzug aus Nairobi oder dem Ausland planen.",
+    "guideHeading": "Einen Besuch oder Umzug planen",
+    "guideIntro": "Ob für Sie selbst oder für ein Elternteil – unser Team begleitet jeden Schritt ruhig und unverbindlich.",
+    "step1Title": "1. Kontakt mit unserem Team aufnehmen",
+    "step1Desc": "Schreiben Sie an info@cedarretreat.org, rufen Sie +254 185 424 632 an oder senden Sie eine WhatsApp-Nachricht.",
+    "step2Title": "2. Anreise über Flugplatz Nanyuki oder Straße",
+    "step2Desc": "Der Flugplatz Nanyuki verbindet bequem mit Nairobi; internationale Flüge sind über die großen Flughäfen Nairobis leicht erreichbar.",
+    "step3Title": "3. Cottages & Wellness-Zentrum besichtigen",
+    "step3Desc": "Lernen Sie Single Ensuite, One-Bedroom und Signature Rondavel Cottages sowie Pool und Wellness-Zentrum kennen.",
+    "step4Title": "4. Familienbesuche & Ankommen",
+    "step4Desc": "Eigene Gästeunterkünfte, Kinderspielbereiche und Gemeinschaftsräume sorgen dafür, dass Angehörige jederzeit willkommen sind.",
+    "brochureLabel": "Broschüre & Unterlagen:",
+    "brochureText": "Informationsmappen, Grundrisse und Preisübersichten stellen wir gerne persönlich zur Verfügung. Fordern Sie diese an unter",
+    "brochureOr": "oder über",
+    "brochureContactLink": "unsere Kontaktseite",
+    "faqsHeading": "Häufig gestellte Fragen",
+    "faqsIntro": "Antworten auf wichtige Fragen zu Wohnformen, medizinischer Betreuung, Familienbesuchen und dem Leben in Nanyuki.",
+    "callLabel": "{{phone}} anrufen",
+    "emailLabel": "E-Mail an {{email}}",
+    "faqs": [
+      {
+        "question": "Welche Wohnformen bietet Cedar Retreat Nanyuki?",
+        "answer": "Cedar Retreat bietet Single Ensuite Cottages, One-Bedroom Cottages und Signature Rondavel Cottages – alle eingebettet in gepflegte Gärten mit modernen Annehmlichkeiten und individuellem Service."
+      },
+      {
+        "question": "Welche Wellness- und Gesundheitsleistungen gibt es vor Ort?",
+        "answer": "Ein beheizter Swimmingpool, ein umfassendes Wellness-Zentrum (Physiotherapie, Fitness, Mobilitätshilfe, Massagen, Prävention), tägliche Pflegeunterstützung, wöchentliche Arztsprechstunden und Notfallpartnerschaften sorgen für umfassende Sicherheit."
+      },
+      {
+        "question": "Können Familie und Enkelkinder zu Besuch kommen und übernachten?",
+        "answer": "Ja. Eigene Gästeunterkünfte ermöglichen Kindern, Enkeln und Freunden einen komfortablen Aufenthalt innerhalb der Anlage, ergänzt durch Spiel- und Freizeitbereiche."
+      },
+      {
+        "question": "Was bietet die Umgebung von Nanyuki?",
+        "answer": "Golfplätze, Clubs, Naturpfade, Reitanlagen sowie Ausflüge nach Ol Pejeta, Lewa, Solio Ranch, Ngare Ndare, Mount Kenya und Samburu. Zudem bietet Nanyuki Banken, Einkaufszentren, Apotheken, Restaurants und Kliniken."
+      },
+      {
+        "question": "Wie gut ist Cedar Retreat international erreichbar?",
+        "answer": "Über den Flugplatz Nanyuki bestehen schnelle Verbindungen zu den internationalen Flughäfen in Nairobi. In Nanyuki lebt zudem eine herzliche internationale Gemeinschaft."
+      },
+      {
+        "question": "Wie können wir einen Besuch vereinbaren?",
+        "answer": "Schreiben Sie an info@cedarretreat.org, rufen Sie +254 185 424 632 an oder nutzen Sie das Formular auf unserer Kontaktseite für eine WhatsApp-Anfrage."
+      }
+    ],
+    "privacyHeading": "Datenschutz & Anfragestandards",
+    "privacyCopy": "Cedar Retreat Nanyuki achtet die Privatsphäre und Würde jedes Bewohners und jeder Familie. Ihre Angaben im Besuchsformular dienen ausschließlich zur Terminvereinbarung und Beantwortung Ihrer Fragen."
+  },
+  "media": {
+    "meta": {
+      "title": "Fotos & Videos | Cedar Retreat Nanyuki – Retirement Living",
+      "description": "Entdecken Sie Fotos und Videorundgänge von Cedar Retreat Nanyuki – Cottages, Veranden, Bäder und Gärten am Mount Kenya."
+    },
+    "headerTitle": "Fotos & Videorundgänge",
+    "headerLead": "Lernen Sie Cedar Retreat Nanyuki kennen – ideal auch für Angehörige, die sich vorab aus Nairobi oder dem Ausland informieren.",
+    "videosHeading": "Videorundgänge",
+    "videosIntro": "Ein Rundgang durch die Gartenanlage, Veranden und Residenzen von Cedar Retreat Nanyuki.",
+    "videoFallback": "Ihr Browser unterstützt keine Videowiedergabe.",
+    "video1Title": "Einblick in Cedar Retreat",
+    "video2Title": "Weitere Ansichten von Cedar Retreat",
+    "galleryHeading": "Fotogalerie",
+    "galleryIntro": "Klicken Sie auf ein Foto, um es vergrößert anzuzeigen.",
+    "viewLarger": "Bild vergrößern: {{title}}",
+    "photoNote": "Fotohinweis: Weitere professionelle Aufnahmen des beheizten Pools, des Wellness-Zentrums und der Signature Rondavel Cottages sind geplant.",
+    "prev": "Zurück",
+    "next": "Weiter",
+    "close": "Schließen",
+    "galleryTitles": {
+      "livingRoom": "Raum zum Ankommen",
+      "sittingArea": "Ein Ort zum Verweilen",
+      "writingNook": "Eine ruhige, helle Ecke",
+      "bedroom": "Ein komfortables Schlafzimmer",
+      "veranda": "Veranda am Garten",
+      "gardenPatio": "Zeit im Freien",
+      "bathroom": "Badezimmer",
+      "bathroomVanity": "Waschtischbereich",
+      "hero": "Gemeinsame Momente"
+    },
+    "photoAlts": {
+      "hero": "Zwei ältere Menschen im entspannten Gespräch auf einer Gartenveranda",
+      "livingRoom": "Gemütlicher Wohn- und Schlafraum im Cedar Retreat",
+      "sittingArea": "Heller Raum zum Sitzen und Entspannen",
+      "bathroom": "Geräumiges Bad mit ebenerdiger Dusche",
+      "veranda": "Schattige Veranda neben dem Garten",
+      "writingNook": "Schreibtisch an einem hellen Fenster",
+      "bedroom": "Schlafzimmer mit bequemem Bett und Sitzgelegenheit",
+      "gardenPatio": "Sitzbereich im Grünen zwischen Bäumen und Pflanzen",
+      "bathroomVanity": "Badezimmerwaschtisch mit Doppelwaschbecken"
+    }
+  },
+  "contact": {
+    "meta": {
+      "title": "Kontakt & Besuch | Cedar Retreat Nanyuki – Retirement Living",
+      "description": "Kontaktieren Sie Cedar Retreat Nanyuki unter info@cedarretreat.org oder +254 185 424 632 für Fragen oder eine Besichtigung."
+    },
+    "headerTitle": "Kontakt & Besuch planen",
+    "headerLead": "Ob für Sie selbst oder für Ihre Eltern – erreichen Sie uns telefonisch, per E-Mail oder über WhatsApp.",
+    "directHeading": "Direktkontakt & Standort",
+    "telTitle": "Telefon",
+    "emailTitle": "E-Mail",
+    "waTitle": "WhatsApp",
+    "waLink": "Nachricht per WhatsApp senden",
+    "addressTitle": "Adresse & Anreise",
+    "travelNote": "Bequem angebunden über den Flugplatz Nanyuki an die nationalen und internationalen Flughäfen Nairobis.",
+    "mapsLink": "Nanyuki in Google Maps öffnen",
+    "mapIframeTitle": "Karte von Nanyuki, Kenia"
+  },
+  "cookieNotice": {
+    "text": "Wir speichern lediglich Ihre gewählte Spracheinstellung in Ihrem Browser.",
+    "dismiss": "Schließen"
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "description": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+    "goHome": "Zur Startseite"
+  }
+}

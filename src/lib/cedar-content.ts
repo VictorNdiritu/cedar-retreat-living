@@ -73,13 +73,13 @@ export const cedarVideos = [
 ] as const;
 
 export const cedarNavigation = [
-  { label: "Home", to: "/" },
-  { label: "About", to: "/about" },
-  { label: "Living options", to: "/living" },
-  { label: "Activities", to: "/activities" },
-  { label: "Resources", to: "/resources" },
-  { label: "Media", to: "/media" },
-  { label: "Contact", to: "/contact" },
+  { key: "home", label: "Home", to: "/" },
+  { key: "about", label: "About", to: "/about" },
+  { key: "living", label: "Living options", to: "/living" },
+  { key: "activities", label: "Activities", to: "/activities" },
+  { key: "resources", label: "Resources", to: "/resources" },
+  { key: "media", label: "Media", to: "/media" },
+  { key: "contact", label: "Contact", to: "/contact" },
 ] as const;
 
 export const cedarContact = {

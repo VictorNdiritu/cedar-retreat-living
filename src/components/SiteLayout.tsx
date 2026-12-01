@@ -1,26 +1,107 @@
-import { useState, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { useRouterState } from "@tanstack/react-router";
 import { Menu, Phone, X } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
 import cedarRetreatLogo from "@/assets/cedar-retreat-logo-new.png";
+import { LanguageSelector } from "@/components/LanguageSelector";
+import {
+  buildLocalizedPath,
+  DEFAULT_LANG,
+  detectBrowserLanguage,
+  getLangFromPath,
+  getStoredLanguage,
+  savePreferredLanguage,
+  stripLangPrefix,
+  type SupportedLang,
+} from "@/i18n";
 import { cedarContact, cedarNavigation } from "@/lib/cedar-content";
 
-export function SiteLayout({ children }: { children: ReactNode }) {
+const COOKIE_DISMISSED_KEY = "cedar_cookie_notice_dismissed";
+
+export function SiteLayout({
+  children,
+  lang,
+}: {
+  children: ReactNode;
+  lang?: SupportedLang;
+}) {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [cookieDismissed, setCookieDismissed] = useState(true);
   const pathname = useRouterState({ select: (state) => state.location.pathname });
+  const { i18n, t } = useTranslation();
+
+  const urlLang = lang ?? getLangFromPath(pathname);
+  const basePath = stripLangPrefix(pathname);
+
+  // Keep i18next synchronized with explicit URL language on SSR & client
+  if (i18n.language !== urlLang && urlLang !== DEFAULT_LANG) {
+    void i18n.changeLanguage(urlLang);
+  }
+
+  useEffect(() => {
+    const isBot =
+      typeof navigator !== "undefined" &&
+      /bot|crawl|spider|slurp|googlebot|bingbot/i.test(navigator.userAgent);
+
+    let targetLang: SupportedLang = urlLang;
+
+    if (urlLang !== DEFAULT_LANG) {
+      // Explicit language URL (/fr/, /de/, /es/) always takes precedence
+      targetLang = urlLang;
+    } else if (!isBot) {
+      const stored = getStoredLanguage();
+      if (stored) {
+        targetLang = stored;
+      } else {
+        targetLang = detectBrowserLanguage();
+        if (targetLang !== DEFAULT_LANG) {
+          savePreferredLanguage(targetLang);
+        }
+      }
+    }
+
+    if (i18n.language !== targetLang) {
+      void i18n.changeLanguage(targetLang);
+    }
+    document.documentElement.lang = targetLang;
+  }, [urlLang, i18n]);
+
+  useEffect(() => {
+    try {
+      setCookieDismissed(window.localStorage.getItem(COOKIE_DISMISSED_KEY) === "1");
+    } catch {
+      setCookieDismissed(false);
+    }
+  }, []);
+
+  function dismissCookieNotice() {
+    setCookieDismissed(true);
+    try {
+      window.localStorage.setItem(COOKIE_DISMISSED_KEY, "1");
+    } catch {
+      // Ignore storage errors
+    }
+  }
+
+  const activeLang = (i18n.language as SupportedLang) || urlLang;
 
   function isActive(to: string) {
     if (to === "/") {
-      return pathname === "/";
+      return basePath === "/";
     }
-    return pathname === to || pathname.startsWith(`${to}/`);
+    return basePath === to || basePath.startsWith(`${to}/`);
   }
 
   return (
     <div className="site-shell" id="top">
       <header className="site-header">
         <div className="container nav-inner">
-          <a className="brand-link" href="/" aria-label="Cedar Retreat Nanyuki home">
+          <a
+            className="brand-link"
+            href={buildLocalizedPath("/", activeLang)}
+            aria-label="Cedar Retreat Nanyuki"
+          >
             <img className="brand-logo" src={cedarRetreatLogo} alt="Cedar Retreat Nanyuki" />
           </a>
 
@@ -28,29 +109,30 @@ export function SiteLayout({ children }: { children: ReactNode }) {
             {cedarNavigation.map((item) => (
               <a
                 key={item.to}
-                href={item.to}
+                href={buildLocalizedPath(item.to, activeLang)}
                 className={isActive(item.to) ? "nav-link-active" : undefined}
                 aria-current={isActive(item.to) ? "page" : undefined}
               >
-                {item.label}
+                {t(`nav.${item.key}`)}
               </a>
             ))}
           </nav>
 
           <div className="nav-actions">
+            <LanguageSelector currentPath={pathname} />
             <a className="nav-phone" href={`tel:${cedarContact.phoneLink}`}>
               <Phone size={17} aria-hidden="true" />
               <span>{cedarContact.phoneNumber}</span>
             </a>
-            <a className="nav-visit-btn" href="/contact">
-              Plan a visit
+            <a className="nav-visit-btn" href={buildLocalizedPath("/contact", activeLang)}>
+              {t("nav.planVisit")}
             </a>
           </div>
 
           <button
             type="button"
             className="mobile-menu-toggle"
-            aria-label="Open navigation menu"
+            aria-label={t("nav.openMenu")}
             aria-expanded={menuOpen}
             onClick={() => setMenuOpen(true)}
           >
@@ -60,16 +142,25 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       </header>
 
       {menuOpen && (
-        <div className="mobile-fullscreen-menu" role="dialog" aria-modal="true" aria-label="Navigation menu">
+        <div
+          className="mobile-fullscreen-menu"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Navigation menu"
+        >
           <div className="mobile-menu-header">
-            <a className="brand-link" href="/" onClick={() => setMenuOpen(false)}>
+            <a
+              className="brand-link"
+              href={buildLocalizedPath("/", activeLang)}
+              onClick={() => setMenuOpen(false)}
+            >
               <img className="brand-logo" src={cedarRetreatLogo} alt="Cedar Retreat Nanyuki" />
             </a>
             <button
               type="button"
               className="mobile-menu-toggle"
               style={{ display: "inline-flex" }}
-              aria-label="Close navigation menu"
+              aria-label={t("nav.closeMenu")}
               onClick={() => setMenuOpen(false)}
             >
               <X size={24} aria-hidden="true" />
@@ -80,22 +171,31 @@ export function SiteLayout({ children }: { children: ReactNode }) {
             {cedarNavigation.map((item) => (
               <a
                 key={item.to}
-                href={item.to}
+                href={buildLocalizedPath(item.to, activeLang)}
                 className={isActive(item.to) ? "nav-link-active" : undefined}
                 aria-current={isActive(item.to) ? "page" : undefined}
                 onClick={() => setMenuOpen(false)}
               >
-                {item.label}
+                {t(`nav.${item.key}`)}
               </a>
             ))}
           </nav>
 
           <div className="mobile-menu-footer">
+            <LanguageSelector
+              currentPath={pathname}
+              variant="mobile"
+              onSelect={() => setMenuOpen(false)}
+            />
             <a className="btn-outline" href={`tel:${cedarContact.phoneLink}`}>
-              Call {cedarContact.phoneNumber}
+              {t("nav.call", { phone: cedarContact.phoneNumber })}
             </a>
-            <a className="btn-primary" href="/contact" onClick={() => setMenuOpen(false)}>
-              Plan a visit
+            <a
+              className="btn-primary"
+              href={buildLocalizedPath("/contact", activeLang)}
+              onClick={() => setMenuOpen(false)}
+            >
+              {t("nav.planVisit")}
             </a>
           </div>
         </div>
@@ -106,27 +206,27 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       <footer className="site-footer">
         <div className="container footer-grid">
           <div>
-            <a className="footer-brand" href="/" aria-label="Back to Cedar Retreat home">
+            <a
+              className="footer-brand"
+              href={buildLocalizedPath("/", activeLang)}
+              aria-label="Cedar Retreat Nanyuki"
+            >
               <img src={cedarRetreatLogo} alt="Cedar Retreat Nanyuki" loading="lazy" />
             </a>
-            <p className="footer-about-blurb">
-              Cedar Retreat Nanyuki is a private luxury retirement community beneath Mount Kenya,
-              thoughtfully designed for active adults seeking comfort, independence, wellness, and
-              meaningful connections.
-            </p>
+            <p className="footer-about-blurb">{t("footer.aboutBlurb")}</p>
           </div>
 
           <div className="footer-col">
-            <h4>Address &amp; Contact</h4>
+            <h4>{t("footer.addressHeading")}</h4>
             <ul>
-              <li>Nanyuki, Laikipia County, Kenya</li>
+              <li>{t("footer.addressLine")}</li>
               <li>
                 <a
                   href="https://maps.google.com/?q=Nanyuki,Kenya"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  View Nanyuki on Google Maps
+                  {t("footer.mapLink")}
                 </a>
               </li>
               <li>
@@ -139,43 +239,55 @@ export function SiteLayout({ children }: { children: ReactNode }) {
           </div>
 
           <div className="footer-col">
-            <h4>Quick Links</h4>
+            <h4>{t("footer.quickLinksHeading")}</h4>
             <ul>
               {cedarNavigation.map((item) => (
                 <li key={item.to}>
-                  <a href={item.to}>{item.label}</a>
+                  <a href={buildLocalizedPath(item.to, activeLang)}>{t(`nav.${item.key}`)}</a>
                 </li>
               ))}
             </ul>
           </div>
 
           <div className="footer-col">
-            <h4>Information</h4>
+            <h4>{t("footer.infoHeading")}</h4>
             <ul>
               <li>
-                <a href="/resources#faqs">FAQs</a>
+                <a href={`${buildLocalizedPath("/resources", activeLang)}#faqs`}>
+                  {t("footer.faqs")}
+                </a>
               </li>
               <li>
-                <a href="/resources#guide">Visit &amp; Relocation Guide</a>
+                <a href={`${buildLocalizedPath("/resources", activeLang)}#guide`}>
+                  {t("footer.guide")}
+                </a>
               </li>
               <li>
-                <a href="/resources#privacy">Privacy &amp; Standards</a>
+                <a href={`${buildLocalizedPath("/resources", activeLang)}#privacy`}>
+                  {t("footer.privacy")}
+                </a>
               </li>
               <li>
-                <a href="/contact">Plan a visit</a>
+                <a href={buildLocalizedPath("/contact", activeLang)}>{t("nav.planVisit")}</a>
               </li>
             </ul>
           </div>
         </div>
 
         <div className="container footer-bottom">
-          <span>
-            © {new Date().getFullYear()} Cedar Retreat Nanyuki – Retirement Living. Retire Well.
-            Live Fully. Beneath Mount Kenya.
-          </span>
-          <a href="#top">Back to top</a>
+          <span>{t("footer.copyright", { year: new Date().getFullYear() })}</span>
+          <a href="#top">{t("footer.backToTop")}</a>
         </div>
       </footer>
+
+      {!cookieDismissed && (
+        <div className="cookie-banner" role="region" aria-label={t("footer.privacy")}>
+          <p>{t("cookieNotice.text")}</p>
+          <button type="button" className="btn-outline cookie-btn" onClick={dismissCookieNotice}>
+            {t("cookieNotice.dismiss")}
+          </button>
+        </div>
+      )}
     </div>
   );
 }
