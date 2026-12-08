@@ -110,6 +110,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           description:
             "A private luxury retirement community in Nanyuki, beneath Mount Kenya, designed for active adults seeking comfort, independence, wellness, and meaningful connections.",
           url: "https://cedarretreat.org",
+          hasMap: "https://share.google/854sPKVsVVkcymR3s",
           email: "info@cedarretreat.org",
           telephone: "+254185424632",
           address: {

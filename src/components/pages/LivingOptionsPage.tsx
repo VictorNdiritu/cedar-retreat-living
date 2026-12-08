@@ -21,6 +21,7 @@ export function LivingOptionsPage({ lang = DEFAULT_LANG }: { lang?: SupportedLan
     { src: cedarPhotos.livingRoom.src, alt: t("media.photoAlts.livingRoom") },
     { src: cedarPhotos.veranda.src, alt: t("media.photoAlts.veranda") },
     { src: cedarPhotos.sittingArea.src, alt: t("media.photoAlts.sittingArea") },
+    { src: cedarPhotos.writingNook.src, alt: t("media.photoAlts.writingNook") },
   ];
 
   return (

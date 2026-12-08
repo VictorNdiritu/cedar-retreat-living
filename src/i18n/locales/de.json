@@ -170,6 +170,16 @@
           "Freizeitmöglichkeiten im Freien für alle Generationen",
           "Kurze Wege zum Flugplatz Nanyuki für anreisende Angehörige"
         ]
+      },
+      {
+        "title": "Ihren Eigenen Wohnbereich / Cottage Individuell Gestalten",
+        "description": "Machen Sie Ihr Zuhause ganz zu Ihrem eigenen Ort. Gäste und Bewohner können ihr Cottage oder ihren Wohnbereich nach persönlichen Vorlieben und Bedürfnissen gestalten.",
+        "specs": [
+          "Individuell abgestimmte Raumaufteilung, Einrichtung und persönliche Akzente",
+          "Freiheit, geliebte Möbel, Bilder und Erinnerungsstücke von zu Hause mitzubringen",
+          "Anpassbare Barrierefreiheit, Sitzgelegenheiten und Lichtverhältnisse",
+          "Persönliche Beratung mit unserem Team vor Ihrer Ankunft"
+        ]
       }
     ],
     "photoNote": "Fotohinweis: Weitere Außenaufnahmen der Signature Rondavel Cottages und des beheizten Pools folgen nach dem nächsten Fototermin vor Ort.",
@@ -202,6 +212,8 @@
     "clubsDesc": "Gemeinschaftsevents, soziale Clubs, kulturelle Programme, Vorträge und von Bewohnern initiierte Gruppen.",
     "familyTitle": "Generationenübergreifende Familienbereiche",
     "familyDesc": "Kinderspielplätze, Familien-Treffpunkte und Outdoor-Freizeitflächen für Kinder und Enkelkinder.",
+    "gardeningTitle": "Gartenarbeit",
+    "gardeningDesc": "Ein praktisches Naturerlebnis, bei dem Gäste aktiv mitpflanzen, Pflanzen pflegen, grundlegende Gartenpraxis erlernen und die Ruhe der Natur am Mount Kenya genießen können.",
     "nookCaption": "Ruhige, lichtdurchflutete Ecke zum Lesen und Schreiben",
     "excursionsHeading": "Naturausflüge & Freizeitgestaltung",
     "excursionsCopy": "Direkt vor der Tür erwarten Sie Golfplätze, Clubs, Wanderwege, Reitmöglichkeiten und einige der beeindruckendsten Schutzgebiete Ostafrikas.",
@@ -209,7 +221,6 @@
     "parksDesc": "Ausflüge zu Ol Pejeta Conservancy, Lewa Wildlife Conservancy, Solio Ranch, Ngare Ndare Forest, Mount Kenya Nationalpark und Samburu National Reserve.",
     "localTitle": "Lokale Clubs & Wege",
     "localDesc": "Bequemer Zugang zu Golfplätzen in Nanyuki, Clubs, Naturpfaden und Reitanlagen.",
-    "photoNote": "Fotohinweis: Weitere Aufnahmen von Aktivitäten und Ausflügen werden ergänzt, sobald sie vorliegen.",
     "outdoorsCaption": "Gemeinsame Gespräche und entspannte Nachmittage im Freien"
   },
   "resources": {

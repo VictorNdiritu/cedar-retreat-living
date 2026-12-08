@@ -88,6 +88,7 @@ export const cedarContact = {
   phoneLink: "+254185424632",
   whatsappLink: "254185424632",
   location: "Nanyuki, Kenya — Beneath Mount Kenya",
+  googleMapsUrl: "https://share.google/854sPKVsVVkcymR3s",
 } as const;
 
 export const cedarFaqs = [

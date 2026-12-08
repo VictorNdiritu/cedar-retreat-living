@@ -35,6 +35,10 @@ export function ActivitiesPage({ lang = DEFAULT_LANG }: { lang?: SupportedLang }
                 <h3>{t("activities.familyTitle")}</h3>
                 <p>{t("activities.familyDesc")}</p>
               </li>
+              <li className="ruled-list-item">
+                <h3>{t("activities.gardeningTitle")}</h3>
+                <p>{t("activities.gardeningDesc")}</p>
+              </li>
             </ul>
           </div>
           <div className="split-media">
@@ -65,7 +69,6 @@ export function ActivitiesPage({ lang = DEFAULT_LANG }: { lang?: SupportedLang }
                 <p>{t("activities.localDesc")}</p>
               </li>
             </ul>
-            <p className="photo-placeholder-note">{t("activities.photoNote")}</p>
           </div>
 
           <div className="split-media">

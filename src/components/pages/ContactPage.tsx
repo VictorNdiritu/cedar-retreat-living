@@ -85,7 +85,7 @@ export function ContactPage({ lang = DEFAULT_LANG }: { lang?: SupportedLang }) {
                 <p style={{ marginTop: "8px" }}>
                   <a
                     className="quiet-link"
-                    href="https://maps.google.com/?q=Nanyuki,Kenya"
+                    href={cedarContact.googleMapsUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                   >

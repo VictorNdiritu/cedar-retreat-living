@@ -170,6 +170,16 @@
           "Instalaciones recreativas al aire libre para varias generaciones",
           "Cercanía al aeródromo de Nanyuki para familiares que viajan"
         ]
+      },
+      {
+        "title": "Personalice Su Propio Espacio / Cottage",
+        "description": "Haga que su residencia sea verdaderamente suya. Los huéspedes y residentes pueden personalizar su cottage o espacio de vida según sus gustos, rutinas y necesidades.",
+        "specs": [
+          "Distribución interior, mobiliario y detalles decorativos a su medida",
+          "Libertad para traer sus muebles favoritos, cuadros y recuerdos personales",
+          "Opciones adaptables de accesibilidad, asientos e iluminación",
+          "Asesoramiento dedicado con nuestro equipo antes de su llegada"
+        ]
       }
     ],
     "photoNote": "Nota fotográfica: Próximamente se añadirán fotografías exteriores adicionales de los Signature Rondavel Cottages y de la piscina climatizada.",
@@ -202,6 +212,8 @@
     "clubsDesc": "Eventos comunitarios, clubes sociales, actividades culturales, charlas educativas y grupos de interés.",
     "familyTitle": "Espacios familiares multigeneracionales",
     "familyDesc": "Áreas de juego infantiles, espacios de reunión familiar y zonas recreativas al aire libre para visitas de hijos y nietos.",
+    "gardeningTitle": "Jardinería",
+    "gardeningDesc": "Una experiencia práctica donde los huéspedes pueden participar en la siembra, el cuidado de plantas, el aprendizaje de técnicas básicas de jardinería y la conexión con la naturaleza bajo el monte Kenia.",
     "nookCaption": "Rincón luminoso y tranquilo para leer, escribir y disfrutar de aficiones",
     "excursionsHeading": "Excursiones de naturaleza y ocio",
     "excursionsCopy": "Más allá de la comunidad se abre un destino extraordinario: campos de golf, clubes sociales, senderos naturales, hípica y algunas de las reservas de fauna más espectaculares de África Oriental.",
@@ -209,7 +221,6 @@
     "parksDesc": "Excursiones a Ol Pejeta Conservancy, Lewa Wildlife Conservancy, Solio Ranch, el bosque de Ngare Ndare, el Parque Nacional del Monte Kenia y la Reserva Nacional de Samburu.",
     "localTitle": "Clubes locales y senderos",
     "localDesc": "Fácil acceso a campos de golf en Nanyuki, clubes sociales, rutas naturales y centros ecuestres.",
-    "photoNote": "Nota fotográfica: Se incorporarán fotografías adicionales de actividades y excursiones cuando estén disponibles.",
     "outdoorsCaption": "Conversaciones y tardes tranquilas al aire libre"
   },
   "resources": {

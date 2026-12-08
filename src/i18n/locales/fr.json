@@ -170,6 +170,16 @@
           "Installations de loisirs en plein air pour toute la famille",
           "Proximité immédiate de l’aérodrome de Nanyuki pour vos visiteurs"
         ]
+      },
+      {
+        "title": "Personnalisez Votre Propre Espace / Cottage",
+        "description": "Faites de votre résidence un lieu qui vous ressemble. Les résidents et invités peuvent personnaliser leur cottage selon leurs goûts, leurs habitudes et leurs besoins de confort.",
+        "specs": [
+          "Aménagement intérieur, mobilier et décoration adaptés à vos préférences",
+          "Liberté d’apporter vos meubles, œuvres d’art et souvenirs personnels",
+          "Ajustements sur mesure pour l’accessibilité, l’assise et l’éclairage",
+          "Accompagnement dédié avec notre équipe avant votre arrivée"
+        ]
       }
     ],
     "photoNote": "Note photographique : Des vues extérieures complémentaires des Cottages Rondavel Signature et de la piscine chauffée seront ajoutées prochainement.",
@@ -202,6 +212,8 @@
     "clubsDesc": "Événements communautaires, clubs, activités culturelles, conférences et groupes d’intérêt animés par les résidents.",
     "familyTitle": "Espaces familiaux intergénérationnels",
     "familyDesc": "Aires de jeux pour enfants, salons familiaux et équipements de plein air pour accueillir enfants et petits-enfants.",
+    "gardeningTitle": "Jardinage",
+    "gardeningDesc": "Une activité pratique et apaisante permettant de participer aux plantations, d’entretenir les plantes et massifs, d’apprendre les bases du jardinage et de se reconnecter à la nature au pied du mont Kenya.",
     "nookCaption": "Coin lecture lumineux pour écrire, lire et cultiver ses passions",
     "excursionsHeading": "Excursions nature & Loisirs en plein air",
     "excursionsCopy": "Au-delà du domaine s’ouvre une destination d’exception : golf, clubs sociaux, sentiers pédestres, centres équestres et réserves naturelles parmi les plus spectaculaires d’Afrique de l’Est.",
@@ -209,7 +221,6 @@
     "parksDesc": "Excursions vers Ol Pejeta Conservancy, Lewa Wildlife Conservancy, Solio Ranch, la forêt de Ngare Ndare, le parc national du mont Kenya et la réserve nationale de Samburu.",
     "localTitle": "Clubs locaux & Sentiers",
     "localDesc": "Accès facile aux parcours de golf de Nanyuki, clubs sociaux, sentiers de promenade et infrastructures équestres.",
-    "photoNote": "Note photographique : D’autres photographies d’activités et d’excursions seront ajoutées dès qu’elles seront disponibles.",
     "outdoorsCaption": "Moments de partage et après-midis paisibles en plein air"
   },
   "resources": {

@@ -222,7 +222,7 @@ export function SiteLayout({
               <li>{t("footer.addressLine")}</li>
               <li>
                 <a
-                  href="https://maps.google.com/?q=Nanyuki,Kenya"
+                  href={cedarContact.googleMapsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                 >
