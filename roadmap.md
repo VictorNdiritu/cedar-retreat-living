@@ -1,8 +1,8 @@
 # Cedar Retreat website roadmap
 
-- [ ] Send visit requests through the supplied Formspree form and use a non-WhatsApp submit label.
-- [ ] Use the new logo, improve hero photo visibility, and add info@cedarretreat.org to contact points.
-- [ ] Replace page copy with the supplied retirement-living details while preserving both living options and the approved tagline.
-- [ ] Make every public page link request a complete page load while keeping all seven routes independently addressable.
-- [ ] Create a sitemap and connect it to robots.txt once the public website address is confirmed.
-- [ ] Verify desktop/mobile rendering, full-page navigation, contact details, and route tests.
+- [ ] Send visit requests through Formspree with a clear, non-WhatsApp submit label.
+- [ ] Add Gardening to Activities and remove its photography notice.
+- [ ] Add a Customise Your Own Space option alongside the existing accommodation choices.
+- [ ] Use the confirmed public domain in the sitemap and robots.txt.
+- [ ] Verify Google Business Profile details and update only after confirming the exact location and proposed values.
+- [ ] Verify the changed pages on desktop and mobile, and run relevant route and form tests.
