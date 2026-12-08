@@ -92,7 +92,7 @@
     "livingRoomCaption": "Bright interior living space at Cedar Retreat Nanyuki",
     "wellnessFamilyHeading": "Wellness, healthcare, and family at the heart",
     "wellnessTitle": "Wellness & Healthcare Accessibility",
-    "wellnessCopy": "Life at Cedar Retreat revolves around wellness. Residents enjoy a heated swimming pool for relaxation, hydrotherapy, and low-impact exercise, alongside a comprehensive wellness centre providing physiotherapy, fitness programmes, mobility support, massage therapy, health education, and preventative wellness. Regular wellness assessments, daily nursing support, weekly doctor clinics, and strategic emergency response partnerships keep quality healthcare always within reach.",
+    "wellnessCopy": "Life at Cedar Retreat revolves around wellness. Residents enjoy a heated swimming pool for relaxation, hydrotherapy, and low-impact exercise, alongside a comprehensive wellness centre providing physiotherapy, fitness programmes, mobility support, massage therapy, health education, and preventative wellness. Regular wellness assessments and strategic emergency response partnerships keep quality healthcare always within reach.",
     "wellnessLink": "Healthcare & family guide",
     "familyTitle": "Family Life & Laikipia Excursions",
     "familyCopy": "Retirement should strengthen family relationships rather than create distance. Dedicated family guest accommodation, children’s play areas, family gathering spaces, and outdoor recreation facilities welcome multi-generational visits. Beyond the community, residents enjoy golf courses, social clubs, nature trails, equestrian facilities, and excursions to Ol Pejeta, Lewa, Solio Ranch, Ngare Ndare Forest, Mount Kenya National Park, and Samburu National Reserve.",
@@ -122,7 +122,7 @@
     "pillar1Title": "Independence & Privacy",
     "pillar1Copy": "Professionally managed community peace and security while preserving the privacy and dignity of your own residence.",
     "pillar2Title": "Healthcare Confidence",
-    "pillar2Copy": "On-site daily nursing support, weekly doctor clinics, regular wellness assessments, and emergency response arrangements.",
+    "pillar2Copy": "Regular wellness assessments, coordinated access to medical professionals, and emergency response arrangements.",
     "pillar3Title": "Family Connection",
     "pillar3Copy": "Dedicated family guest accommodation, children’s play areas, and gathering spaces so loved ones visit comfortably."
   },
@@ -141,7 +141,7 @@
           "Private bedroom with ensuite bathroom and walk-in shower",
           "Seamless integration with mature gardens and walking paths",
           "Modern comforts and personalized community services",
-          "Daily nursing support and emergency response access"
+          "Emergency response access and proximity to Nanyuki healthcare"
         ]
       },
       {
@@ -193,8 +193,6 @@
     "poolDesc": "Designed for relaxation, hydrotherapy, and low-impact exercise.",
     "centreTitle": "Comprehensive Wellness Centre",
     "centreDesc": "Physiotherapy, fitness programmes, mobility support, massage therapy, health education, and preventative wellness services.",
-    "nursingTitle": "Daily Nursing & Weekly Doctor Clinics",
-    "nursingDesc": "Regular wellness assessments, daily nursing support, and weekly doctor clinics to help residents maintain active lifestyles with confidence.",
     "hospitalTitle": "Hospital & Emergency Partnerships",
     "hospitalDesc": "Coordinated access to medical professionals, proximity to Nanyuki healthcare facilities, and strategic emergency response arrangements.",
     "visitHeading": "Tour our cottages and wellness facilities",
@@ -229,7 +227,7 @@
   "resources": {
     "meta": {
       "title": "Resources & Family Guide | Cedar Retreat Nanyuki",
-      "description": "Information on wellness, daily nursing, weekly doctor clinics, Nanyuki Airstrip travel, family guest accommodation, and FAQs for Cedar Retreat Nanyuki."
+      "description": "Information on wellness, healthcare partnerships, Nanyuki Airstrip travel, family guest accommodation, and FAQs for Cedar Retreat Nanyuki."
     },
     "headerTitle": "Resources & Family Guide",
     "headerLead": "Practical information for adults considering Cedar Retreat Nanyuki and for adult children coordinating a visit or relocation from Nairobi or abroad.",
@@ -258,7 +256,7 @@
       },
       {
         "question": "What wellness and healthcare services are available on site?",
-        "answer": "Residents enjoy a heated swimming pool for relaxation, hydrotherapy, and low-impact exercise, alongside a comprehensive wellness centre offering physiotherapy, fitness programmes, mobility support, massage therapy, health education, and preventative wellness. Regular wellness assessments, daily nursing support, weekly doctor clinics, and emergency response arrangements provide complete peace of mind."
+        "answer": "Residents enjoy a heated swimming pool for relaxation, hydrotherapy, and low-impact exercise, alongside a comprehensive wellness centre offering physiotherapy, fitness programmes, mobility support, massage therapy, health education, and preventative wellness. Regular wellness assessments and emergency response arrangements provide complete peace of mind."
       },
       {
         "question": "Can family and grandchildren visit and stay within the community?",

@@ -100,7 +100,7 @@ export const cedarFaqs = [
   {
     question: "What wellness and healthcare services are available on site?",
     answer:
-      "Residents enjoy a heated swimming pool for relaxation, hydrotherapy, and low-impact exercise, alongside a comprehensive wellness centre offering physiotherapy, fitness programmes, mobility support, massage therapy, health education, and preventative wellness. Regular wellness assessments, daily nursing support, weekly doctor clinics, and emergency response arrangements provide complete peace of mind.",
+      "Residents enjoy a heated swimming pool for relaxation, hydrotherapy, and low-impact exercise, alongside a comprehensive wellness centre offering physiotherapy, fitness programmes, mobility support, massage therapy, health education, and preventative wellness. Regular wellness assessments and emergency response arrangements provide complete peace of mind.",
   },
   {
     question: "Can family and grandchildren visit and stay within the community?",

@@ -92,7 +92,7 @@
     "livingRoomCaption": "Heller Wohnbereich im Cedar Retreat Nanyuki",
     "wellnessFamilyHeading": "Gesundheit, Pflege und Familie im Mittelpunkt",
     "wellnessTitle": "Wellness & Medizinische Versorgung",
-    "wellnessCopy": "Im Cedar Retreat dreht sich alles um Wohlbefinden: Ein beheizter Swimmingpool für Entspannung, Hydrotherapie und gelenkschonende Bewegung ergänzt ein umfassendes Wellness-Zentrum mit Physiotherapie, Fitnessprogrammen, Mobilitätsunterstützung, Massagen, Gesundheitsbildung und Prävention. Regelmäßige Gesundheitschecks, tägliche Pflegeunterstützung, wöchentliche Arztsprechstunden und Notfallpartnerschaften bieten verlässliche Sicherheit.",
+    "wellnessCopy": "Im Cedar Retreat dreht sich alles um Wohlbefinden: Ein beheizter Swimmingpool für Entspannung, Hydrotherapie und gelenkschonende Bewegung ergänzt ein umfassendes Wellness-Zentrum mit Physiotherapie, Fitnessprogrammen, Mobilitätsunterstützung, Massagen, Gesundheitsbildung und Prävention. Regelmäßige Gesundheitschecks und Notfallpartnerschaften bieten verlässliche Sicherheit.",
     "wellnessLink": "Gesundheits- & Familienratgeber",
     "familyTitle": "Familienleben & Ausflüge in Laikipia",
     "familyCopy": "Der Ruhestand soll Familienbande stärken. Gästeunterkünfte für Angehörige, Kinderspielbereiche, Treffpunkte und Freizeitanlagen heißen Generationenbesuche herzlich willkommen. Außerhalb der Anlage locken Golfplätze, Clubs, Naturpfade, Reitanlagen sowie Ausflüge nach Ol Pejeta, Lewa, Solio Ranch, Ngare Ndare Forest, in den Mount-Kenya-Nationalpark und ins Samburu-Reservat.",
@@ -122,7 +122,7 @@
     "pillar1Title": "Selbstständigkeit & Privatsphäre",
     "pillar1Copy": "Professionell betreute Sicherheit bei voller Wahrung Ihrer persönlichen Privatsphäre und Würde.",
     "pillar2Title": "Medizinische Verlässlichkeit",
-    "pillar2Copy": "Tägliche Pflegeunterstützung vor Ort, wöchentliche Arztsprechstunden, Wellness-Checks und Notfallbereitschaft.",
+    "pillar2Copy": "Regelmäßige Wellness-Checks, koordinierter Zugang zu medizinischen Fachkräften und Notfallbereitschaft.",
     "pillar3Title": "Familiennähe",
     "pillar3Copy": "Eigene Gästeunterkünfte, Kinderspielbereiche und Begegnungsräume für entspannte Familienbesuche."
   },
@@ -141,7 +141,7 @@
           "Privates Schlafzimmer mit eigenem Bad und ebenerdiger Dusche",
           "Direkte Einbindung in die Gartenanlage und Spazierwege",
           "Moderner Wohnkomfort und individueller Service",
-          "Tägliche Pflegeunterstützung und Notfallzugang"
+          "Notfallzugang und Nähe zur medizinischen Versorgung in Nanyuki"
         ]
       },
       {
@@ -193,8 +193,6 @@
     "poolDesc": "Für Entspannung, Hydrotherapie und gelenkschonende Bewegung.",
     "centreTitle": "Umfassendes Wellness-Zentrum",
     "centreDesc": "Physiotherapie, Fitnessprogramme, Mobilitätshilfe, Massagen, Gesundheitsbildung und Prävention.",
-    "nursingTitle": "Tägliche Pflege & Wöchentliche Arztsprechstunde",
-    "nursingDesc": "Regelmäßige Gesundheitschecks, tägliche Pflegepräsenz und wöchentliche Arztvisiten vor Ort.",
     "hospitalTitle": "Klinik- & Notfallpartnerschaften",
     "hospitalDesc": "Koordinierter Zugang zu Fachärzten, Nähe zu Kliniken in Nanyuki und verlässliche Notfallversorgung.",
     "visitHeading": "Cottages und Wellness-Bereich besichtigen",
@@ -229,7 +227,7 @@
   "resources": {
     "meta": {
       "title": "Ratgeber & Informationen | Cedar Retreat Nanyuki",
-      "description": "Praktische Infos zu Wellness, Pflege, Arztsprechstunden, Anreise über den Flugplatz Nanyuki, Gästeunterkünften und häufigen Fragen."
+      "description": "Praktische Infos zu Wellness, medizinischen Partnerschaften, Anreise über den Flugplatz Nanyuki, Gästeunterkünften und häufigen Fragen."
     },
     "headerTitle": "Ratgeber & Familieninformationen",
     "headerLead": "Hilfreiche Orientierung für künftige Bewohner sowie für erwachsene Kinder, die einen Besuch oder Umzug aus Nairobi oder dem Ausland planen.",
@@ -258,7 +256,7 @@
       },
       {
         "question": "Welche Wellness- und Gesundheitsleistungen gibt es vor Ort?",
-        "answer": "Ein beheizter Swimmingpool, ein umfassendes Wellness-Zentrum (Physiotherapie, Fitness, Mobilitätshilfe, Massagen, Prävention), tägliche Pflegeunterstützung, wöchentliche Arztsprechstunden und Notfallpartnerschaften sorgen für umfassende Sicherheit."
+        "answer": "Ein beheizter Swimmingpool, ein umfassendes Wellness-Zentrum (Physiotherapie, Fitness, Mobilitätshilfe, Massagen, Prävention), regelmäßige Gesundheitschecks und Notfallpartnerschaften sorgen für umfassende Sicherheit."
       },
       {
         "question": "Können Familie und Enkelkinder zu Besuch kommen und übernachten?",

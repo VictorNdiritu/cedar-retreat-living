@@ -96,10 +96,6 @@ export function LivingOptionsPage({ lang = DEFAULT_LANG }: { lang?: SupportedLan
             <div>
               <ul className="ruled-list">
                 <li className="ruled-list-item">
-                  <h3>{t("living.nursingTitle")}</h3>
-                  <p>{t("living.nursingDesc")}</p>
-                </li>
-                <li className="ruled-list-item">
                   <h3>{t("living.hospitalTitle")}</h3>
                   <p>{t("living.hospitalDesc")}</p>
                 </li>

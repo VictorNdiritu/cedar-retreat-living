@@ -92,7 +92,7 @@
     "livingRoomCaption": "Luminoso espacio interior en Cedar Retreat Nanyuki",
     "wellnessFamilyHeading": "Bienestar, salud y familia en el centro",
     "wellnessTitle": "Bienestar y acceso a la salud",
-    "wellnessCopy": "La vida en Cedar Retreat gira en torno al bienestar. Los residentes disfrutan de una piscina climatizada para relajación, hidroterapia y ejercicio de bajo impacto, junto con un completo centro de bienestar con fisioterapia, programas de fitness, apoyo a la movilidad, masajes, educación sanitaria y prevención. Evaluaciones periódicas, enfermería diaria, consultas médicas semanales y acuerdos de emergencia garantizan tranquilidad constante.",
+    "wellnessCopy": "La vida en Cedar Retreat gira en torno al bienestar. Los residentes disfrutan de una piscina climatizada para relajación, hidroterapia y ejercicio de bajo impacto, junto con un completo centro de bienestar con fisioterapia, programas de fitness, apoyo a la movilidad, masajes, educación sanitaria y prevención. Evaluaciones periódicas y acuerdos de emergencia garantizan tranquilidad constante.",
     "wellnessLink": "Guía de salud y familia",
     "familyTitle": "Vida familiar y excursiones en Laikipia",
     "familyCopy": "El retiro debe fortalecer los lazos familiares. El alojamiento para familiares, las zonas infantiles, los espacios de reunión y las instalaciones al aire libre acogen visitas multigeneracionales. Además, los residentes acceden fácilmente a campos de golf, clubes sociales, senderos, hípica y excursiones a Ol Pejeta, Lewa, Solio Ranch, el bosque de Ngare Ndare, el Parque Nacional del Monte Kenia y la Reserva de Samburu.",
@@ -122,7 +122,7 @@
     "pillar1Title": "Independencia y Privacidad",
     "pillar1Copy": "Seguridad y gestión profesional preservando en todo momento la privacidad y dignidad de su residencia.",
     "pillar2Title": "Tranquilidad médica",
-    "pillar2Copy": "Enfermería diaria en el recinto, consultas médicas semanales, controles preventivos y respuesta ante emergencias.",
+    "pillar2Copy": "Controles preventivos periódicos, acceso coordinado a profesionales médicos y respuesta ante emergencias.",
     "pillar3Title": "Vínculo familiar",
     "pillar3Copy": "Alojamiento para invitados, zonas infantiles y espacios de encuentro para recibir a sus seres queridos."
   },
@@ -141,7 +141,7 @@
           "Dormitorio privado con baño en suite y ducha a ras de suelo",
           "Integración directa con jardines maduros y senderos",
           "Comodidades modernas y servicios personalizados",
-          "Enfermería diaria y acceso a atención de emergencia"
+          "Acceso a atención de emergencia y cercanía a centros médicos de Nanyuki"
         ]
       },
       {
@@ -193,8 +193,6 @@
     "poolDesc": "Diseñada para la relajación, hidroterapia y ejercicio de bajo impacto.",
     "centreTitle": "Centro integral de bienestar",
     "centreDesc": "Fisioterapia, programas de fitness, apoyo a la movilidad, masajes, educación sanitaria y prevención.",
-    "nursingTitle": "Enfermería diaria y médico semanal",
-    "nursingDesc": "Evaluaciones regulares de bienestar, enfermería diaria y consultas médicas semanales en el recinto.",
     "hospitalTitle": "Alianzas hospitalarias y emergencias",
     "hospitalDesc": "Acceso coordinado a especialistas, cercanía a centros médicos de Nanyuki y protocolos de emergencia.",
     "visitHeading": "Visite nuestros cottages e instalaciones",
@@ -229,7 +227,7 @@
   "resources": {
     "meta": {
       "title": "Recursos y Guía familiar | Cedar Retreat Nanyuki",
-      "description": "Información sobre bienestar, enfermería diaria, conexiones desde el aeródromo de Nanyuki, alojamiento familiar y preguntas frecuentes de Cedar Retreat Nanyuki."
+      "description": "Información sobre bienestar, alianzas médicas, conexiones desde el aeródromo de Nanyuki, alojamiento familiar y preguntas frecuentes de Cedar Retreat Nanyuki."
     },
     "headerTitle": "Recursos y Guía para Familias",
     "headerLead": "Información práctica para quienes consideran Cedar Retreat Nanyuki y para hijos adultos que coordinan una visita o traslado desde Nairobi o el extranjero.",
@@ -258,7 +256,7 @@
       },
       {
         "question": "¿Qué servicios médicos y de bienestar hay disponibles?",
-        "answer": "Piscina climatizada, centro de bienestar completo (fisioterapia, fitness, movilidad, masajes, prevención), enfermería diaria, consultas médicas semanales, evaluaciones periódicas y acuerdos de emergencia."
+        "answer": "Piscina climatizada, centro de bienestar completo (fisioterapia, fitness, movilidad, masajes, prevención), evaluaciones periódicas y acuerdos de emergencia."
       },
       {
         "question": "¿Pueden alojarse familiares y nietos durante sus visitas?",
