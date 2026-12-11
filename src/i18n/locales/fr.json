@@ -37,6 +37,8 @@
     "formSubtitle": "Partagez quelques informations, nous nous occupons du reste.",
     "nameLabel": "Votre nom",
     "namePlaceholder": "Nom complet",
+    "emailFieldLabel": "Votre adresse e-mail",
+    "emailFieldPlaceholder": "vous@exemple.com",
     "phoneLabel": "Votre numéro de téléphone",
     "phonePlaceholder": "+33 ...",
     "forLabel": "Pour qui faites-vous cette demande ?",
@@ -272,7 +274,49 @@
       },
       {
         "question": "Comment organiser une visite ou obtenir plus d’informations ?",
-        "answer": "Écrivez-nous à info@cedarretreat.org, appelez le +254 185 424 632 ou utilisez le formulaire « Planifier une visite » sur la page Contact pour nous joindre via WhatsApp."
+        "answer": "Écrivez-nous à info@cedarretreat.org, appelez le +254 185 424 632 ou utilisez le formulaire « Planifier une visite » sur la page Contact."
+      },
+      {
+        "question": "Puis-je résider légalement au Kenya ?",
+        "answer": "Oui. Les ressortissants étrangers peuvent vivre au Kenya à condition de disposer du statut d’immigration, du visa ou du permis de séjour adapté à leur situation. L’option appropriée dépend de facteurs tels que la nationalité, la durée du séjour, les revenus et les activités envisagées.\n\nPar exemple, le permis de résident ordinaire de classe K au Kenya comporte des critères d’éligibilité spécifiques, notamment un âge minimum de 35 ans et un revenu annuel garanti d’au moins 24 000 USD.\n\nNous recommandons de consulter les exigences officielles d’immigration et de solliciter un conseil juridique indépendant avant d’organiser votre installation.",
+        "links": [
+          {
+            "label": "Immigration Kenya : Résidents ordinaires de classe K",
+            "href": "https://immigration.go.ke/class-k-ordinary-residents/"
+          },
+          {
+            "label": "Kenya eFNS : Informations sur l’immigration",
+            "href": "https://fns.immigration.go.ke/infopack/permits/"
+          }
+        ]
+      },
+      {
+        "question": "Que se passe-t-il si mon état de santé se dégrade ?",
+        "answer": "Cedar Retreat est conçu autour de la vie autonome, du confort et du bien-être. Toutefois, la résidence autonome diffère des soins infirmiers résidentiels ou d’une prise en charge hospitalière.\n\nAvant de vous installer, nous invitons les futurs résidents à échanger avec notre équipe sur leurs besoins de santé afin de comprendre les dispositifs d’accompagnement disponibles, les prestataires médicaux externes, les procédures d’urgence et les frais éventuels.\n\nLes résidents doivent également conserver un accès à des soins médicaux adaptés et à des contacts d’urgence."
+      },
+      {
+        "question": "Mon assurance me couvrira-t-elle ?",
+        "answer": "Les polices d’assurance varient, en particulier pour les séjours de longue durée hors de votre pays d’origine.\n\nNous vous recommandons de contacter votre assureur avant votre installation pour confirmer par écrit que votre contrat couvre :\n• Le séjour de longue durée au Kenya.\n• Les soins médicaux courants et d’urgence.\n• L’hospitalisation et les soins spécialisés.\n• L’évacuation médicale et le rapatriement, le cas échéant.\n\nCedar Retreat peut vous éclairer sur les modalités d’hébergement, mais l’éligibilité et la couverture doivent être confirmées directement auprès de votre assureur."
+      },
+      {
+        "question": "Que comprennent les frais mensuels ?",
+        "answer": "Les frais mensuels dépendent du logement choisi et des services inclus dans la formule de résidence applicable.\n\nAvant tout engagement, les futurs résidents reçoivent une information précise sur les tarifs et les prestations incluses : hébergement, repas, entretien ménager, charges, installations de bien-être, activités et éventuels services optionnels facturés séparément.\n\nNous encourageons nos futurs résidents à demander un détail complet avant de signer tout contrat."
+      },
+      {
+        "question": "La propriété est-elle accessible aux personnes à mobilité réduite ?",
+        "answer": "Cedar Retreat vise à offrir un cadre de vie confortable aux seniors attachés à leur autonomie.\n\nL’accessibilité peut varier selon les cottages et les espaces communs. Nous vous encourageons à organiser une visite sur place pour évaluer les allées, marches, entrées, salles de bains et autres aménagements utiles à votre mobilité.\n\nSi des adaptations sont nécessaires, elles doivent être discutées avec notre équipe avant de confirmer votre logement."
+      },
+      {
+        "question": "Comment se déroulent les visites familiales ?",
+        "answer": "Les liens familiaux occupent une place essentielle à Cedar Retreat.\n\nLa communauté dispose d’hébergements dédiés aux familles, permettant aux enfants, petits-enfants et amis de séjourner sur place.\n\nCes hébergements sont soumis aux disponibilités et aux modalités de réservation. Les tarifs applicables et les règles d’accueil des visiteurs peuvent être confirmés avec notre équipe avant l’arrivée."
+      },
+      {
+        "question": "Que se passe-t-il si mes besoins évoluent ?",
+        "answer": "Cedar Retreat est pensé pour une vie autonome, où chaque résident préserve son intimité, son indépendance et son rythme quotidien.\n\nSi votre santé, votre mobilité ou vos besoins d’accompagnement évoluent, nous vous encourageons, vous et votre famille, à en discuter avec notre direction.\n\nEnsemble, nous examinerons les solutions disponibles pour déterminer si la résidence reste adaptée à vos besoins. Cedar Retreat ne remplace pas un établissement médicalisé ou de soins infirmiers spécialisés."
+      },
+      {
+        "question": "La vie quotidienne est-elle sûre et fiable ?",
+        "answer": "Cedar Retreat s’engage à offrir un environnement résidentiel géré avec rigueur où chacun profite de son confort, de son intimité et d’une réelle tranquillité d’esprit.\n\nLes futurs résidents sont invités à se renseigner sur la sécurité du site, la gestion sur place, les procédures d’accès, l’eau et l’électricité, la connexion internet, les dispositifs d’urgence et les plans de continuité.\n\nCes éléments peuvent être présentés et démontrés lors d’une visite sur place."
       }
     ],
     "privacyHeading": "Confidentialité & Standards d’accueil",

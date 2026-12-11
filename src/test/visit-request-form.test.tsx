@@ -14,6 +14,9 @@ describe("visit request delivery", () => {
 
     render(<VisitRequestForm />);
     fireEvent.change(screen.getByLabelText("Your name"), { target: { value: "Amina Example" } });
+    fireEvent.change(screen.getByLabelText("Your email address"), {
+      target: { value: "amina@example.com" },
+    });
     fireEvent.change(screen.getByLabelText("Your phone number"), {
       target: { value: "+254700000000" },
     });
@@ -31,6 +34,7 @@ describe("visit request delivery", () => {
     const body = options?.body;
     if (!(body instanceof FormData)) throw new Error("Visit details were not submitted as form data");
     expect(body.get("name")).toBe("Amina Example");
+    expect(body.get("email")).toBe("amina@example.com");
     expect(body.get("phone")).toBe("+254700000000");
     expect(body.get("_subject")).toBe("New Cedar Retreat visit request");
   });

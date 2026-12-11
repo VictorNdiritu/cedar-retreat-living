@@ -120,6 +120,46 @@ export const cedarFaqs = [
   {
     question: "How can we arrange a visit or request more information?",
     answer:
-    "You can email us at info@cedarretreat.org, call +254 185 424 632, or use the Plan a Visit form on our Contact page to message us via WhatsApp.",
+      "You can email us at info@cedarretreat.org, call +254 185 424 632, or use the Plan a Visit form on our Contact page.",
+  },
+  {
+    question: "Can I legally live in Kenya?",
+    answer:
+      "Yes. Foreign nationals can live in Kenya provided they have the appropriate immigration status, visa or residence permit for their circumstances. The correct option depends on factors such as nationality, length of stay, income and intended activities. For example, Kenya's Class K Ordinary Resident Permit has specific eligibility requirements, including an age requirement of at least 35 and an assured annual income of at least USD 24,000. We recommend reviewing the official immigration requirements and seeking independent immigration advice before making relocation arrangements.",
+  },
+  {
+    question: "What happens if I become unwell?",
+    answer:
+      "Cedar Retreat is designed around independent living, comfort and wellbeing. However, independent living is different from residential nursing or hospital care. Before moving in, prospective residents should discuss their healthcare requirements with our team to understand the support arrangements available, external healthcare providers, emergency procedures and any associated costs. Residents should also maintain access to appropriate medical care and emergency contacts.",
+  },
+  {
+    question: "Will my insurance cover me?",
+    answer:
+      "Insurance policies differ, particularly when it comes to long-term stays outside your home country. We recommend contacting your insurance provider before relocating to confirm in writing that your policy covers: long-term residence in Kenya; routine and emergency medical treatment; hospitalisation and specialist care; and medical evacuation and repatriation, where applicable. Cedar Retreat can help prospective residents understand the accommodation arrangements, but insurance eligibility and coverage must be confirmed directly with the insurer.",
+  },
+  {
+    question: "What does the monthly fee include?",
+    answer:
+      "Monthly fees depend on the accommodation selected and the services included in the applicable residence package. Before making a commitment, prospective residents receive information about the applicable charges and what is covered. This includes clarification of accommodation, meals, housekeeping, utilities, wellness facilities, activities and any additional services that may attract separate fees. We encourage prospective residents to request a detailed breakdown before signing an agreement.",
+  },
+  {
+    question: "How accessible is the property?",
+    answer:
+      "Cedar Retreat aims to provide a comfortable living environment for older adults who value independence. Accessibility can vary between residences and shared facilities. We encourage prospective residents to arrange a property visit to assess pathways, steps, entrances, bathroom layouts and other features relevant to their mobility. Where adaptations are needed, these should be discussed with our team before confirming accommodation.",
+  },
+  {
+    question: "How do family visits work?",
+    answer:
+      "Family connections are an important part of life at Cedar Retreat. The community provides dedicated family guest accommodation, allowing children, grandchildren and friends to visit and stay within the community. Guest accommodation is subject to availability and booking arrangements. Any applicable accommodation charges and visitor policies can be confirmed with our team before arrival.",
+  },
+  {
+    question: "What happens if my needs change?",
+    answer:
+      "Cedar Retreat is designed for independent living, where residents can maintain their privacy, independence and personal routines. If your health, mobility or daily support requirements change, we encourage you and your family to discuss the situation with our management team. Together, we can review the available arrangements and determine whether the community remains suitable for your needs. Cedar Retreat is not a substitute for specialist nursing or residential medical care.",
+  },
+  {
+    question: "How secure and dependable is daily life?",
+    answer:
+      "Cedar Retreat aims to provide a professionally managed residential environment where residents can enjoy comfort, privacy and peace of mind. Prospective residents are encouraged to enquire about the property's security arrangements, on-site management, access procedures, utilities, internet connectivity, emergency response arrangements and continuity plans. These details can be discussed and demonstrated during a personal property visit.",
   },
 ] as const;

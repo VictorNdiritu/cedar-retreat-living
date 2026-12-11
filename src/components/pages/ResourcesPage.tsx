@@ -11,9 +11,15 @@ import {
 import { buildLocalizedPath, DEFAULT_LANG, type SupportedLang } from "@/i18n";
 import { cedarContact } from "@/lib/cedar-content";
 
+interface FaqLink {
+  label: string;
+  href: string;
+}
+
 interface FaqItem {
   question: string;
   answer: string;
+  links?: FaqLink[];
 }
 
 export function ResourcesPage({ lang = DEFAULT_LANG }: { lang?: SupportedLang }) {
@@ -111,7 +117,26 @@ export function ResourcesPage({ lang = DEFAULT_LANG }: { lang?: SupportedLang })
               {faqs.map((faq, index) => (
                 <AccordionItem key={faq.question} value={`item-${index}`}>
                   <AccordionTrigger className="faq-trigger">{faq.question}</AccordionTrigger>
-                  <AccordionContent className="faq-content">{faq.answer}</AccordionContent>
+                  <AccordionContent className="faq-content">
+                    <p style={{ margin: 0, whiteSpace: "pre-line" }}>{faq.answer}</p>
+                    {faq.links && faq.links.length > 0 && (
+                      <ul style={{ margin: "12px 0 0", paddingLeft: "18px", display: "grid", gap: "6px" }}>
+                        {faq.links.map((link) => (
+                          <li key={link.href}>
+                            <a
+                              className="quiet-link"
+                              style={{ minHeight: "auto", fontSize: "16px" }}
+                              href={link.href}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                            >
+                              {link.label}
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </AccordionContent>
                 </AccordionItem>
               ))}
             </Accordion>

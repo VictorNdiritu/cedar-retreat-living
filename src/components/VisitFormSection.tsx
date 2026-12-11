@@ -98,6 +98,17 @@ export function VisitRequestForm() {
       </label>
 
       <label className="form-field">
+        <span>{t("visitForm.emailFieldLabel")}</span>
+        <input
+          name="email"
+          type="email"
+          autoComplete="email"
+          placeholder={t("visitForm.emailFieldPlaceholder")}
+          required
+        />
+      </label>
+
+      <label className="form-field">
         <span>{t("visitForm.phoneLabel")}</span>
         <input
           name="phone"

@@ -37,6 +37,8 @@
     "formSubtitle": "Tell us a little, and we’ll take it from there.",
     "nameLabel": "Your name",
     "namePlaceholder": "Full name",
+    "emailFieldLabel": "Your email address",
+    "emailFieldPlaceholder": "you@example.com",
     "phoneLabel": "Your phone number",
     "phonePlaceholder": "+254 ...",
     "forLabel": "Who are you enquiring for?",
@@ -272,7 +274,49 @@
       },
       {
         "question": "How can we arrange a visit or request more information?",
-        "answer": "You can email us at info@cedarretreat.org, call +254 185 424 632, or use the Plan a Visit form on our Contact page to message us via WhatsApp."
+        "answer": "You can email us at info@cedarretreat.org, call +254 185 424 632, or use the Plan a Visit form on our Contact page."
+      },
+      {
+        "question": "Can I legally live in Kenya?",
+        "answer": "Yes. Foreign nationals can live in Kenya provided they have the appropriate immigration status, visa or residence permit for their circumstances. The correct option depends on factors such as nationality, length of stay, income and intended activities.\n\nFor example, Kenya's Class K Ordinary Resident Permit has specific eligibility requirements, including an age requirement of at least 35 and an assured annual income of at least USD 24,000.\n\nWe recommend reviewing the official immigration requirements and seeking independent immigration advice before making relocation arrangements.",
+        "links": [
+          {
+            "label": "Kenya Immigration: Class K Ordinary Residents",
+            "href": "https://immigration.go.ke/class-k-ordinary-residents/"
+          },
+          {
+            "label": "Kenya eFNS: Immigration information",
+            "href": "https://fns.immigration.go.ke/infopack/permits/"
+          }
+        ]
+      },
+      {
+        "question": "What happens if I become unwell?",
+        "answer": "Cedar Retreat is designed around independent living, comfort and wellbeing. However, independent living is different from residential nursing or hospital care.\n\nBefore moving in, prospective residents should discuss their healthcare requirements with our team to understand the support arrangements available, external healthcare providers, emergency procedures and any associated costs.\n\nResidents should also maintain access to appropriate medical care and emergency contacts."
+      },
+      {
+        "question": "Will my insurance cover me?",
+        "answer": "Insurance policies differ, particularly when it comes to long-term stays outside your home country.\n\nWe recommend contacting your insurance provider before relocating to confirm in writing that your policy covers:\n• Long-term residence in Kenya.\n• Routine and emergency medical treatment.\n• Hospitalisation and specialist care.\n• Medical evacuation and repatriation, where applicable.\n\nCedar Retreat can help prospective residents understand the accommodation arrangements, but insurance eligibility and coverage must be confirmed directly with the insurer."
+      },
+      {
+        "question": "What does the monthly fee include?",
+        "answer": "Monthly fees depend on the accommodation selected and the services included in the applicable residence package.\n\nBefore making a commitment, prospective residents receive information about the applicable charges and what is covered. This includes clarification of accommodation, meals, housekeeping, utilities, wellness facilities, activities and any additional services that may attract separate fees.\n\nWe encourage prospective residents to request a detailed breakdown before signing an agreement."
+      },
+      {
+        "question": "How accessible is the property?",
+        "answer": "Cedar Retreat aims to provide a comfortable living environment for older adults who value independence.\n\nAccessibility can vary between residences and shared facilities. We encourage prospective residents to arrange a property visit to assess pathways, steps, entrances, bathroom layouts and other features relevant to their mobility.\n\nWhere adaptations are needed, these should be discussed with our team before confirming accommodation."
+      },
+      {
+        "question": "How do family visits work?",
+        "answer": "Family connections are an important part of life at Cedar Retreat.\n\nThe community provides dedicated family guest accommodation, allowing children, grandchildren and friends to visit and stay within the community.\n\nGuest accommodation is subject to availability and booking arrangements. Any applicable accommodation charges and visitor policies can be confirmed with our team before arrival."
+      },
+      {
+        "question": "What happens if my needs change?",
+        "answer": "Cedar Retreat is designed for independent living, where residents can maintain their privacy, independence and personal routines.\n\nIf your health, mobility or daily support requirements change, we encourage you and your family to discuss the situation with our management team.\n\nTogether, we can review the available arrangements and determine whether the community remains suitable for your needs. Cedar Retreat is not a substitute for specialist nursing or residential medical care."
+      },
+      {
+        "question": "How secure and dependable is daily life?",
+        "answer": "Cedar Retreat aims to provide a professionally managed residential environment where residents can enjoy comfort, privacy and peace of mind.\n\nProspective residents are encouraged to enquire about the property's security arrangements, on-site management, access procedures, utilities, internet connectivity, emergency response arrangements and continuity plans.\n\nThese details can be discussed and demonstrated during a personal property visit."
       }
     ],
     "privacyHeading": "Privacy & Enquiry Standards",

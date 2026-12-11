@@ -37,6 +37,8 @@
     "formSubtitle": "Cuéntenos brevemente y nos pondremos en contacto.",
     "nameLabel": "Su nombre",
     "namePlaceholder": "Nombre completo",
+    "emailFieldLabel": "Su correo electrónico",
+    "emailFieldPlaceholder": "usted@ejemplo.com",
     "phoneLabel": "Su número de teléfono",
     "phonePlaceholder": "+34 ...",
     "forLabel": "¿Para quién solicita información?",
@@ -272,7 +274,49 @@
       },
       {
         "question": "¿Cómo concertar una visita o pedir más información?",
-        "answer": "Escríbanos a info@cedarretreat.org, llame al +254 185 424 632 o utilice el formulario de la página de Contacto para escribirnos por WhatsApp."
+        "answer": "Escríbanos a info@cedarretreat.org, llame al +254 185 424 632 o utilice el formulario de la página de Contacto."
+      },
+      {
+        "question": "¿Puedo residir legalmente en Kenia?",
+        "answer": "Sí. Los ciudadanos extranjeros pueden vivir en Kenia siempre que cuenten con el estatus migratorio, visado o permiso de residencia adecuado para su situación. La opción correcta depende de factores como la nacionalidad, la duración de la estancia, los ingresos y las actividades previstas.\n\nPor ejemplo, el permiso de residente ordinario Clase K de Kenia exige requisitos específicos, como tener al menos 35 años y contar con unos ingresos anuales garantizados de al menos 24.000 USD.\n\nRecomendamos revisar los requisitos oficiales y solicitar asesoramiento migratorio independiente antes de planificar su traslado.",
+        "links": [
+          {
+            "label": "Kenya Immigration: Residentes ordinarios Clase K",
+            "href": "https://immigration.go.ke/class-k-ordinary-residents/"
+          },
+          {
+            "label": "Kenya eFNS: Información migratoria",
+            "href": "https://fns.immigration.go.ke/infopack/permits/"
+          }
+        ]
+      },
+      {
+        "question": "¿Qué ocurre si me pongo enfermo?",
+        "answer": "Cedar Retreat está diseñado en torno a la vida independiente, el confort y el bienestar. No obstante, la vida independiente es distinta de la atención de enfermería residencial o la atención hospitalaria.\n\nAntes de instalarse, los futuros residentes deben comentar sus necesidades médicas con nuestro equipo para conocer las opciones de apoyo disponibles, los proveedores médicos externos, los protocolos de emergencia y los posibles costes asociados.\n\nAsimismo, los residentes deben mantener acceso a atención médica adecuada y contactos de emergencia."
+      },
+      {
+        "question": "¿Me cubrirá mi seguro médico?",
+        "answer": "Las pólizas de seguro varían, especialmente en estancias prolongadas fuera de su país de origen.\n\nRecomendamos contactar con su aseguradora antes de trasladarse para confirmar por escrito que su póliza cubre:\n• Residencia de larga duración en Kenia.\n• Atención médica rutinaria y de urgencia.\n• Hospitalización y atención especializada.\n• Evacuación médica y repatriación, cuando corresponda.\n\nCedar Retreat puede explicar los detalles del alojamiento, pero la elegibilidad y la cobertura deben confirmarse directamente con la aseguradora."
+      },
+      {
+        "question": "¿Qué incluye la cuota mensual?",
+        "answer": "Las cuotas mensuales dependen del alojamiento elegido y de los servicios incluidos en el paquete de residencia correspondiente.\n\nAntes de asumir un compromiso, los futuros residentes reciben información sobre las tarifas aplicables y lo que cubren: alojamiento, comidas, limpieza, suministros, instalaciones de bienestar, actividades y cualquier servicio adicional con coste aparte.\n\nAnimamos a solicitar un desglose detallado antes de firmar cualquier acuerdo."
+      },
+      {
+        "question": "¿Qué nivel de accesibilidad tiene la propiedad?",
+        "answer": "Cedar Retreat busca ofrecer un entorno cómodo para adultos mayores que valoran su independencia.\n\nLa accesibilidad puede variar entre residencias y zonas comunes. Recomendamos concertar una visita para evaluar senderos, escalones, accesos, distribución de los baños y otros aspectos relevantes para su movilidad.\n\nSi se requieren adaptaciones, deben tratarse con nuestro equipo antes de confirmar el alojamiento."
+      },
+      {
+        "question": "¿Cómo funcionan las visitas familiares?",
+        "answer": "Los vínculos familiares son una parte fundamental de la vida en Cedar Retreat.\n\nLa comunidad cuenta con alojamiento exclusivo para familiares, permitiendo que hijos, nietos y amigos se alojen dentro del recinto.\n\nEl alojamiento para invitados está sujeto a disponibilidad y reserva previa. Las tarifas aplicables y normas de visita pueden confirmarse con nuestro equipo antes de la llegada."
+      },
+      {
+        "question": "¿Qué pasa si cambian mis necesidades?",
+        "answer": "Cedar Retreat está pensado para una vida independiente, donde cada residente mantiene su privacidad, autonomía y rutinas.\n\nSi su salud, movilidad o necesidades de apoyo cambian, animamos a que usted y su familia lo comenten con nuestro equipo directivo.\n\nJuntos revisaremos las opciones disponibles para valorar si la comunidad sigue siendo adecuada. Cedar Retreat no sustituye a una residencia de enfermería especializada ni a cuidados médicos residenciales."
+      },
+      {
+        "question": "¿Qué tan segura y fiable es la vida diaria?",
+        "answer": "Cedar Retreat ofrece un entorno residencial gestionado profesionalmente para disfrutar de confort, privacidad y tranquilidad.\n\nInvitamos a los futuros residentes a consultar sobre las medidas de seguridad, la gestión en el recinto, los controles de acceso, los suministros, la conectividad a internet, la respuesta ante emergencias y los planes de continuidad.\n\nEstos detalles pueden comentarse y comprobarse durante una visita personal."
       }
     ],
     "privacyHeading": "Privacidad y estándares de atención",
