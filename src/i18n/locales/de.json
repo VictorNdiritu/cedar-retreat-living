@@ -288,7 +288,11 @@
             "label": "Kenya eFNS: Informationen zur Einwanderung",
             "href": "https://fns.immigration.go.ke/infopack/permits/"
           }
-        ]
+        ],
+        "cta": {
+          "text": "Sie wissen nicht, welcher Aufenthaltstitel für Sie gilt, oder möchten Unterstützung bei Ihrem Antrag? Schildern Sie uns kurz Ihre Situation, und wir stellen gern den Kontakt zu einer unabhängigen Rechtsberatung her. Dieser optionale Service wird von einem Dritten erbracht, es können Gebühren anfallen.",
+          "label": "Hilfe bei Einreise und Aufenthalt anfordern"
+        }
       },
       {
         "question": "Was passiert, wenn ich krank werde?",
@@ -321,6 +325,60 @@
     ],
     "privacyHeading": "Datenschutz & Anfragestandards",
     "privacyCopy": "Cedar Retreat Nanyuki achtet die Privatsphäre und Würde jedes Bewohners und jeder Familie. Ihre Angaben im Besuchsformular dienen ausschließlich zur Terminvereinbarung und Beantwortung Ihrer Fragen."
+  },
+  "immigrationHelp": {
+    "meta": {
+      "title": "Hilfe bei Einreise und Aufenthalt | Cedar Retreat Nanyuki",
+      "description": "Fordern Sie optionale Unterstützung zu Ihrem Aufenthaltsstatus, Visum oder Aufenthaltstitel in Kenia an. Ihre Angaben können an eine unabhängige Rechtsberatung weitergegeben werden; es können Gebühren anfallen."
+    },
+    "headerTitle": "Hilfe bei Einreise und Aufenthalt",
+    "headerLead": "Optionale Unterstützung für alle, die in Kenia leben möchten und nicht wissen, welches Visum oder welcher Aufenthaltstitel für sie gilt.",
+    "backLink": "← Zurück zu den FAQs",
+    "noticeTitle": "Bitte vor dem Absenden lesen",
+    "noticeBody1": "Diese Angaben können von einer unabhängigen Rechtsberatung bearbeitet werden, die ein Dritter und nicht Teil von Cedar Retreat Nanyuki ist. Für deren Leistungen können Gebühren anfallen, die Ihnen direkt vor Beginn jeder Tätigkeit erläutert werden.",
+    "noticeBody2": "Cedar Retreat erteilt keine Rechts- oder Einwanderungsberatung. Die Nutzung dieses Formulars verpflichtet Sie weder zur Beauftragung der Rechtsberatung noch zu einem Umzug nach Cedar Retreat.",
+    "nextTitle": "Wie es weitergeht",
+    "nextBody": "Ihre Anfrage geht an unser Team. Mit Ihrer Einwilligung wird sie an die Rechtsberatung weitergeleitet, die Sie über die von Ihnen angegebenen Kontaktdaten kontaktiert.",
+    "formTitle": "Schildern Sie uns Ihre Situation",
+    "formSubtitle": "Teilen Sie so viel mit, wie Sie möchten.",
+    "nameLabel": "Ihr Name",
+    "namePlaceholder": "Vollständiger Name",
+    "emailLabel": "Ihre E-Mail-Adresse",
+    "emailPlaceholder": "sie@beispiel.de",
+    "phoneLabel": "Telefon- oder WhatsApp-Nummer",
+    "phonePlaceholder": "+254 ...",
+    "forLabel": "Für wen ist die Anfrage?",
+    "forSelect": "Option auswählen",
+    "forSelf": "Für mich selbst",
+    "forCouple": "Ein Paar",
+    "forParent": "Ein Elternteil oder Familienmitglied",
+    "nationalityLabel": "Staatsangehörigkeit (laut Reisepass)",
+    "nationalityPlaceholder": "z. B. deutsch",
+    "residenceLabel": "Land Ihres aktuellen Wohnsitzes",
+    "residencePlaceholder": "z. B. Deutschland",
+    "statusLabel": "Ihr aktueller Status in Kenia",
+    "statusSelect": "Option auswählen",
+    "statusNotInKenya": "Ich bin noch nicht in Kenia",
+    "statusVisitor": "In Kenia mit Besucherpass oder eTA",
+    "statusPermit": "In Kenia mit Aufenthaltstitel oder Pass",
+    "statusUnsure": "Ich bin mir nicht sicher",
+    "permitLabel": "Visum oder Aufenthaltstitel, den Sie besitzen oder beantragt haben",
+    "permitPlaceholder": "z. B. Class K, Class G, keiner",
+    "stayLabel": "Wie lange möchten Sie bleiben?",
+    "staySelect": "Option auswählen",
+    "stayShort": "Weniger als 6 Monate",
+    "stayMedium": "6 Monate bis 2 Jahre",
+    "stayLong": "Mehr als 2 Jahre oder dauerhaft",
+    "stayUnsure": "Noch nicht entschieden",
+    "situationLabel": "Beschreiben Sie Ihre Situation",
+    "situationPlaceholder": "Teilen Sie uns mit, wobei Sie Hilfe benötigen, z. B. Wahl des Titels, Verlängerungen, Angehörige. Bitte geben Sie keine Pass- oder Ausweisnummern an.",
+    "consentLabel": "Ich verstehe, dass Cedar Retreat Nanyuki meine Angaben an eine unabhängige Rechts- oder Einwanderungsberatung (Dritter) weitergeben darf, damit diese mich kontaktiert, dass Cedar Retreat keine Rechtsberatung erteilt und dass die Beratung für ihre Leistungen Gebühren verlangen kann.",
+    "optional": "Optional",
+    "submit": "Hilfe anfordern",
+    "submitting": "Wird gesendet…",
+    "note": "Ihre Anfrage wird an Cedar Retreat Nanyuki gesendet. Bitte geben Sie keine Pass- oder Ausweisnummern und keine privaten Gesundheitsdaten an.",
+    "successNote": "Vielen Dank. Ihre Anfrage wurde übermittelt, wir melden uns in Kürze.",
+    "errorNote": "Ihre Anfrage konnte gerade nicht gesendet werden. Bitte versuchen Sie es erneut oder kontaktieren Sie uns telefonisch oder per E-Mail."
   },
   "media": {
     "meta": {

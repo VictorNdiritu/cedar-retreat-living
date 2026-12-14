@@ -288,7 +288,11 @@
             "label": "Kenya eFNS : Informations sur l’immigration",
             "href": "https://fns.immigration.go.ke/infopack/permits/"
           }
-        ]
+        ],
+        "cta": {
+          "text": "Vous ne savez pas quel permis vous concerne, ou souhaitez de l’aide pour votre dossier ? Décrivez-nous brièvement votre situation et nous pourrons vous mettre en relation avec un conseil juridique indépendant. Ce service facultatif est assuré par un tiers et des frais peuvent s’appliquer.",
+          "label": "Demander une aide à l’immigration"
+        }
       },
       {
         "question": "Que se passe-t-il si mon état de santé se dégrade ?",
@@ -321,6 +325,60 @@
     ],
     "privacyHeading": "Confidentialité & Standards d’accueil",
     "privacyCopy": "Cedar Retreat Nanyuki respecte la vie privée et la dignité de chaque résident et de sa famille. Les informations saisies dans le formulaire de visite servent uniquement à organiser votre accueil ; merci de ne pas mentionner de données médicales confidentielles en ligne."
+  },
+  "immigrationHelp": {
+    "meta": {
+      "title": "Aide à l’immigration | Cedar Retreat Nanyuki",
+      "description": "Demandez une aide facultative pour votre statut d’immigration, visa ou permis de résidence au Kenya. Vos informations peuvent être transmises à un conseil juridique indépendant ; des frais peuvent s’appliquer."
+    },
+    "headerTitle": "Aide à l’immigration",
+    "headerLead": "Un soutien facultatif pour les personnes qui souhaitent s’installer au Kenya et ne savent pas quel visa ou permis de résidence leur convient.",
+    "backLink": "← Retour aux questions fréquentes",
+    "noticeTitle": "À lire avant l’envoi",
+    "noticeBody1": "Ces informations peuvent être traitées par un conseil juridique indépendant, qui est un tiers et ne fait pas partie de Cedar Retreat Nanyuki. Ses services peuvent être soumis à des frais, qu’il vous expliquera directement avant le début de toute démarche.",
+    "noticeBody2": "Cedar Retreat ne fournit pas de conseils juridiques ou en matière d’immigration, et l’utilisation de ce formulaire ne vous oblige ni à faire appel au conseil ni à vous installer à Cedar Retreat.",
+    "nextTitle": "Et ensuite ?",
+    "nextBody": "Votre demande est transmise à notre équipe. Avec votre consentement, elle est communiquée au conseil, qui vous contactera à l’aide des coordonnées que vous indiquez.",
+    "formTitle": "Parlez-nous de votre situation",
+    "formSubtitle": "Partagez ce que vous souhaitez, sans obligation de tout détailler.",
+    "nameLabel": "Votre nom",
+    "namePlaceholder": "Nom complet",
+    "emailLabel": "Votre adresse e-mail",
+    "emailPlaceholder": "vous@exemple.com",
+    "phoneLabel": "Téléphone ou numéro WhatsApp",
+    "phonePlaceholder": "+254 ...",
+    "forLabel": "Pour qui est cette demande ?",
+    "forSelect": "Sélectionnez une option",
+    "forSelf": "Moi-même",
+    "forCouple": "Un couple",
+    "forParent": "Un parent ou un proche",
+    "nationalityLabel": "Nationalité (telle qu’indiquée sur votre passeport)",
+    "nationalityPlaceholder": "p. ex. française",
+    "residenceLabel": "Pays où vous résidez actuellement",
+    "residencePlaceholder": "p. ex. France",
+    "statusLabel": "Votre statut actuel au Kenya",
+    "statusSelect": "Sélectionnez une option",
+    "statusNotInKenya": "Je ne suis pas encore au Kenya",
+    "statusVisitor": "Au Kenya avec un laissez-passer visiteur ou une eTA",
+    "statusPermit": "Au Kenya avec un permis ou un pass",
+    "statusUnsure": "Je ne sais pas",
+    "permitLabel": "Visa ou permis que vous détenez ou avez demandé",
+    "permitPlaceholder": "p. ex. Classe K, Classe G, aucun",
+    "stayLabel": "Quelle durée de séjour prévoyez-vous ?",
+    "staySelect": "Sélectionnez une option",
+    "stayShort": "Moins de 6 mois",
+    "stayMedium": "De 6 mois à 2 ans",
+    "stayLong": "Plus de 2 ans ou de façon permanente",
+    "stayUnsure": "Pas encore décidé",
+    "situationLabel": "Décrivez votre situation",
+    "situationPlaceholder": "Indiquez ce pour quoi vous avez besoin d’aide (choix du permis, renouvellements, personnes à charge, etc.). N’indiquez pas de numéro de passeport ni de pièce d’identité.",
+    "consentLabel": "Je comprends que Cedar Retreat Nanyuki peut transmettre les informations que je fournis à un conseil juridique ou en immigration indépendant (un tiers) afin qu’il me contacte, que Cedar Retreat ne fournit pas de conseils juridiques et que ce conseil peut facturer ses services.",
+    "optional": "Facultatif",
+    "submit": "Demander une aide à l’immigration",
+    "submitting": "Envoi…",
+    "note": "Votre demande sera envoyée à Cedar Retreat Nanyuki. N’indiquez ni numéro de passeport ou de pièce d’identité, ni détails de santé privés.",
+    "successNote": "Merci. Votre demande a bien été envoyée et nous vous répondrons rapidement.",
+    "errorNote": "Nous n’avons pas pu envoyer votre demande. Veuillez réessayer ou nous contacter par téléphone ou par e-mail."
   },
   "media": {
     "meta": {

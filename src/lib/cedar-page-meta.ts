@@ -16,7 +16,8 @@ export type CedarPageKey =
   | "activities"
   | "resources"
   | "media"
-  | "contact";
+  | "contact"
+  | "immigrationHelp";
 
 export function cedarPageMeta(
   titleOrKey: string,
@@ -26,9 +27,18 @@ export function cedarPageMeta(
 ) {
   const isKey =
     description === undefined &&
-    (["home", "about", "living", "activities", "resources", "media", "contact"] as const).includes(
-      titleOrKey as CedarPageKey,
-    );
+    (
+      [
+        "home",
+        "about",
+        "living",
+        "activities",
+        "resources",
+        "media",
+        "contact",
+        "immigrationHelp",
+      ] as const
+    ).includes(titleOrKey as CedarPageKey);
 
   const t = getTranslationForLang(lang);
   const metaTitle = isKey ? t[titleOrKey as CedarPageKey].meta.title : titleOrKey;

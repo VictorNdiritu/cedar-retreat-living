@@ -20,6 +20,7 @@ interface FaqItem {
   question: string;
   answer: string;
   links?: FaqLink[];
+  cta?: { text: string; label: string };
 }
 
 export function ResourcesPage({ lang = DEFAULT_LANG }: { lang?: SupportedLang }) {
@@ -135,6 +136,18 @@ export function ResourcesPage({ lang = DEFAULT_LANG }: { lang?: SupportedLang })
                           </li>
                         ))}
                       </ul>
+                    )}
+                    {faq.cta && (
+                      <div className="help-notice" style={{ marginTop: "20px" }}>
+                        <p style={{ margin: 0 }}>{faq.cta.text}</p>
+                        <a
+                          className="btn-primary"
+                          style={{ marginTop: "14px" }}
+                          href={buildLocalizedPath("/immigration-help", activeLang)}
+                        >
+                          {faq.cta.label}
+                        </a>
+                      </div>
                     )}
                   </AccordionContent>
                 </AccordionItem>

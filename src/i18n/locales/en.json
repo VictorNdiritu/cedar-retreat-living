@@ -288,7 +288,11 @@
             "label": "Kenya eFNS: Immigration information",
             "href": "https://fns.immigration.go.ke/infopack/permits/"
           }
-        ]
+        ],
+        "cta": {
+          "text": "Not sure which permit applies to you, or want help with your application? Tell us a little about your situation and we can put you in touch with an independent legal counsel. This optional service is provided by a third party and fees may apply.",
+          "label": "Request immigration help"
+        }
       },
       {
         "question": "What happens if I become unwell?",
@@ -321,6 +325,60 @@
     ],
     "privacyHeading": "Privacy & Enquiry Standards",
     "privacyCopy": "Cedar Retreat Nanyuki respects the privacy and dignity of every resident and family. When you submit a visit enquiry, your details are used solely to arrange your visit and answer your questions—please omit private health details from initial online messages."
+  },
+  "immigrationHelp": {
+    "meta": {
+      "title": "Immigration Help | Cedar Retreat Nanyuki",
+      "description": "Request optional help with your Kenya immigration status, visa or residence permit. Your details may be passed to an independent third-party legal counsel; fees may apply."
+    },
+    "headerTitle": "Immigration help",
+    "headerLead": "Optional support for people planning to live in Kenya who are unsure which visa or residence permit applies to them.",
+    "backLink": "← Back to FAQs",
+    "noticeTitle": "Please read before you submit",
+    "noticeBody1": "This information may be handled by an independent legal counsel, who is a third party and not part of Cedar Retreat Nanyuki. Their services may be subject to fees, which they will explain to you directly before any work begins.",
+    "noticeBody2": "Cedar Retreat does not provide legal or immigration advice, and using this form does not oblige you to engage the counsel or to move to Cedar Retreat.",
+    "nextTitle": "What happens next",
+    "nextBody": "Your request is sent to our team. With your consent, it is passed to the counsel, who will contact you using the details you provide.",
+    "formTitle": "Tell us about your situation",
+    "formSubtitle": "Share as much or as little as you are comfortable with.",
+    "nameLabel": "Your name",
+    "namePlaceholder": "Full name",
+    "emailLabel": "Your email address",
+    "emailPlaceholder": "you@example.com",
+    "phoneLabel": "Phone or WhatsApp number",
+    "phonePlaceholder": "+254 ...",
+    "forLabel": "Who is this for?",
+    "forSelect": "Select an option",
+    "forSelf": "Myself",
+    "forCouple": "A couple",
+    "forParent": "A parent or family member",
+    "nationalityLabel": "Nationality (as on your passport)",
+    "nationalityPlaceholder": "e.g. British",
+    "residenceLabel": "Country you currently live in",
+    "residencePlaceholder": "e.g. United Kingdom",
+    "statusLabel": "Your current status in Kenya",
+    "statusSelect": "Select an option",
+    "statusNotInKenya": "I am not in Kenya yet",
+    "statusVisitor": "In Kenya on a visitor's pass or eTA",
+    "statusPermit": "In Kenya on a permit or pass",
+    "statusUnsure": "I am not sure",
+    "permitLabel": "Visa or permit you hold or have applied for",
+    "permitPlaceholder": "e.g. Class K, Class G, none",
+    "stayLabel": "How long do you plan to stay?",
+    "staySelect": "Select an option",
+    "stayShort": "Less than 6 months",
+    "stayMedium": "6 months to 2 years",
+    "stayLong": "More than 2 years or permanently",
+    "stayUnsure": "Not decided yet",
+    "situationLabel": "Describe your situation",
+    "situationPlaceholder": "Tell us what you need help with, e.g. choosing a permit, renewals, dependants. Please do not include passport or ID numbers.",
+    "consentLabel": "I understand that Cedar Retreat Nanyuki may share the information I provide with an independent third-party legal or immigration counsel so they can contact me, that Cedar Retreat does not provide legal advice, and that the counsel may charge fees for their services.",
+    "optional": "Optional",
+    "submit": "Request immigration help",
+    "submitting": "Sending…",
+    "note": "Your request will be sent to Cedar Retreat Nanyuki. Please do not include passport or ID numbers or private health details.",
+    "successNote": "Thank you. Your request has been submitted and we will be in touch soon.",
+    "errorNote": "We couldn’t send your request just now. Please try again or contact us by phone or email."
   },
   "media": {
     "meta": {
