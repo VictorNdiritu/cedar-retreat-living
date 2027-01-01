@@ -74,7 +74,7 @@ export function HomePage({ lang = DEFAULT_LANG }: { lang?: SupportedLang }) {
       </section>
 
       {/* 3. Editorial pull-quote band */}
-      <section className="section-band section-band-forest" aria-label="Cedar Retreat philosophy">
+      <section className="section-band section-band-forest" aria-label="Anderson Gardens philosophy">
         <div className="container pull-quote-wrap">
           <blockquote>{t("home.quote")}</blockquote>
           <cite>{t("home.quoteCite")}</cite>

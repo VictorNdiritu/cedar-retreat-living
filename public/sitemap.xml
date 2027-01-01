@@ -294,4 +294,46 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+
+  <!-- Immigration Assistance -->
+  <url>
+    <loc>https://cedarretreat.org/immigration-assistance</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cedarretreat.org/immigration-assistance" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cedarretreat.org/fr/immigration-assistance" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cedarretreat.org/de/immigration-assistance" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://cedarretreat.org/es/immigration-assistance" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cedarretreat.org/immigration-assistance" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cedarretreat.org/fr/immigration-assistance</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cedarretreat.org/immigration-assistance" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cedarretreat.org/fr/immigration-assistance" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cedarretreat.org/de/immigration-assistance" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://cedarretreat.org/es/immigration-assistance" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cedarretreat.org/immigration-assistance" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cedarretreat.org/de/immigration-assistance</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cedarretreat.org/immigration-assistance" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cedarretreat.org/fr/immigration-assistance" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cedarretreat.org/de/immigration-assistance" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://cedarretreat.org/es/immigration-assistance" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cedarretreat.org/immigration-assistance" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cedarretreat.org/es/immigration-assistance</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cedarretreat.org/immigration-assistance" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cedarretreat.org/fr/immigration-assistance" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cedarretreat.org/de/immigration-assistance" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://cedarretreat.org/es/immigration-assistance" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cedarretreat.org/immigration-assistance" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>

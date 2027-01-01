@@ -17,7 +17,7 @@ export type CedarPageKey =
   | "resources"
   | "media"
   | "contact"
-  | "immigrationHelp";
+  | "immigration";
 
 export function cedarPageMeta(
   titleOrKey: string,
@@ -36,7 +36,7 @@ export function cedarPageMeta(
         "resources",
         "media",
         "contact",
-        "immigrationHelp",
+        "immigration",
       ] as const
     ).includes(titleOrKey as CedarPageKey);
 

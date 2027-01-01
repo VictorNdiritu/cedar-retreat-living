@@ -36,6 +36,6 @@ describe("visit request delivery", () => {
     expect(body.get("name")).toBe("Amina Example");
     expect(body.get("email")).toBe("amina@example.com");
     expect(body.get("phone")).toBe("+254700000000");
-    expect(body.get("_subject")).toBe("New Cedar Retreat visit request");
+    expect(body.get("_subject")).toBe("New Anderson Gardens visit request");
   });
 });

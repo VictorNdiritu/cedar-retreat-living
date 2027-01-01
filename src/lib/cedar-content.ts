@@ -15,7 +15,7 @@ export const cedarPhotos = {
   },
   livingRoom: {
     src: livingRoom,
-    alt: "A comfortable Cedar Retreat room with a bed and sitting area",
+    alt: "A comfortable Anderson Gardens room with a bed and sitting area",
   },
   sittingArea: {
     src: sittingArea,
@@ -61,12 +61,12 @@ export const cedarGallery = [
 
 export const cedarVideos = [
   {
-    title: "A look at Cedar Retreat",
+    title: "A look at Anderson Gardens",
     src: "https://res.cloudinary.com/o0dssxuo/video/upload/v1795551300/WhatsApp_Video_2026-11-23_at_17.50.093.mp4",
     poster: cedarPhotos.hero.src,
   },
   {
-    title: "Another view of Cedar Retreat",
+    title: "Another view of Anderson Gardens",
     src: "https://res.cloudinary.com/o0dssxuo/video/upload/v1795551327/WhatsApp_Video_2026-11-23_at_17.50.094.mp4",
     poster: cedarPhotos.veranda.src,
   },
@@ -93,9 +93,9 @@ export const cedarContact = {
 
 export const cedarFaqs = [
   {
-    question: "What accommodation options are available at Cedar Retreat Nanyuki?",
+    question: "What accommodation options are available at Anderson Gardens Nanyuki?",
     answer:
-      "Cedar Retreat offers thoughtfully designed private residences including Single Ensuite Cottages, One-Bedroom Cottages, and Signature Rondavel Cottages—each blending into mature gardens and indigenous trees while providing modern comforts and personalized services.",
+      "Anderson Gardens offers thoughtfully designed private residences including Single Ensuite Cottages, One-Bedroom Cottages, and Signature Rondavel Cottages—each blending into mature gardens and indigenous trees while providing modern comforts and personalized services.",
   },
   {
     question: "What wellness and healthcare services are available on site?",
@@ -105,7 +105,7 @@ export const cedarFaqs = [
   {
     question: "Can family and grandchildren visit and stay within the community?",
     answer:
-      "Yes. Family remains at the heart of life at Cedar Retreat. Dedicated family guest accommodation allows children, grandchildren, relatives, and friends to stay comfortably within the community, supported by children's play areas, family gathering spaces, and outdoor recreation facilities.",
+      "Yes. Family remains at the heart of life at Anderson Gardens. Dedicated family guest accommodation allows children, grandchildren, relatives, and friends to stay comfortably within the community, supported by children's play areas, family gathering spaces, and outdoor recreation facilities.",
   },
   {
     question: "What is there to do in and around Nanyuki?",
@@ -113,7 +113,7 @@ export const cedarFaqs = [
       "Residents enjoy easy access to golf courses, social clubs, nature trails, and equestrian facilities, plus excursions to Ol Pejeta Conservancy, Lewa Wildlife Conservancy, Solio Ranch, Ngare Ndare Forest, Mount Kenya National Park, and Samburu National Reserve. Nanyuki town also offers banking, shopping centres, pharmacies, restaurants, and healthcare.",
   },
   {
-    question: "How accessible is Cedar Retreat for international residents and visiting family?",
+    question: "How accessible is Anderson Gardens for international residents and visiting family?",
     answer:
       "Nanyuki Airstrip provides convenient flights to Nairobi and beyond, with international travel readily accessible through Nairobi's major airports. Nanyuki itself is home to a vibrant international community of expatriates, conservation professionals, entrepreneurs, and retirees.",
   },
@@ -130,12 +130,12 @@ export const cedarFaqs = [
   {
     question: "What happens if I become unwell?",
     answer:
-      "Cedar Retreat is designed around independent living, comfort and wellbeing. However, independent living is different from residential nursing or hospital care. Before moving in, prospective residents should discuss their healthcare requirements with our team to understand the support arrangements available, external healthcare providers, emergency procedures and any associated costs. Residents should also maintain access to appropriate medical care and emergency contacts.",
+      "Anderson Gardens is designed around independent living, comfort and wellbeing. However, independent living is different from residential nursing or hospital care. Before moving in, prospective residents should discuss their healthcare requirements with our team to understand the support arrangements available, external healthcare providers, emergency procedures and any associated costs. Residents should also maintain access to appropriate medical care and emergency contacts.",
   },
   {
     question: "Will my insurance cover me?",
     answer:
-      "Insurance policies differ, particularly when it comes to long-term stays outside your home country. We recommend contacting your insurance provider before relocating to confirm in writing that your policy covers: long-term residence in Kenya; routine and emergency medical treatment; hospitalisation and specialist care; and medical evacuation and repatriation, where applicable. Cedar Retreat can help prospective residents understand the accommodation arrangements, but insurance eligibility and coverage must be confirmed directly with the insurer.",
+      "Insurance policies differ, particularly when it comes to long-term stays outside your home country. We recommend contacting your insurance provider before relocating to confirm in writing that your policy covers: long-term residence in Kenya; routine and emergency medical treatment; hospitalisation and specialist care; and medical evacuation and repatriation, where applicable. Anderson Gardens can help prospective residents understand the accommodation arrangements, but insurance eligibility and coverage must be confirmed directly with the insurer.",
   },
   {
     question: "What does the monthly fee include?",
@@ -145,21 +145,21 @@ export const cedarFaqs = [
   {
     question: "How accessible is the property?",
     answer:
-      "Cedar Retreat aims to provide a comfortable living environment for older adults who value independence. Accessibility can vary between residences and shared facilities. We encourage prospective residents to arrange a property visit to assess pathways, steps, entrances, bathroom layouts and other features relevant to their mobility. Where adaptations are needed, these should be discussed with our team before confirming accommodation.",
+      "Anderson Gardens aims to provide a comfortable living environment for older adults who value independence. Accessibility can vary between residences and shared facilities. We encourage prospective residents to arrange a property visit to assess pathways, steps, entrances, bathroom layouts and other features relevant to their mobility. Where adaptations are needed, these should be discussed with our team before confirming accommodation.",
   },
   {
     question: "How do family visits work?",
     answer:
-      "Family connections are an important part of life at Cedar Retreat. The community provides dedicated family guest accommodation, allowing children, grandchildren and friends to visit and stay within the community. Guest accommodation is subject to availability and booking arrangements. Any applicable accommodation charges and visitor policies can be confirmed with our team before arrival.",
+      "Family connections are an important part of life at Anderson Gardens. The community provides dedicated family guest accommodation, allowing children, grandchildren and friends to visit and stay within the community. Guest accommodation is subject to availability and booking arrangements. Any applicable accommodation charges and visitor policies can be confirmed with our team before arrival.",
   },
   {
     question: "What happens if my needs change?",
     answer:
-      "Cedar Retreat is designed for independent living, where residents can maintain their privacy, independence and personal routines. If your health, mobility or daily support requirements change, we encourage you and your family to discuss the situation with our management team. Together, we can review the available arrangements and determine whether the community remains suitable for your needs. Cedar Retreat is not a substitute for specialist nursing or residential medical care.",
+      "Anderson Gardens is designed for independent living, where residents can maintain their privacy, independence and personal routines. If your health, mobility or daily support requirements change, we encourage you and your family to discuss the situation with our management team. Together, we can review the available arrangements and determine whether the community remains suitable for your needs. Anderson Gardens is not a substitute for specialist nursing or residential medical care.",
   },
   {
     question: "How secure and dependable is daily life?",
     answer:
-      "Cedar Retreat aims to provide a professionally managed residential environment where residents can enjoy comfort, privacy and peace of mind. Prospective residents are encouraged to enquire about the property's security arrangements, on-site management, access procedures, utilities, internet connectivity, emergency response arrangements and continuity plans. These details can be discussed and demonstrated during a personal property visit.",
+      "Anderson Gardens aims to provide a professionally managed residential environment where residents can enjoy comfort, privacy and peace of mind. Prospective residents are encouraged to enquire about the property's security arrangements, on-site management, access procedures, utilities, internet connectivity, emergency response arrangements and continuity plans. These details can be discussed and demonstrated during a personal property visit.",
   },
 ] as const;

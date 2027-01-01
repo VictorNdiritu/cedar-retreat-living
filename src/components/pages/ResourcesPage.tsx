@@ -122,19 +122,25 @@ export function ResourcesPage({ lang = DEFAULT_LANG }: { lang?: SupportedLang })
                     <p style={{ margin: 0, whiteSpace: "pre-line" }}>{faq.answer}</p>
                     {faq.links && faq.links.length > 0 && (
                       <ul style={{ margin: "12px 0 0", paddingLeft: "18px", display: "grid", gap: "6px" }}>
-                        {faq.links.map((link) => (
-                          <li key={link.href}>
-                            <a
-                              className="quiet-link"
-                              style={{ minHeight: "auto", fontSize: "16px" }}
-                              href={link.href}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                            >
-                              {link.label}
-                            </a>
-                          </li>
-                        ))}
+                        {faq.links.map((link) => {
+                          const isInternal = link.href.startsWith("/");
+                          const href = isInternal
+                            ? buildLocalizedPath(link.href, activeLang)
+                            : link.href;
+                          return (
+                            <li key={link.href}>
+                              <a
+                                className="quiet-link"
+                                style={{ minHeight: "auto", fontSize: "16px" }}
+                                href={href}
+                                target={isInternal ? undefined : "_blank"}
+                                rel={isInternal ? undefined : "noopener noreferrer"}
+                              >
+                                {link.label}
+                              </a>
+                            </li>
+                          );
+                        })}
                       </ul>
                     )}
                     {faq.cta && (

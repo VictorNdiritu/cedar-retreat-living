@@ -84,7 +84,7 @@ export function VisitRequestForm() {
       <h3>{t("visitForm.formTitle")}</h3>
       <p className="visit-form-sub">{t("visitForm.formSubtitle")}</p>
 
-      <input type="hidden" name="_subject" value="New Cedar Retreat visit request" />
+      <input type="hidden" name="_subject" value="New Anderson Gardens visit request" />
 
       <label className="form-field">
         <span>{t("visitForm.nameLabel")}</span>

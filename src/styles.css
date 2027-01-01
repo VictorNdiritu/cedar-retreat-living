@@ -993,6 +993,25 @@
   resize: vertical;
 }
 
+.form-checkbox-field {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 18px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--foreground);
+  cursor: pointer;
+}
+
+.form-checkbox-field input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  flex: 0 0 auto;
+  accent-color: var(--primary);
+}
+
 .form-submit-btn {
   width: 100%;
   min-height: 52px;

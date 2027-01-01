@@ -1,0 +1,1054 @@
+From 8cb2e1937f1a798b030050bdb4f71cbe7bcb984e Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Mon, 14 Dec 2026 07:28:54 +0000
+Subject: [PATCH] feat: immigration help form linked from 'Can I legally live
+ in Kenya?' FAQ
+
+- New /immigration-help page (+ /fr, /de, /es) with third-party legal counsel and fees notice
+- Consent checkbox required before submit; submits to Formspree
+- FAQ entry now shows a 'Request immigration help' call-to-action
+- Translations for en/fr/de/es, tests, route tree regenerated
+---
+ src/components/pages/ImmigrationHelpPage.tsx | 255 +++++++++++++++++++
+ src/components/pages/ResourcesPage.tsx       |  13 +
+ src/i18n/locales/de.json                     |  60 ++++-
+ src/i18n/locales/en.json                     |  60 ++++-
+ src/i18n/locales/es.json                     |  60 ++++-
+ src/i18n/locales/fr.json                     |  60 ++++-
+ src/lib/cedar-page-meta.ts                   |  18 +-
+ src/routeTree.gen.ts                         |  42 +++
+ src/routes/$lang/immigration-help.tsx        |  26 ++
+ src/routes/immigration-help.tsx              |   9 +
+ src/styles.css                               |  43 ++++
+ src/test/immigration-help-form.test.tsx      |  50 ++++
+ src/test/immigration-help-link.test.tsx      |  25 ++
+ 13 files changed, 713 insertions(+), 8 deletions(-)
+ create mode 100644 src/components/pages/ImmigrationHelpPage.tsx
+ create mode 100644 src/routes/$lang/immigration-help.tsx
+ create mode 100644 src/routes/immigration-help.tsx
+ create mode 100644 src/test/immigration-help-form.test.tsx
+ create mode 100644 src/test/immigration-help-link.test.tsx
+
+diff --git a/src/components/pages/ImmigrationHelpPage.tsx b/src/components/pages/ImmigrationHelpPage.tsx
+new file mode 100644
+index 0000000..b6a5854
+--- /dev/null
++++ b/src/components/pages/ImmigrationHelpPage.tsx
+@@ -0,0 +1,255 @@
++import { useState, type FormEvent } from "react";
++import { useTranslation } from "react-i18next";
++
++import "@/i18n";
++import { SiteLayout } from "@/components/SiteLayout";
++import { buildLocalizedPath, DEFAULT_LANG, type SupportedLang } from "@/i18n";
++import { cedarContact } from "@/lib/cedar-content";
++
++// Reuses the existing Cedar Formspree inbox. Swap for a dedicated form ID if
++// immigration requests should land somewhere else.
++export const IMMIGRATION_FORM_ENDPOINT = "https://formspree.io/f/mdegrdoz";
++
++export function ImmigrationHelpPage({ lang = DEFAULT_LANG }: { lang?: SupportedLang }) {
++  const { i18n, t } = useTranslation();
++  const activeLang = (i18n.language as SupportedLang) || lang;
++
++  return (
++    <SiteLayout lang={lang}>
++      <section className="page-header-band">
++        <div className="container">
++          <h1>{t("immigrationHelp.headerTitle")}</h1>
++          <p className="page-header-lead">{t("immigrationHelp.headerLead")}</p>
++        </div>
++      </section>
++
++      <section className="section-band" id="immigration-help">
++        <div className="container visit-grid">
++          <div>
++            <p>
++              <a
++                className="quiet-link"
++                href={`${buildLocalizedPath("/resources", activeLang)}#faqs`}
++              >
++                {t("immigrationHelp.backLink")}
++              </a>
++            </p>
++
++            <div className="help-notice" role="note" style={{ marginTop: "20px" }}>
++              <h2 className="help-notice-title">{t("immigrationHelp.noticeTitle")}</h2>
++              <p>{t("immigrationHelp.noticeBody1")}</p>
++              <p>{t("immigrationHelp.noticeBody2")}</p>
++            </div>
++
++            <h3 style={{ marginTop: "32px" }}>{t("immigrationHelp.nextTitle")}</h3>
++            <p className="prose-measure" style={{ marginTop: "8px" }}>
++              {t("immigrationHelp.nextBody")}
++            </p>
++            <p style={{ marginTop: "20px" }}>
++              <a className="quiet-link" href={`tel:${cedarContact.phoneLink}`}>
++                {cedarContact.phoneNumber}
++              </a>
++            </p>
++            <p style={{ marginTop: "6px" }}>
++              <a className="quiet-link" href={`mailto:${cedarContact.email}`}>
++                {cedarContact.email}
++              </a>
++            </p>
++          </div>
++
++          <ImmigrationHelpForm />
++        </div>
++      </section>
++    </SiteLayout>
++  );
++}
++
++export function ImmigrationHelpForm() {
++  const { t } = useTranslation();
++  const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
++
++  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
++    event.preventDefault();
++    const form = event.currentTarget;
++    setStatus("submitting");
++
++    try {
++      const response = await fetch(IMMIGRATION_FORM_ENDPOINT, {
++        method: "POST",
++        headers: { Accept: "application/json" },
++        body: new FormData(form),
++      });
++
++      if (!response.ok) {
++        throw new Error("Form submission failed");
++      }
++
++      form.reset();
++      setStatus("success");
++    } catch {
++      setStatus("error");
++    }
++  }
++
++  const optional = <em>{t("immigrationHelp.optional")}</em>;
++
++  return (
++    <form className="visit-form-card" onSubmit={handleSubmit} aria-busy={status === "submitting"}>
++      <h3>{t("immigrationHelp.formTitle")}</h3>
++      <p className="visit-form-sub">{t("immigrationHelp.formSubtitle")}</p>
++
++      <input type="hidden" name="_subject" value="New Cedar Retreat immigration help request" />
++      <input type="hidden" name="form_type" value="immigration-help" />
++      <input
++        type="text"
++        name="_gotcha"
++        tabIndex={-1}
++        autoComplete="off"
++        style={{ display: "none" }}
++      />
++
++      <label className="form-field">
++        <span>{t("immigrationHelp.nameLabel")}</span>
++        <input
++          name="name"
++          type="text"
++          autoComplete="name"
++          placeholder={t("immigrationHelp.namePlaceholder")}
++          required
++        />
++      </label>
++
++      <label className="form-field">
++        <span>{t("immigrationHelp.emailLabel")}</span>
++        <input
++          name="email"
++          type="email"
++          autoComplete="email"
++          placeholder={t("immigrationHelp.emailPlaceholder")}
++          required
++        />
++      </label>
++
++      <label className="form-field">
++        <span>
++          {t("immigrationHelp.phoneLabel")} {optional}
++        </span>
++        <input
++          name="phone"
++          type="tel"
++          autoComplete="tel"
++          placeholder={t("immigrationHelp.phonePlaceholder")}
++        />
++      </label>
++
++      <label className="form-field">
++        <span>
++          {t("immigrationHelp.forLabel")} {optional}
++        </span>
++        <select name="enquiring_for" defaultValue="">
++          <option value="">{t("immigrationHelp.forSelect")}</option>
++          <option value={t("immigrationHelp.forSelf")}>{t("immigrationHelp.forSelf")}</option>
++          <option value={t("immigrationHelp.forCouple")}>{t("immigrationHelp.forCouple")}</option>
++          <option value={t("immigrationHelp.forParent")}>{t("immigrationHelp.forParent")}</option>
++        </select>
++      </label>
++
++      <label className="form-field">
++        <span>{t("immigrationHelp.nationalityLabel")}</span>
++        <input
++          name="nationality"
++          type="text"
++          placeholder={t("immigrationHelp.nationalityPlaceholder")}
++          required
++        />
++      </label>
++
++      <label className="form-field">
++        <span>
++          {t("immigrationHelp.residenceLabel")} {optional}
++        </span>
++        <input
++          name="country_of_residence"
++          type="text"
++          autoComplete="country-name"
++          placeholder={t("immigrationHelp.residencePlaceholder")}
++        />
++      </label>
++
++      <label className="form-field">
++        <span>{t("immigrationHelp.statusLabel")}</span>
++        <select name="current_status" defaultValue="" required>
++          <option value="">{t("immigrationHelp.statusSelect")}</option>
++          <option value={t("immigrationHelp.statusNotInKenya")}>
++            {t("immigrationHelp.statusNotInKenya")}
++          </option>
++          <option value={t("immigrationHelp.statusVisitor")}>
++            {t("immigrationHelp.statusVisitor")}
++          </option>
++          <option value={t("immigrationHelp.statusPermit")}>
++            {t("immigrationHelp.statusPermit")}
++          </option>
++          <option value={t("immigrationHelp.statusUnsure")}>
++            {t("immigrationHelp.statusUnsure")}
++          </option>
++        </select>
++      </label>
++
++      <label className="form-field">
++        <span>
++          {t("immigrationHelp.permitLabel")} {optional}
++        </span>
++        <input
++          name="visa_or_permit"
++          type="text"
++          placeholder={t("immigrationHelp.permitPlaceholder")}
++        />
++      </label>
++
++      <label className="form-field">
++        <span>
++          {t("immigrationHelp.stayLabel")} {optional}
++        </span>
++        <select name="intended_stay" defaultValue="">
++          <option value="">{t("immigrationHelp.staySelect")}</option>
++          <option value={t("immigrationHelp.stayShort")}>{t("immigrationHelp.stayShort")}</option>
++          <option value={t("immigrationHelp.stayMedium")}>{t("immigrationHelp.stayMedium")}</option>
++          <option value={t("immigrationHelp.stayLong")}>{t("immigrationHelp.stayLong")}</option>
++          <option value={t("immigrationHelp.stayUnsure")}>{t("immigrationHelp.stayUnsure")}</option>
++        </select>
++      </label>
++
++      <label className="form-field">
++        <span>
++          {t("immigrationHelp.situationLabel")} {optional}
++        </span>
++        <textarea
++          name="situation"
++          rows={4}
++          placeholder={t("immigrationHelp.situationPlaceholder")}
++        />
++      </label>
++
++      <label className="form-consent">
++        <input type="checkbox" name="third_party_consent" value="yes" required />
++        <span>{t("immigrationHelp.consentLabel")}</span>
++      </label>
++
++      <button
++        type="submit"
++        className="btn-primary form-submit-btn"
++        disabled={status === "submitting"}
++      >
++        {status === "submitting" ? t("immigrationHelp.submitting") : t("immigrationHelp.submit")}
++      </button>
++
++      <p className="form-note" role={status === "error" ? "alert" : undefined} aria-live="polite">
++        {status === "success"
++          ? t("immigrationHelp.successNote")
++          : status === "error"
++            ? t("immigrationHelp.errorNote")
++            : t("immigrationHelp.note")}
++      </p>
++    </form>
++  );
++}
+diff --git a/src/components/pages/ResourcesPage.tsx b/src/components/pages/ResourcesPage.tsx
+index 3b9d7f6..0e86a0c 100644
+--- a/src/components/pages/ResourcesPage.tsx
++++ b/src/components/pages/ResourcesPage.tsx
+@@ -20,6 +20,7 @@ interface FaqItem {
+   question: string;
+   answer: string;
+   links?: FaqLink[];
++  cta?: { text: string; label: string };
+ }
+ 
+ export function ResourcesPage({ lang = DEFAULT_LANG }: { lang?: SupportedLang }) {
+@@ -136,6 +137,18 @@ export function ResourcesPage({ lang = DEFAULT_LANG }: { lang?: SupportedLang })
+                         ))}
+                       </ul>
+                     )}
++                    {faq.cta && (
++                      <div className="help-notice" style={{ marginTop: "20px" }}>
++                        <p style={{ margin: 0 }}>{faq.cta.text}</p>
++                        <a
++                          className="btn-primary"
++                          style={{ marginTop: "14px" }}
++                          href={buildLocalizedPath("/immigration-help", activeLang)}
++                        >
++                          {faq.cta.label}
++                        </a>
++                      </div>
++                    )}
+                   </AccordionContent>
+                 </AccordionItem>
+               ))}
+diff --git a/src/i18n/locales/de.json b/src/i18n/locales/de.json
+index 1451284..63f08d9 100644
+--- a/src/i18n/locales/de.json
++++ b/src/i18n/locales/de.json
+@@ -288,7 +288,11 @@
+             "label": "Kenya eFNS: Informationen zur Einwanderung",
+             "href": "https://fns.immigration.go.ke/infopack/permits/"
+           }
+-        ]
++        ],
++        "cta": {
++          "text": "Sie wissen nicht, welcher Aufenthaltstitel für Sie gilt, oder möchten Unterstützung bei Ihrem Antrag? Schildern Sie uns kurz Ihre Situation, und wir stellen gern den Kontakt zu einer unabhängigen Rechtsberatung her. Dieser optionale Service wird von einem Dritten erbracht, es können Gebühren anfallen.",
++          "label": "Hilfe bei Einreise und Aufenthalt anfordern"
++        }
+       },
+       {
+         "question": "Was passiert, wenn ich krank werde?",
+@@ -322,6 +326,60 @@
+     "privacyHeading": "Datenschutz & Anfragestandards",
+     "privacyCopy": "Cedar Retreat Nanyuki achtet die Privatsphäre und Würde jedes Bewohners und jeder Familie. Ihre Angaben im Besuchsformular dienen ausschließlich zur Terminvereinbarung und Beantwortung Ihrer Fragen."
+   },
++  "immigrationHelp": {
++    "meta": {
++      "title": "Hilfe bei Einreise und Aufenthalt | Cedar Retreat Nanyuki",
++      "description": "Fordern Sie optionale Unterstützung zu Ihrem Aufenthaltsstatus, Visum oder Aufenthaltstitel in Kenia an. Ihre Angaben können an eine unabhängige Rechtsberatung weitergegeben werden; es können Gebühren anfallen."
++    },
++    "headerTitle": "Hilfe bei Einreise und Aufenthalt",
++    "headerLead": "Optionale Unterstützung für alle, die in Kenia leben möchten und nicht wissen, welches Visum oder welcher Aufenthaltstitel für sie gilt.",
++    "backLink": "← Zurück zu den FAQs",
++    "noticeTitle": "Bitte vor dem Absenden lesen",
++    "noticeBody1": "Diese Angaben können von einer unabhängigen Rechtsberatung bearbeitet werden, die ein Dritter und nicht Teil von Cedar Retreat Nanyuki ist. Für deren Leistungen können Gebühren anfallen, die Ihnen direkt vor Beginn jeder Tätigkeit erläutert werden.",
++    "noticeBody2": "Cedar Retreat erteilt keine Rechts- oder Einwanderungsberatung. Die Nutzung dieses Formulars verpflichtet Sie weder zur Beauftragung der Rechtsberatung noch zu einem Umzug nach Cedar Retreat.",
++    "nextTitle": "Wie es weitergeht",
++    "nextBody": "Ihre Anfrage geht an unser Team. Mit Ihrer Einwilligung wird sie an die Rechtsberatung weitergeleitet, die Sie über die von Ihnen angegebenen Kontaktdaten kontaktiert.",
++    "formTitle": "Schildern Sie uns Ihre Situation",
++    "formSubtitle": "Teilen Sie so viel mit, wie Sie möchten.",
++    "nameLabel": "Ihr Name",
++    "namePlaceholder": "Vollständiger Name",
++    "emailLabel": "Ihre E-Mail-Adresse",
++    "emailPlaceholder": "sie@beispiel.de",
++    "phoneLabel": "Telefon- oder WhatsApp-Nummer",
++    "phonePlaceholder": "+254 ...",
++    "forLabel": "Für wen ist die Anfrage?",
++    "forSelect": "Option auswählen",
++    "forSelf": "Für mich selbst",
++    "forCouple": "Ein Paar",
++    "forParent": "Ein Elternteil oder Familienmitglied",
++    "nationalityLabel": "Staatsangehörigkeit (laut Reisepass)",
++    "nationalityPlaceholder": "z. B. deutsch",
++    "residenceLabel": "Land Ihres aktuellen Wohnsitzes",
++    "residencePlaceholder": "z. B. Deutschland",
++    "statusLabel": "Ihr aktueller Status in Kenia",
++    "statusSelect": "Option auswählen",
++    "statusNotInKenya": "Ich bin noch nicht in Kenia",
++    "statusVisitor": "In Kenia mit Besucherpass oder eTA",
++    "statusPermit": "In Kenia mit Aufenthaltstitel oder Pass",
++    "statusUnsure": "Ich bin mir nicht sicher",
++    "permitLabel": "Visum oder Aufenthaltstitel, den Sie besitzen oder beantragt haben",
++    "permitPlaceholder": "z. B. Class K, Class G, keiner",
++    "stayLabel": "Wie lange möchten Sie bleiben?",
++    "staySelect": "Option auswählen",
++    "stayShort": "Weniger als 6 Monate",
++    "stayMedium": "6 Monate bis 2 Jahre",
++    "stayLong": "Mehr als 2 Jahre oder dauerhaft",
++    "stayUnsure": "Noch nicht entschieden",
++    "situationLabel": "Beschreiben Sie Ihre Situation",
++    "situationPlaceholder": "Teilen Sie uns mit, wobei Sie Hilfe benötigen, z. B. Wahl des Titels, Verlängerungen, Angehörige. Bitte geben Sie keine Pass- oder Ausweisnummern an.",
++    "consentLabel": "Ich verstehe, dass Cedar Retreat Nanyuki meine Angaben an eine unabhängige Rechts- oder Einwanderungsberatung (Dritter) weitergeben darf, damit diese mich kontaktiert, dass Cedar Retreat keine Rechtsberatung erteilt und dass die Beratung für ihre Leistungen Gebühren verlangen kann.",
++    "optional": "Optional",
++    "submit": "Hilfe anfordern",
++    "submitting": "Wird gesendet…",
++    "note": "Ihre Anfrage wird an Cedar Retreat Nanyuki gesendet. Bitte geben Sie keine Pass- oder Ausweisnummern und keine privaten Gesundheitsdaten an.",
++    "successNote": "Vielen Dank. Ihre Anfrage wurde übermittelt, wir melden uns in Kürze.",
++    "errorNote": "Ihre Anfrage konnte gerade nicht gesendet werden. Bitte versuchen Sie es erneut oder kontaktieren Sie uns telefonisch oder per E-Mail."
++  },
+   "media": {
+     "meta": {
+       "title": "Fotos & Videos | Cedar Retreat Nanyuki – Retirement Living",
+diff --git a/src/i18n/locales/en.json b/src/i18n/locales/en.json
+index 9feb061..c2fe380 100644
+--- a/src/i18n/locales/en.json
++++ b/src/i18n/locales/en.json
+@@ -288,7 +288,11 @@
+             "label": "Kenya eFNS: Immigration information",
+             "href": "https://fns.immigration.go.ke/infopack/permits/"
+           }
+-        ]
++        ],
++        "cta": {
++          "text": "Not sure which permit applies to you, or want help with your application? Tell us a little about your situation and we can put you in touch with an independent legal counsel. This optional service is provided by a third party and fees may apply.",
++          "label": "Request immigration help"
++        }
+       },
+       {
+         "question": "What happens if I become unwell?",
+@@ -322,6 +326,60 @@
+     "privacyHeading": "Privacy & Enquiry Standards",
+     "privacyCopy": "Cedar Retreat Nanyuki respects the privacy and dignity of every resident and family. When you submit a visit enquiry, your details are used solely to arrange your visit and answer your questions—please omit private health details from initial online messages."
+   },
++  "immigrationHelp": {
++    "meta": {
++      "title": "Immigration Help | Cedar Retreat Nanyuki",
++      "description": "Request optional help with your Kenya immigration status, visa or residence permit. Your details may be passed to an independent third-party legal counsel; fees may apply."
++    },
++    "headerTitle": "Immigration help",
++    "headerLead": "Optional support for people planning to live in Kenya who are unsure which visa or residence permit applies to them.",
++    "backLink": "← Back to FAQs",
++    "noticeTitle": "Please read before you submit",
++    "noticeBody1": "This information may be handled by an independent legal counsel, who is a third party and not part of Cedar Retreat Nanyuki. Their services may be subject to fees, which they will explain to you directly before any work begins.",
++    "noticeBody2": "Cedar Retreat does not provide legal or immigration advice, and using this form does not oblige you to engage the counsel or to move to Cedar Retreat.",
++    "nextTitle": "What happens next",
++    "nextBody": "Your request is sent to our team. With your consent, it is passed to the counsel, who will contact you using the details you provide.",
++    "formTitle": "Tell us about your situation",
++    "formSubtitle": "Share as much or as little as you are comfortable with.",
++    "nameLabel": "Your name",
++    "namePlaceholder": "Full name",
++    "emailLabel": "Your email address",
++    "emailPlaceholder": "you@example.com",
++    "phoneLabel": "Phone or WhatsApp number",
++    "phonePlaceholder": "+254 ...",
++    "forLabel": "Who is this for?",
++    "forSelect": "Select an option",
++    "forSelf": "Myself",
++    "forCouple": "A couple",
++    "forParent": "A parent or family member",
++    "nationalityLabel": "Nationality (as on your passport)",
++    "nationalityPlaceholder": "e.g. British",
++    "residenceLabel": "Country you currently live in",
++    "residencePlaceholder": "e.g. United Kingdom",
++    "statusLabel": "Your current status in Kenya",
++    "statusSelect": "Select an option",
++    "statusNotInKenya": "I am not in Kenya yet",
++    "statusVisitor": "In Kenya on a visitor's pass or eTA",
++    "statusPermit": "In Kenya on a permit or pass",
++    "statusUnsure": "I am not sure",
++    "permitLabel": "Visa or permit you hold or have applied for",
++    "permitPlaceholder": "e.g. Class K, Class G, none",
++    "stayLabel": "How long do you plan to stay?",
++    "staySelect": "Select an option",
++    "stayShort": "Less than 6 months",
++    "stayMedium": "6 months to 2 years",
++    "stayLong": "More than 2 years or permanently",
++    "stayUnsure": "Not decided yet",
++    "situationLabel": "Describe your situation",
++    "situationPlaceholder": "Tell us what you need help with, e.g. choosing a permit, renewals, dependants. Please do not include passport or ID numbers.",
++    "consentLabel": "I understand that Cedar Retreat Nanyuki may share the information I provide with an independent third-party legal or immigration counsel so they can contact me, that Cedar Retreat does not provide legal advice, and that the counsel may charge fees for their services.",
++    "optional": "Optional",
++    "submit": "Request immigration help",
++    "submitting": "Sending…",
++    "note": "Your request will be sent to Cedar Retreat Nanyuki. Please do not include passport or ID numbers or private health details.",
++    "successNote": "Thank you. Your request has been submitted and we will be in touch soon.",
++    "errorNote": "We couldn’t send your request just now. Please try again or contact us by phone or email."
++  },
+   "media": {
+     "meta": {
+       "title": "Photos & Videos | Cedar Retreat Nanyuki – Retirement Living",
+diff --git a/src/i18n/locales/es.json b/src/i18n/locales/es.json
+index d8b64d1..1e4a628 100644
+--- a/src/i18n/locales/es.json
++++ b/src/i18n/locales/es.json
+@@ -288,7 +288,11 @@
+             "label": "Kenya eFNS: Información migratoria",
+             "href": "https://fns.immigration.go.ke/infopack/permits/"
+           }
+-        ]
++        ],
++        "cta": {
++          "text": "¿No sabe qué permiso le corresponde o desea ayuda con su solicitud? Cuéntenos brevemente su situación y podemos ponerle en contacto con un asesor jurídico independiente. Este servicio opcional lo presta un tercero y pueden aplicarse honorarios.",
++          "label": "Solicitar ayuda con la inmigración"
++        }
+       },
+       {
+         "question": "¿Qué ocurre si me pongo enfermo?",
+@@ -322,6 +326,60 @@
+     "privacyHeading": "Privacidad y estándares de atención",
+     "privacyCopy": "Cedar Retreat Nanyuki respeta la privacidad y dignidad de cada residente y familia. Los datos enviados en el formulario de visita se utilizan exclusivamente para coordinar su visita y responder a sus consultas."
+   },
++  "immigrationHelp": {
++    "meta": {
++      "title": "Ayuda con la inmigración | Cedar Retreat Nanyuki",
++      "description": "Solicite ayuda opcional con su estatus migratorio, visado o permiso de residencia en Kenia. Sus datos pueden transmitirse a un asesor jurídico independiente; pueden aplicarse honorarios."
++    },
++    "headerTitle": "Ayuda con la inmigración",
++    "headerLead": "Apoyo opcional para quienes desean vivir en Kenia y no saben qué visado o permiso de residencia les corresponde.",
++    "backLink": "← Volver a las preguntas frecuentes",
++    "noticeTitle": "Lea esto antes de enviar",
++    "noticeBody1": "Esta información puede ser gestionada por un asesor jurídico independiente, que es un tercero y no forma parte de Cedar Retreat Nanyuki. Sus servicios pueden estar sujetos a honorarios, que le explicará directamente antes de iniciar cualquier trabajo.",
++    "noticeBody2": "Cedar Retreat no ofrece asesoramiento jurídico ni migratorio, y el uso de este formulario no le obliga a contratar al asesor ni a mudarse a Cedar Retreat.",
++    "nextTitle": "Qué ocurre después",
++    "nextBody": "Su solicitud llega a nuestro equipo. Con su consentimiento, se transmite al asesor, que se pondrá en contacto con usted a través de los datos que facilite.",
++    "formTitle": "Cuéntenos su situación",
++    "formSubtitle": "Comparta lo que desee.",
++    "nameLabel": "Su nombre",
++    "namePlaceholder": "Nombre completo",
++    "emailLabel": "Su correo electrónico",
++    "emailPlaceholder": "usted@ejemplo.com",
++    "phoneLabel": "Teléfono o número de WhatsApp",
++    "phonePlaceholder": "+254 ...",
++    "forLabel": "¿Para quién es la solicitud?",
++    "forSelect": "Seleccione una opción",
++    "forSelf": "Para mí",
++    "forCouple": "Una pareja",
++    "forParent": "Un padre, una madre u otro familiar",
++    "nationalityLabel": "Nacionalidad (según su pasaporte)",
++    "nationalityPlaceholder": "p. ej., española",
++    "residenceLabel": "País donde reside actualmente",
++    "residencePlaceholder": "p. ej., España",
++    "statusLabel": "Su situación actual en Kenia",
++    "statusSelect": "Seleccione una opción",
++    "statusNotInKenya": "Todavía no estoy en Kenia",
++    "statusVisitor": "En Kenia con pase de visitante o eTA",
++    "statusPermit": "En Kenia con un permiso o pase",
++    "statusUnsure": "No estoy seguro/a",
++    "permitLabel": "Visado o permiso que posee o ha solicitado",
++    "permitPlaceholder": "p. ej., Clase K, Clase G, ninguno",
++    "stayLabel": "¿Cuánto tiempo planea quedarse?",
++    "staySelect": "Seleccione una opción",
++    "stayShort": "Menos de 6 meses",
++    "stayMedium": "De 6 meses a 2 años",
++    "stayLong": "Más de 2 años o de forma permanente",
++    "stayUnsure": "Aún no lo he decidido",
++    "situationLabel": "Describa su situación",
++    "situationPlaceholder": "Indique en qué necesita ayuda, p. ej., elección del permiso, renovaciones, familiares a cargo. No incluya números de pasaporte ni de documentos de identidad.",
++    "consentLabel": "Entiendo que Cedar Retreat Nanyuki puede compartir la información que facilito con un asesor jurídico o migratorio independiente (un tercero) para que se ponga en contacto conmigo, que Cedar Retreat no ofrece asesoramiento jurídico y que el asesor puede cobrar honorarios por sus servicios.",
++    "optional": "Opcional",
++    "submit": "Solicitar ayuda con la inmigración",
++    "submitting": "Enviando…",
++    "note": "Su solicitud se enviará a Cedar Retreat Nanyuki. No incluya números de pasaporte o de identidad ni datos de salud privados.",
++    "successNote": "Gracias. Su solicitud se ha enviado y nos pondremos en contacto pronto.",
++    "errorNote": "No hemos podido enviar su solicitud ahora. Inténtelo de nuevo o contáctenos por teléfono o correo electrónico."
++  },
+   "media": {
+     "meta": {
+       "title": "Fotos y Vídeos | Cedar Retreat Nanyuki – Retirement Living",
+diff --git a/src/i18n/locales/fr.json b/src/i18n/locales/fr.json
+index 21571e3..ca7efd1 100644
+--- a/src/i18n/locales/fr.json
++++ b/src/i18n/locales/fr.json
+@@ -288,7 +288,11 @@
+             "label": "Kenya eFNS : Informations sur l’immigration",
+             "href": "https://fns.immigration.go.ke/infopack/permits/"
+           }
+-        ]
++        ],
++        "cta": {
++          "text": "Vous ne savez pas quel permis vous concerne, ou souhaitez de l’aide pour votre dossier ? Décrivez-nous brièvement votre situation et nous pourrons vous mettre en relation avec un conseil juridique indépendant. Ce service facultatif est assuré par un tiers et des frais peuvent s’appliquer.",
++          "label": "Demander une aide à l’immigration"
++        }
+       },
+       {
+         "question": "Que se passe-t-il si mon état de santé se dégrade ?",
+@@ -322,6 +326,60 @@
+     "privacyHeading": "Confidentialité & Standards d’accueil",
+     "privacyCopy": "Cedar Retreat Nanyuki respecte la vie privée et la dignité de chaque résident et de sa famille. Les informations saisies dans le formulaire de visite servent uniquement à organiser votre accueil ; merci de ne pas mentionner de données médicales confidentielles en ligne."
+   },
++  "immigrationHelp": {
++    "meta": {
++      "title": "Aide à l’immigration | Cedar Retreat Nanyuki",
++      "description": "Demandez une aide facultative pour votre statut d’immigration, visa ou permis de résidence au Kenya. Vos informations peuvent être transmises à un conseil juridique indépendant ; des frais peuvent s’appliquer."
++    },
++    "headerTitle": "Aide à l’immigration",
++    "headerLead": "Un soutien facultatif pour les personnes qui souhaitent s’installer au Kenya et ne savent pas quel visa ou permis de résidence leur convient.",
++    "backLink": "← Retour aux questions fréquentes",
++    "noticeTitle": "À lire avant l’envoi",
++    "noticeBody1": "Ces informations peuvent être traitées par un conseil juridique indépendant, qui est un tiers et ne fait pas partie de Cedar Retreat Nanyuki. Ses services peuvent être soumis à des frais, qu’il vous expliquera directement avant le début de toute démarche.",
++    "noticeBody2": "Cedar Retreat ne fournit pas de conseils juridiques ou en matière d’immigration, et l’utilisation de ce formulaire ne vous oblige ni à faire appel au conseil ni à vous installer à Cedar Retreat.",
++    "nextTitle": "Et ensuite ?",
++    "nextBody": "Votre demande est transmise à notre équipe. Avec votre consentement, elle est communiquée au conseil, qui vous contactera à l’aide des coordonnées que vous indiquez.",
++    "formTitle": "Parlez-nous de votre situation",
++    "formSubtitle": "Partagez ce que vous souhaitez, sans obligation de tout détailler.",
++    "nameLabel": "Votre nom",
++    "namePlaceholder": "Nom complet",
++    "emailLabel": "Votre adresse e-mail",
++    "emailPlaceholder": "vous@exemple.com",
++    "phoneLabel": "Téléphone ou numéro WhatsApp",
++    "phonePlaceholder": "+254 ...",
++    "forLabel": "Pour qui est cette demande ?",
++    "forSelect": "Sélectionnez une option",
++    "forSelf": "Moi-même",
++    "forCouple": "Un couple",
++    "forParent": "Un parent ou un proche",
++    "nationalityLabel": "Nationalité (telle qu’indiquée sur votre passeport)",
++    "nationalityPlaceholder": "p. ex. française",
++    "residenceLabel": "Pays où vous résidez actuellement",
++    "residencePlaceholder": "p. ex. France",
++    "statusLabel": "Votre statut actuel au Kenya",
++    "statusSelect": "Sélectionnez une option",
++    "statusNotInKenya": "Je ne suis pas encore au Kenya",
++    "statusVisitor": "Au Kenya avec un laissez-passer visiteur ou une eTA",
++    "statusPermit": "Au Kenya avec un permis ou un pass",
++    "statusUnsure": "Je ne sais pas",
++    "permitLabel": "Visa ou permis que vous détenez ou avez demandé",
++    "permitPlaceholder": "p. ex. Classe K, Classe G, aucun",
++    "stayLabel": "Quelle durée de séjour prévoyez-vous ?",
++    "staySelect": "Sélectionnez une option",
++    "stayShort": "Moins de 6 mois",
++    "stayMedium": "De 6 mois à 2 ans",
++    "stayLong": "Plus de 2 ans ou de façon permanente",
++    "stayUnsure": "Pas encore décidé",
++    "situationLabel": "Décrivez votre situation",
++    "situationPlaceholder": "Indiquez ce pour quoi vous avez besoin d’aide (choix du permis, renouvellements, personnes à charge, etc.). N’indiquez pas de numéro de passeport ni de pièce d’identité.",
++    "consentLabel": "Je comprends que Cedar Retreat Nanyuki peut transmettre les informations que je fournis à un conseil juridique ou en immigration indépendant (un tiers) afin qu’il me contacte, que Cedar Retreat ne fournit pas de conseils juridiques et que ce conseil peut facturer ses services.",
++    "optional": "Facultatif",
++    "submit": "Demander une aide à l’immigration",
++    "submitting": "Envoi…",
++    "note": "Votre demande sera envoyée à Cedar Retreat Nanyuki. N’indiquez ni numéro de passeport ou de pièce d’identité, ni détails de santé privés.",
++    "successNote": "Merci. Votre demande a bien été envoyée et nous vous répondrons rapidement.",
++    "errorNote": "Nous n’avons pas pu envoyer votre demande. Veuillez réessayer ou nous contacter par téléphone ou par e-mail."
++  },
+   "media": {
+     "meta": {
+       "title": "Photos & Vidéos | Cedar Retreat Nanyuki – Retirement Living",
+diff --git a/src/lib/cedar-page-meta.ts b/src/lib/cedar-page-meta.ts
+index 4b3d33f..8d8c333 100644
+--- a/src/lib/cedar-page-meta.ts
++++ b/src/lib/cedar-page-meta.ts
+@@ -16,7 +16,8 @@ export type CedarPageKey =
+   | "activities"
+   | "resources"
+   | "media"
+-  | "contact";
++  | "contact"
++  | "immigrationHelp";
+ 
+ export function cedarPageMeta(
+   titleOrKey: string,
+@@ -26,9 +27,18 @@ export function cedarPageMeta(
+ ) {
+   const isKey =
+     description === undefined &&
+-    (["home", "about", "living", "activities", "resources", "media", "contact"] as const).includes(
+-      titleOrKey as CedarPageKey,
+-    );
++    (
++      [
++        "home",
++        "about",
++        "living",
++        "activities",
++        "resources",
++        "media",
++        "contact",
++        "immigrationHelp",
++      ] as const
++    ).includes(titleOrKey as CedarPageKey);
+ 
+   const t = getTranslationForLang(lang);
+   const metaTitle = isKey ? t[titleOrKey as CedarPageKey].meta.title : titleOrKey;
+diff --git a/src/routeTree.gen.ts b/src/routeTree.gen.ts
+index 51c0d2e..08f1586 100644
+--- a/src/routeTree.gen.ts
++++ b/src/routeTree.gen.ts
+@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
+ import { Route as AboutRouteImport } from './routes/about'
+ import { Route as ActivitiesRouteImport } from './routes/activities'
+ import { Route as ContactRouteImport } from './routes/contact'
++import { Route as ImmigrationHelpRouteImport } from './routes/immigration-help'
+ import { Route as LivingRouteImport } from './routes/living'
+ import { Route as MediaRouteImport } from './routes/media'
+ import { Route as ResourcesRouteImport } from './routes/resources'
+@@ -20,6 +21,7 @@ import { Route as LangIndexRouteImport } from './routes/$lang/index'
+ import { Route as LangAboutRouteImport } from './routes/$lang/about'
+ import { Route as LangActivitiesRouteImport } from './routes/$lang/activities'
+ import { Route as LangContactRouteImport } from './routes/$lang/contact'
++import { Route as LangImmigrationHelpRouteImport } from './routes/$lang/immigration-help'
+ import { Route as LangLivingRouteImport } from './routes/$lang/living'
+ import { Route as LangMediaRouteImport } from './routes/$lang/media'
+ import { Route as LangResourcesRouteImport } from './routes/$lang/resources'
+@@ -44,6 +46,11 @@ const ContactRoute = ContactRouteImport.update({
+   path: '/contact',
+   getParentRoute: () => rootRouteImport,
+ } as any)
++const ImmigrationHelpRoute = ImmigrationHelpRouteImport.update({
++  id: '/immigration-help',
++  path: '/immigration-help',
++  getParentRoute: () => rootRouteImport,
++} as any)
+ const LivingRoute = LivingRouteImport.update({
+   id: '/living',
+   path: '/living',
+@@ -79,6 +86,11 @@ const LangContactRoute = LangContactRouteImport.update({
+   path: '/$lang/contact',
+   getParentRoute: () => rootRouteImport,
+ } as any)
++const LangImmigrationHelpRoute = LangImmigrationHelpRouteImport.update({
++  id: '/$lang/immigration-help',
++  path: '/$lang/immigration-help',
++  getParentRoute: () => rootRouteImport,
++} as any)
+ const LangLivingRoute = LangLivingRouteImport.update({
+   id: '/$lang/living',
+   path: '/$lang/living',
+@@ -100,12 +112,14 @@ export interface FileRoutesByFullPath {
+   '/about': typeof AboutRoute
+   '/activities': typeof ActivitiesRoute
+   '/contact': typeof ContactRoute
++  '/immigration-help': typeof ImmigrationHelpRoute
+   '/living': typeof LivingRoute
+   '/media': typeof MediaRoute
+   '/resources': typeof ResourcesRoute
+   '/$lang/about': typeof LangAboutRoute
+   '/$lang/activities': typeof LangActivitiesRoute
+   '/$lang/contact': typeof LangContactRoute
++  '/$lang/immigration-help': typeof LangImmigrationHelpRoute
+   '/$lang/living': typeof LangLivingRoute
+   '/$lang/media': typeof LangMediaRoute
+   '/$lang/resources': typeof LangResourcesRoute
+@@ -116,12 +130,14 @@ export interface FileRoutesByTo {
+   '/about': typeof AboutRoute
+   '/activities': typeof ActivitiesRoute
+   '/contact': typeof ContactRoute
++  '/immigration-help': typeof ImmigrationHelpRoute
+   '/living': typeof LivingRoute
+   '/media': typeof MediaRoute
+   '/resources': typeof ResourcesRoute
+   '/$lang/about': typeof LangAboutRoute
+   '/$lang/activities': typeof LangActivitiesRoute
+   '/$lang/contact': typeof LangContactRoute
++  '/$lang/immigration-help': typeof LangImmigrationHelpRoute
+   '/$lang/living': typeof LangLivingRoute
+   '/$lang/media': typeof LangMediaRoute
+   '/$lang/resources': typeof LangResourcesRoute
+@@ -133,12 +149,14 @@ export interface FileRoutesById {
+   '/about': typeof AboutRoute
+   '/activities': typeof ActivitiesRoute
+   '/contact': typeof ContactRoute
++  '/immigration-help': typeof ImmigrationHelpRoute
+   '/living': typeof LivingRoute
+   '/media': typeof MediaRoute
+   '/resources': typeof ResourcesRoute
+   '/$lang/about': typeof LangAboutRoute
+   '/$lang/activities': typeof LangActivitiesRoute
+   '/$lang/contact': typeof LangContactRoute
++  '/$lang/immigration-help': typeof LangImmigrationHelpRoute
+   '/$lang/living': typeof LangLivingRoute
+   '/$lang/media': typeof LangMediaRoute
+   '/$lang/resources': typeof LangResourcesRoute
+@@ -151,12 +169,14 @@ export interface FileRouteTypes {
+     | '/about'
+     | '/activities'
+     | '/contact'
++    | '/immigration-help'
+     | '/living'
+     | '/media'
+     | '/resources'
+     | '/$lang/about'
+     | '/$lang/activities'
+     | '/$lang/contact'
++    | '/$lang/immigration-help'
+     | '/$lang/living'
+     | '/$lang/media'
+     | '/$lang/resources'
+@@ -167,12 +187,14 @@ export interface FileRouteTypes {
+     | '/about'
+     | '/activities'
+     | '/contact'
++    | '/immigration-help'
+     | '/living'
+     | '/media'
+     | '/resources'
+     | '/$lang/about'
+     | '/$lang/activities'
+     | '/$lang/contact'
++    | '/$lang/immigration-help'
+     | '/$lang/living'
+     | '/$lang/media'
+     | '/$lang/resources'
+@@ -183,12 +205,14 @@ export interface FileRouteTypes {
+     | '/about'
+     | '/activities'
+     | '/contact'
++    | '/immigration-help'
+     | '/living'
+     | '/media'
+     | '/resources'
+     | '/$lang/about'
+     | '/$lang/activities'
+     | '/$lang/contact'
++    | '/$lang/immigration-help'
+     | '/$lang/living'
+     | '/$lang/media'
+     | '/$lang/resources'
+@@ -200,12 +224,14 @@ export interface RootRouteChildren {
+   AboutRoute: typeof AboutRoute
+   ActivitiesRoute: typeof ActivitiesRoute
+   ContactRoute: typeof ContactRoute
++  ImmigrationHelpRoute: typeof ImmigrationHelpRoute
+   LivingRoute: typeof LivingRoute
+   MediaRoute: typeof MediaRoute
+   ResourcesRoute: typeof ResourcesRoute
+   LangAboutRoute: typeof LangAboutRoute
+   LangActivitiesRoute: typeof LangActivitiesRoute
+   LangContactRoute: typeof LangContactRoute
++  LangImmigrationHelpRoute: typeof LangImmigrationHelpRoute
+   LangLivingRoute: typeof LangLivingRoute
+   LangMediaRoute: typeof LangMediaRoute
+   LangResourcesRoute: typeof LangResourcesRoute
+@@ -242,6 +268,13 @@ declare module '@tanstack/react-router' {
+       preLoaderRoute: typeof ContactRouteImport
+       parentRoute: typeof rootRouteImport
+     }
++    '/immigration-help': {
++      id: '/immigration-help'
++      path: '/immigration-help'
++      fullPath: '/immigration-help'
++      preLoaderRoute: typeof ImmigrationHelpRouteImport
++      parentRoute: typeof rootRouteImport
++    }
+     '/living': {
+       id: '/living'
+       path: '/living'
+@@ -291,6 +324,13 @@ declare module '@tanstack/react-router' {
+       preLoaderRoute: typeof LangContactRouteImport
+       parentRoute: typeof rootRouteImport
+     }
++    '/$lang/immigration-help': {
++      id: '/$lang/immigration-help'
++      path: '/$lang/immigration-help'
++      fullPath: '/$lang/immigration-help'
++      preLoaderRoute: typeof LangImmigrationHelpRouteImport
++      parentRoute: typeof rootRouteImport
++    }
+     '/$lang/living': {
+       id: '/$lang/living'
+       path: '/$lang/living'
+@@ -320,12 +360,14 @@ const rootRouteChildren: RootRouteChildren = {
+   AboutRoute: AboutRoute,
+   ActivitiesRoute: ActivitiesRoute,
+   ContactRoute: ContactRoute,
++  ImmigrationHelpRoute: ImmigrationHelpRoute,
+   LivingRoute: LivingRoute,
+   MediaRoute: MediaRoute,
+   ResourcesRoute: ResourcesRoute,
+   LangAboutRoute: LangAboutRoute,
+   LangActivitiesRoute: LangActivitiesRoute,
+   LangContactRoute: LangContactRoute,
++  LangImmigrationHelpRoute: LangImmigrationHelpRoute,
+   LangLivingRoute: LangLivingRoute,
+   LangMediaRoute: LangMediaRoute,
+   LangResourcesRoute: LangResourcesRoute,
+diff --git a/src/routes/$lang/immigration-help.tsx b/src/routes/$lang/immigration-help.tsx
+new file mode 100644
+index 0000000..7a076c7
+--- /dev/null
++++ b/src/routes/$lang/immigration-help.tsx
+@@ -0,0 +1,26 @@
++import { createFileRoute, notFound } from "@tanstack/react-router";
++
++import { ImmigrationHelpPage } from "@/components/pages/ImmigrationHelpPage";
++import { DEFAULT_LANG, isSupportedLang } from "@/i18n";
++import { cedarPageMeta } from "@/lib/cedar-page-meta";
++
++export const Route = createFileRoute("/$lang/immigration-help")({
++  beforeLoad: ({ params }) => {
++    if (params.lang === DEFAULT_LANG || !isSupportedLang(params.lang)) {
++      throw notFound();
++    }
++  },
++  component: LocalizedImmigrationHelpRoute,
++  head: ({ params }) =>
++    cedarPageMeta(
++      "immigrationHelp",
++      undefined,
++      "/immigration-help",
++      isSupportedLang(params.lang) ? params.lang : DEFAULT_LANG,
++    ),
++});
++
++function LocalizedImmigrationHelpRoute() {
++  const { lang } = Route.useParams();
++  return <ImmigrationHelpPage lang={isSupportedLang(lang) ? lang : DEFAULT_LANG} />;
++}
+diff --git a/src/routes/immigration-help.tsx b/src/routes/immigration-help.tsx
+new file mode 100644
+index 0000000..43259b2
+--- /dev/null
++++ b/src/routes/immigration-help.tsx
+@@ -0,0 +1,9 @@
++import { createFileRoute } from "@tanstack/react-router";
++
++import { ImmigrationHelpPage } from "@/components/pages/ImmigrationHelpPage";
++import { cedarPageMeta } from "@/lib/cedar-page-meta";
++
++export const Route = createFileRoute("/immigration-help")({
++  component: () => <ImmigrationHelpPage lang="en" />,
++  head: () => cedarPageMeta("immigrationHelp", undefined, "/immigration-help", "en"),
++});
+diff --git a/src/styles.css b/src/styles.css
+index b3534f9..e9dfbc9 100644
+--- a/src/styles.css
++++ b/src/styles.css
+@@ -1006,6 +1006,49 @@
+   color: var(--muted-foreground);
+ }
+ 
++/* Immigration help */
++.help-notice {
++  padding: 18px 20px;
++  border: 1px solid var(--border);
++  border-left: 4px solid var(--primary);
++  border-radius: 4px;
++  background: var(--muted);
++  font-size: 17px;
++  line-height: 1.6;
++  color: var(--foreground);
++}
++
++.help-notice p {
++  margin: 0 0 10px;
++}
++
++.help-notice p:last-child {
++  margin-bottom: 0;
++}
++
++.help-notice-title {
++  margin: 0 0 10px;
++  font-size: 22px;
++  color: var(--primary);
++}
++
++.form-consent {
++  display: flex;
++  align-items: flex-start;
++  gap: 12px;
++  margin-top: 22px;
++  font-size: 15px;
++  line-height: 1.5;
++  color: var(--foreground);
++}
++
++.form-consent input {
++  flex: none;
++  width: 22px;
++  height: 22px;
++  margin-top: 2px;
++}
++
+ /* Map Frame */
+ .map-frame {
+   width: 100%;
+diff --git a/src/test/immigration-help-form.test.tsx b/src/test/immigration-help-form.test.tsx
+new file mode 100644
+index 0000000..bf6a676
+--- /dev/null
++++ b/src/test/immigration-help-form.test.tsx
+@@ -0,0 +1,50 @@
++import { fireEvent, render, screen, waitFor } from "@testing-library/react";
++import { afterEach, describe, expect, it, vi } from "vitest";
++
++import {
++  IMMIGRATION_FORM_ENDPOINT,
++  ImmigrationHelpForm,
++} from "@/components/pages/ImmigrationHelpPage";
++
++describe("immigration help request delivery", () => {
++  afterEach(() => {
++    vi.unstubAllGlobals();
++  });
++
++  it("requires consent to third-party sharing before it can be submitted", () => {
++    render(<ImmigrationHelpForm />);
++    const consent = screen.getByRole("checkbox") as HTMLInputElement;
++    expect(consent.required).toBe(true);
++    expect(consent.name).toBe("third_party_consent");
++  });
++
++  it("sends the request with its subject and consent flag", async () => {
++    const fetchSpy = vi.fn().mockResolvedValue({ ok: true });
++    vi.stubGlobal("fetch", fetchSpy);
++
++    render(<ImmigrationHelpForm />);
++    fireEvent.change(screen.getByLabelText("Your name"), { target: { value: "Amina Example" } });
++    fireEvent.change(screen.getByLabelText("Your email address"), {
++      target: { value: "amina@example.com" },
++    });
++    fireEvent.change(screen.getByLabelText(/Nationality/), { target: { value: "Kenyan" } });
++    fireEvent.click(screen.getByRole("checkbox"));
++
++    const form = screen.getByLabelText("Your name").closest("form");
++    if (!form) throw new Error("Immigration help form was not found");
++    fireEvent.submit(form);
++
++    await waitFor(() => expect(fetchSpy).toHaveBeenCalledTimes(1));
++
++    const [endpoint, options] = fetchSpy.mock.calls[0] ?? [];
++    expect(endpoint).toBe(IMMIGRATION_FORM_ENDPOINT);
++    expect(options?.method).toBe("POST");
++
++    const body = options?.body;
++    if (!(body instanceof FormData)) throw new Error("Details were not submitted as form data");
++    expect(body.get("name")).toBe("Amina Example");
++    expect(body.get("nationality")).toBe("Kenyan");
++    expect(body.get("third_party_consent")).toBe("yes");
++    expect(body.get("_subject")).toBe("New Cedar Retreat immigration help request");
++  });
++});
+diff --git a/src/test/immigration-help-link.test.tsx b/src/test/immigration-help-link.test.tsx
+new file mode 100644
+index 0000000..f76c906
+--- /dev/null
++++ b/src/test/immigration-help-link.test.tsx
+@@ -0,0 +1,25 @@
++import { fireEvent, render, screen } from "@testing-library/react";
++import { describe, expect, it, vi } from "vitest";
++
++vi.mock("@/components/SiteLayout", () => ({
++  SiteLayout: ({ children }: { children: React.ReactNode }) => <>{children}</>,
++}));
++
++import "@/i18n";
++import { ResourcesPage } from "@/components/pages/ResourcesPage";
++import { ImmigrationHelpPage } from "@/components/pages/ImmigrationHelpPage";
++
++describe("immigration help entry point", () => {
++  it("links the 'Can I legally live in Kenya?' FAQ to the help form", () => {
++    render(<ResourcesPage lang="en" />);
++    fireEvent.click(screen.getByText("Can I legally live in Kenya?"));
++    const link = screen.getByRole("link", { name: "Request immigration help" });
++    expect(link.getAttribute("href")).toBe("/immigration-help");
++  });
++
++  it("shows the third-party counsel and fees notice on the form page", () => {
++    render(<ImmigrationHelpPage lang="en" />);
++    expect(screen.getByText(/independent legal counsel, who is a third party/)).toBeTruthy();
++    expect(screen.getByText(/may be subject to fees/)).toBeTruthy();
++  });
++});
+-- 
+2.43.0
+

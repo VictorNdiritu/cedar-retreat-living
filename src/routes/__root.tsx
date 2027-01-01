@@ -83,7 +83,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "robots", content: "index, follow" },
       { property: "og:type", content: "website" },
       { property: "og:locale", content: "en_US" },
-      { property: "og:site_name", content: "Cedar Retreat Nanyuki – Retirement Living" },
+      { property: "og:site_name", content: "Anderson Gardens Nanyuki – Retirement Living" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
@@ -109,7 +109,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "LocalBusiness",
-          name: "Cedar Retreat Nanyuki – Retirement Living",
+          name: "Anderson Gardens Nanyuki – Retirement Living",
           description:
             "A private luxury retirement community in Nanyuki, beneath Mount Kenya, designed for active adults seeking comfort, independence, wellness, and meaningful connections.",
           url: "https://cedarretreat.org",

@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as ActivitiesRouteImport } from './routes/activities'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as ImmigrationAssistanceRouteImport } from './routes/immigration-assistance'
 import { Route as ImmigrationHelpRouteImport } from './routes/immigration-help'
 import { Route as LivingRouteImport } from './routes/living'
 import { Route as MediaRouteImport } from './routes/media'
@@ -21,6 +22,7 @@ import { Route as LangIndexRouteImport } from './routes/$lang/index'
 import { Route as LangAboutRouteImport } from './routes/$lang/about'
 import { Route as LangActivitiesRouteImport } from './routes/$lang/activities'
 import { Route as LangContactRouteImport } from './routes/$lang/contact'
+import { Route as LangImmigrationAssistanceRouteImport } from './routes/$lang/immigration-assistance'
 import { Route as LangImmigrationHelpRouteImport } from './routes/$lang/immigration-help'
 import { Route as LangLivingRouteImport } from './routes/$lang/living'
 import { Route as LangMediaRouteImport } from './routes/$lang/media'
@@ -44,6 +46,11 @@ const ActivitiesRoute = ActivitiesRouteImport.update({
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',
   path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ImmigrationAssistanceRoute = ImmigrationAssistanceRouteImport.update({
+  id: '/immigration-assistance',
+  path: '/immigration-assistance',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ImmigrationHelpRoute = ImmigrationHelpRouteImport.update({
@@ -86,6 +93,12 @@ const LangContactRoute = LangContactRouteImport.update({
   path: '/$lang/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LangImmigrationAssistanceRoute =
+  LangImmigrationAssistanceRouteImport.update({
+    id: '/$lang/immigration-assistance',
+    path: '/$lang/immigration-assistance',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const LangImmigrationHelpRoute = LangImmigrationHelpRouteImport.update({
   id: '/$lang/immigration-help',
   path: '/$lang/immigration-help',
@@ -112,6 +125,7 @@ export interface FileRoutesByFullPath {
   '/about': typeof AboutRoute
   '/activities': typeof ActivitiesRoute
   '/contact': typeof ContactRoute
+  '/immigration-assistance': typeof ImmigrationAssistanceRoute
   '/immigration-help': typeof ImmigrationHelpRoute
   '/living': typeof LivingRoute
   '/media': typeof MediaRoute
@@ -119,6 +133,7 @@ export interface FileRoutesByFullPath {
   '/$lang/about': typeof LangAboutRoute
   '/$lang/activities': typeof LangActivitiesRoute
   '/$lang/contact': typeof LangContactRoute
+  '/$lang/immigration-assistance': typeof LangImmigrationAssistanceRoute
   '/$lang/immigration-help': typeof LangImmigrationHelpRoute
   '/$lang/living': typeof LangLivingRoute
   '/$lang/media': typeof LangMediaRoute
@@ -130,6 +145,7 @@ export interface FileRoutesByTo {
   '/about': typeof AboutRoute
   '/activities': typeof ActivitiesRoute
   '/contact': typeof ContactRoute
+  '/immigration-assistance': typeof ImmigrationAssistanceRoute
   '/immigration-help': typeof ImmigrationHelpRoute
   '/living': typeof LivingRoute
   '/media': typeof MediaRoute
@@ -137,6 +153,7 @@ export interface FileRoutesByTo {
   '/$lang/about': typeof LangAboutRoute
   '/$lang/activities': typeof LangActivitiesRoute
   '/$lang/contact': typeof LangContactRoute
+  '/$lang/immigration-assistance': typeof LangImmigrationAssistanceRoute
   '/$lang/immigration-help': typeof LangImmigrationHelpRoute
   '/$lang/living': typeof LangLivingRoute
   '/$lang/media': typeof LangMediaRoute
@@ -149,6 +166,7 @@ export interface FileRoutesById {
   '/about': typeof AboutRoute
   '/activities': typeof ActivitiesRoute
   '/contact': typeof ContactRoute
+  '/immigration-assistance': typeof ImmigrationAssistanceRoute
   '/immigration-help': typeof ImmigrationHelpRoute
   '/living': typeof LivingRoute
   '/media': typeof MediaRoute
@@ -156,6 +174,7 @@ export interface FileRoutesById {
   '/$lang/about': typeof LangAboutRoute
   '/$lang/activities': typeof LangActivitiesRoute
   '/$lang/contact': typeof LangContactRoute
+  '/$lang/immigration-assistance': typeof LangImmigrationAssistanceRoute
   '/$lang/immigration-help': typeof LangImmigrationHelpRoute
   '/$lang/living': typeof LangLivingRoute
   '/$lang/media': typeof LangMediaRoute
@@ -169,6 +188,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/activities'
     | '/contact'
+    | '/immigration-assistance'
     | '/immigration-help'
     | '/living'
     | '/media'
@@ -176,6 +196,7 @@ export interface FileRouteTypes {
     | '/$lang/about'
     | '/$lang/activities'
     | '/$lang/contact'
+    | '/$lang/immigration-assistance'
     | '/$lang/immigration-help'
     | '/$lang/living'
     | '/$lang/media'
@@ -187,6 +208,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/activities'
     | '/contact'
+    | '/immigration-assistance'
     | '/immigration-help'
     | '/living'
     | '/media'
@@ -194,6 +216,7 @@ export interface FileRouteTypes {
     | '/$lang/about'
     | '/$lang/activities'
     | '/$lang/contact'
+    | '/$lang/immigration-assistance'
     | '/$lang/immigration-help'
     | '/$lang/living'
     | '/$lang/media'
@@ -205,6 +228,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/activities'
     | '/contact'
+    | '/immigration-assistance'
     | '/immigration-help'
     | '/living'
     | '/media'
@@ -212,6 +236,7 @@ export interface FileRouteTypes {
     | '/$lang/about'
     | '/$lang/activities'
     | '/$lang/contact'
+    | '/$lang/immigration-assistance'
     | '/$lang/immigration-help'
     | '/$lang/living'
     | '/$lang/media'
@@ -224,6 +249,7 @@ export interface RootRouteChildren {
   AboutRoute: typeof AboutRoute
   ActivitiesRoute: typeof ActivitiesRoute
   ContactRoute: typeof ContactRoute
+  ImmigrationAssistanceRoute: typeof ImmigrationAssistanceRoute
   ImmigrationHelpRoute: typeof ImmigrationHelpRoute
   LivingRoute: typeof LivingRoute
   MediaRoute: typeof MediaRoute
@@ -231,6 +257,7 @@ export interface RootRouteChildren {
   LangAboutRoute: typeof LangAboutRoute
   LangActivitiesRoute: typeof LangActivitiesRoute
   LangContactRoute: typeof LangContactRoute
+  LangImmigrationAssistanceRoute: typeof LangImmigrationAssistanceRoute
   LangImmigrationHelpRoute: typeof LangImmigrationHelpRoute
   LangLivingRoute: typeof LangLivingRoute
   LangMediaRoute: typeof LangMediaRoute
@@ -266,6 +293,13 @@ declare module '@tanstack/react-router' {
       path: '/contact'
       fullPath: '/contact'
       preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/immigration-assistance': {
+      id: '/immigration-assistance'
+      path: '/immigration-assistance'
+      fullPath: '/immigration-assistance'
+      preLoaderRoute: typeof ImmigrationAssistanceRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/immigration-help': {
@@ -324,6 +358,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LangContactRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/$lang/immigration-assistance': {
+      id: '/$lang/immigration-assistance'
+      path: '/$lang/immigration-assistance'
+      fullPath: '/$lang/immigration-assistance'
+      preLoaderRoute: typeof LangImmigrationAssistanceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/$lang/immigration-help': {
       id: '/$lang/immigration-help'
       path: '/$lang/immigration-help'
@@ -360,6 +401,7 @@ const rootRouteChildren: RootRouteChildren = {
   AboutRoute: AboutRoute,
   ActivitiesRoute: ActivitiesRoute,
   ContactRoute: ContactRoute,
+  ImmigrationAssistanceRoute: ImmigrationAssistanceRoute,
   ImmigrationHelpRoute: ImmigrationHelpRoute,
   LivingRoute: LivingRoute,
   MediaRoute: MediaRoute,
@@ -367,6 +409,7 @@ const rootRouteChildren: RootRouteChildren = {
   LangAboutRoute: LangAboutRoute,
   LangActivitiesRoute: LangActivitiesRoute,
   LangContactRoute: LangContactRoute,
+  LangImmigrationAssistanceRoute: LangImmigrationAssistanceRoute,
   LangImmigrationHelpRoute: LangImmigrationHelpRoute,
   LangLivingRoute: LangLivingRoute,
   LangMediaRoute: LangMediaRoute,

@@ -49,6 +49,14 @@ describe("App routing", () => {
 
     expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
   });
+
+  it.each(SUPPORTED_LANGUAGES)("matches immigration assistance route for %s", (lang) => {
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+    const path = buildLocalizedPath("/immigration-assistance", lang);
+    const matches = router.matchRoutes(path);
+
+    expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
+  });
 });
 
 describe("i18n helpers & translation completeness", () => {

@@ -14,7 +14,7 @@
     "languageLabel": "Langue"
   },
   "footer": {
-    "aboutBlurb": "Cedar Retreat Nanyuki est une résidence de retraite privée haut de gamme au pied du mont Kenya, pensée pour les seniors actifs en quête de confort, d’indépendance, de bien-être et de liens authentiques.",
+    "aboutBlurb": "Anderson Gardens Nanyuki est une résidence de retraite privée haut de gamme au pied du mont Kenya, pensée pour les seniors actifs en quête de confort, d’indépendance, de bien-être et de liens authentiques.",
     "addressHeading": "Adresse & Contact",
     "addressLine": "Nanyuki, comté de Laikipia, Kenya",
     "mapLink": "Voir Nanyuki sur Google Maps",
@@ -23,12 +23,12 @@
     "faqs": "Questions fréquentes",
     "guide": "Guide de visite et d’installation",
     "privacy": "Confidentialité et standards",
-    "copyright": "© {{year}} Cedar Retreat Nanyuki – Retirement Living. Bien vivre sa retraite. Pleinement. Au pied du mont Kenya.",
+    "copyright": "© {{year}} Anderson Gardens Nanyuki – Retirement Living. Bien vivre sa retraite. Pleinement. Au pied du mont Kenya.",
     "backToTop": "Haut de page"
   },
   "visitForm": {
-    "defaultHeading": "Planifier une visite à Cedar Retreat Nanyuki",
-    "defaultDescription": "Que vous envisagiez Cedar Retreat pour vous-même ou pour un proche, notre équipe vous accueille pour une visite personnalisée et un échange sans hâte.",
+    "defaultHeading": "Planifier une visite à Anderson Gardens Nanyuki",
+    "defaultDescription": "Que vous envisagiez Anderson Gardens pour vous-même ou pour un proche, notre équipe vous accueille pour une visite personnalisée et un échange sans hâte.",
     "telLabel": "Téléphone & WhatsApp",
     "emailLabel": "E-mail",
     "locationLabel": "Localisation",
@@ -52,10 +52,10 @@
     "messagePlaceholder": "Vos questions, disponibilités ou type de cottage souhaité",
     "submit": "Envoyer la demande de visite",
     "submitting": "Envoi en cours…",
-    "note": "Votre demande sera envoyée à Cedar Retreat Nanyuki. Merci de ne pas inclure d’informations médicales confidentielles.",
+    "note": "Votre demande sera envoyée à Anderson Gardens Nanyuki. Merci de ne pas inclure d’informations médicales confidentielles.",
     "successNote": "Votre demande de visite a bien été envoyée.",
     "errorNote": "Impossible d’envoyer votre demande pour le moment. Veuillez réessayer ou nous contacter par téléphone ou e-mail.",
-    "waGreeting": "Bonjour Cedar Retreat Nanyuki, je souhaite organiser une visite.",
+    "waGreeting": "Bonjour Anderson Gardens Nanyuki, je souhaite organiser une visite.",
     "waName": "Nom : {{name}}",
     "waPhone": "Téléphone : {{phone}}",
     "waFor": "Demande pour : {{forWho}}",
@@ -64,20 +64,20 @@
   },
   "home": {
     "meta": {
-      "title": "Cedar Retreat Nanyuki – Retirement Living | Bien vivre sa retraite",
-      "description": "Découvrez Cedar Retreat Nanyuki, une résidence de retraite privée au pied du mont Kenya conçue pour les seniors actifs recherchant confort, autonomie, bien-être et convivialité."
+      "title": "Anderson Gardens Nanyuki – Retirement Living | Bien vivre sa retraite",
+      "description": "Découvrez Anderson Gardens Nanyuki, une résidence de retraite privée au pied du mont Kenya conçue pour les seniors actifs recherchant confort, autonomie, bien-être et convivialité."
     },
-    "heroTitle": "Cedar Retreat Nanyuki",
+    "heroTitle": "Anderson Gardens Nanyuki",
     "heroTagline": "Bien vivre sa retraite. Pleinement. Au pied du mont Kenya.",
-    "heroCopy": "Bienvenue à Cedar Retreat Nanyuki, une communauté résidentielle privée haut de gamme pensée pour les adultes actifs en quête de confort, d’indépendance, de bien-être et de liens humains dans l’une des plus belles régions d’Afrique.",
+    "heroCopy": "Bienvenue à Anderson Gardens Nanyuki, une communauté résidentielle privée haut de gamme pensée pour les adultes actifs en quête de confort, d’indépendance, de bien-être et de liens humains dans l’une des plus belles régions d’Afrique.",
     "heroExplore": "Découvrir nos résidences",
     "welcomeHeading": "Ce n’est pas une maison de retraite. C’est un lieu pour s’épanouir.",
-    "welcomeP1": "Nichée dans les paysages paisibles de Nanyuki et dominée par la silhouette majestueuse du mont Kenya, Cedar Retreat offre un art de vivre unique où nature, hospitalité, bien-être et vie communautaire s’unissent.",
+    "welcomeP1": "Nichée dans les paysages paisibles de Nanyuki et dominée par la silhouette majestueuse du mont Kenya, Anderson Gardens offre un art de vivre unique où nature, hospitalité, bien-être et vie communautaire s’unissent.",
     "welcomeP2": "Les résidents profitent de la sérénité et de la sécurité d’un domaine géré par des professionnels tout en conservant l’intimité et la dignité de leur propre cottage, au cœur de jardins arborés et d’espaces verts.",
     "welcomeLink": "Découvrir la vie à Nanyuki",
-    "verandaCaption": "Véranda ombragée donnant sur les jardins de Cedar Retreat Nanyuki",
-    "quote": "« À Cedar Retreat, la retraite devient un temps de liberté, de découverte et d’épanouissement personnel — où l’autonomie est célébrée, le bien-être cultivé et chaque journée invite à partager et profiter pleinement de la vie. »",
-    "quoteCite": "Cedar Retreat Nanyuki – Retirement Living",
+    "verandaCaption": "Véranda ombragée donnant sur les jardins de Anderson Gardens Nanyuki",
+    "quote": "« À Anderson Gardens, la retraite devient un temps de liberté, de découverte et d’épanouissement personnel — où l’autonomie est célébrée, le bien-être cultivé et chaque journée invite à partager et profiter pleinement de la vie. »",
+    "quoteCite": "Anderson Gardens Nanyuki – Retirement Living",
     "residencesHeading": "Des résidences pensées pour l’indépendance",
     "residencesIntro": "Chaque cottage s’intègre harmonieusement dans la nature environnante tout en offrant confort moderne, sécurité et services personnalisés.",
     "residences": {
@@ -91,36 +91,36 @@
       "guestDesc": "Suites privées permettant aux enfants, petits-enfants et amis de séjourner au sein du domaine."
     },
     "residencesLink": "Voir les détails et prestations des cottages",
-    "livingRoomCaption": "Séjour lumineux à Cedar Retreat Nanyuki",
+    "livingRoomCaption": "Séjour lumineux à Anderson Gardens Nanyuki",
     "wellnessFamilyHeading": "Bien-être, santé et vie de famille au cœur du domaine",
     "wellnessTitle": "Bien-être & Accessibilité médicale",
-    "wellnessCopy": "La vie à Cedar Retreat s’articule autour du bien-être. Les résidents bénéficient d’une piscine chauffée pour la détente, l’hydrothérapie et la gymnastique douce, ainsi que d’un centre de bien-être complet : physiothérapie, programmes de remise en forme, aide à la mobilité, massothérapie, éducation à la santé et prévention. Bilans réguliers et accords d’urgence assurent une tranquillité d’esprit durable.",
+    "wellnessCopy": "La vie à Anderson Gardens s’articule autour du bien-être. Les résidents bénéficient d’une piscine chauffée pour la détente, l’hydrothérapie et la gymnastique douce, ainsi que d’un centre de bien-être complet : physiothérapie, programmes de remise en forme, aide à la mobilité, massothérapie, éducation à la santé et prévention. Bilans réguliers et accords d’urgence assurent une tranquillité d’esprit durable.",
     "wellnessLink": "Guide santé et famille",
     "familyTitle": "Vie de famille & Excursions à Laikipia",
     "familyCopy": "La retraite doit rapprocher les générations. Hébergements pour les proches, aires de jeux pour enfants, salons familiaux et espaces de plein air facilitent les séjours en famille. À proximité immédiate : parcours de golf, clubs sociaux, sentiers nature, centres équestres et excursions vers Ol Pejeta, Lewa, Solio Ranch, la forêt de Ngare Ndare, le parc national du mont Kenya et la réserve nationale de Samburu.",
     "familyLink": "Découvrir les activités et excursions",
-    "galleryHeading": "Découvrir Cedar Retreat",
+    "galleryHeading": "Découvrir Anderson Gardens",
     "galleryLink": "Voir toutes les photos et vidéos"
   },
   "about": {
     "meta": {
-      "title": "À propos | Cedar Retreat Nanyuki – Retirement Living",
-      "description": "Découvrez Cedar Retreat Nanyuki : une résidence de retraite privée au pied du mont Kenya alliant nature, hospitalité, bien-être et commodités cosmopolites."
+      "title": "À propos | Anderson Gardens Nanyuki – Retirement Living",
+      "description": "Découvrez Anderson Gardens Nanyuki : une résidence de retraite privée au pied du mont Kenya alliant nature, hospitalité, bien-être et commodités cosmopolites."
     },
     "headerTitle": "Bien vivre sa retraite. Pleinement. Au pied du mont Kenya.",
-    "headerLead": "Bienvenue à Cedar Retreat Nanyuki, une communauté de retraite privée haut de gamme conçue pour les adultes actifs en quête de confort, d’indépendance, de bien-être et de liens authentiques.",
+    "headerLead": "Bienvenue à Anderson Gardens Nanyuki, une communauté de retraite privée haut de gamme conçue pour les adultes actifs en quête de confort, d’indépendance, de bien-être et de liens authentiques.",
     "storyHeading": "Ce n’est pas une maison de retraite.",
     "storyP1": "C’est un lieu où l’indépendance est célébrée, le bien-être cultivé et où chaque journée offre de nouvelles occasions de se rencontrer, d’explorer et de profiter de la vie.",
-    "storyP2": "À Cedar Retreat, la retraite est réinventée comme une période de liberté, de découverte et d’accomplissement. Les résidents bénéficient de la sérénité d’une résidence gérée avec soin tout en préservant leur intimité et leur autonomie, entourés de jardins matures, d’arbres indigènes et de vastes espaces ouverts.",
+    "storyP2": "À Anderson Gardens, la retraite est réinventée comme une période de liberté, de découverte et d’accomplissement. Les résidents bénéficient de la sérénité d’une résidence gérée avec soin tout en préservant leur intimité et leur autonomie, entourés de jardins matures, d’arbres indigènes et de vastes espaces ouverts.",
     "storyLink": "Explorer les cottages et le centre de bien-être",
     "gardenCaption": "Salon de jardin ombragé au milieu des arbres et des massifs",
     "locationHeading": "Nanyuki cosmopolite & Accessibilité aérienne",
     "nanyukiTitle": "Vivre à Nanyuki",
-    "nanyukiCopy": "Cedar Retreat profite de sa situation à Nanyuki, l’une des villes les plus agréables et cosmopolites du Kenya. Banques, centres commerciaux, pharmacies, restaurants, cliniques et services professionnels se trouvent à courte distance. La région accueille une communauté internationale dynamique composée d’expatriés, de spécialistes de la conservation, de dirigeants, d’entrepreneurs et de retraités venus du monde entier.",
+    "nanyukiCopy": "Anderson Gardens profite de sa situation à Nanyuki, l’une des villes les plus agréables et cosmopolites du Kenya. Banques, centres commerciaux, pharmacies, restaurants, cliniques et services professionnels se trouvent à courte distance. La région accueille une communauté internationale dynamique composée d’expatriés, de spécialistes de la conservation, de dirigeants, d’entrepreneurs et de retraités venus du monde entier.",
     "accessTitle": "Relié à Nairobi et à l’international",
     "accessCopy": "L’accessibilité est un atout majeur : l’aérodrome de Nanyuki assure des liaisons rapides vers Nairobi et d’autres destinations, tandis que les aéroports internationaux de Nairobi facilitent les voyages longue distance. Que ce soit pour accueillir des proches venus d’Europe ou partir en voyage, vous restez parfaitement connecté au monde.",
     "pillarsHeading": "Un art de vivre, bien plus qu’un simple logement",
-    "pillarsIntro": "Cedar Retreat Nanyuki – Retirement Living est un lieu d’appartenance et d’épanouissement, pour vivre l’un des plus beaux chapitres de l’existence dans le confort, la sécurité et l’amitié face au mont Kenya.",
+    "pillarsIntro": "Anderson Gardens Nanyuki – Retirement Living est un lieu d’appartenance et d’épanouissement, pour vivre l’un des plus beaux chapitres de l’existence dans le confort, la sécurité et l’amitié face au mont Kenya.",
     "pillar1Title": "Indépendance & Intimité",
     "pillar1Copy": "La sérénité et la sécurité d’un domaine géré par des professionnels tout en préservant l’intimité de votre propre cottage.",
     "pillar2Title": "Sérénité médicale",
@@ -130,8 +130,8 @@
   },
   "living": {
     "meta": {
-      "title": "Résidences & Bien-être | Cedar Retreat Nanyuki",
-      "description": "Découvrez les Cottages Suite Individuelle, Une Chambre, Rondavel Signature, suites familiales, piscine chauffée et suivi médical à Cedar Retreat Nanyuki."
+      "title": "Résidences & Bien-être | Anderson Gardens Nanyuki",
+      "description": "Découvrez les Cottages Suite Individuelle, Une Chambre, Rondavel Signature, suites familiales, piscine chauffée et suivi médical à Anderson Gardens Nanyuki."
     },
     "headerTitle": "Résidences & Options d’hébergement",
     "headerLead": "Nos cottages allient confort, praticité et sécurité tout en permettant à chacun de vivre de manière autonome au cœur de jardins arborés.",
@@ -168,9 +168,9 @@
       },
       {
         "title": "Hébergements dédiés aux familles",
-        "description": "La famille reste au cœur de la vie à Cedar Retreat. Des suites d’accueil permettent aux enfants, petits-enfants et amis de séjourner sur place.",
+        "description": "La famille reste au cœur de la vie à Anderson Gardens. Des suites d’accueil permettent aux enfants, petits-enfants et amis de séjourner sur place.",
         "specs": [
-          "Chambres d’hôtes privées au sein du domaine Cedar Retreat",
+          "Chambres d’hôtes privées au sein du domaine Anderson Gardens",
           "Accès aux aires de jeux pour enfants et espaces de convivialité",
           "Installations de loisirs en plein air pour toute la famille",
           "Proximité immédiate de l’aérodrome de Nanyuki pour vos visiteurs"
@@ -190,7 +190,7 @@
     "photoNote": "Note photographique : Des vues extérieures complémentaires des Cottages Rondavel Signature et de la piscine chauffée seront ajoutées prochainement.",
     "photoNoteLink": "Voir les photos et vidéos actuelles",
     "wellnessHeading": "Centre de bien-être & Accessibilité médicale",
-    "wellnessIntro": "Le bien-être guide chaque journée à Cedar Retreat, avec un accompagnement médical conçu pour préserver votre autonomie et rassurer vos proches.",
+    "wellnessIntro": "Le bien-être guide chaque journée à Anderson Gardens, avec un accompagnement médical conçu pour préserver votre autonomie et rassurer vos proches.",
     "poolTitle": "Piscine chauffée",
     "poolDesc": "Conçue pour la détente, l’hydrothérapie et l’exercice doux sans impact.",
     "centreTitle": "Centre de bien-être complet",
@@ -202,11 +202,11 @@
   },
   "activities": {
     "meta": {
-      "title": "Activités, Bien-être & Excursions | Cedar Retreat Nanyuki",
+      "title": "Activités, Bien-être & Excursions | Anderson Gardens Nanyuki",
       "description": "Découvrez les programmes de remise en forme, l’hydrothérapie, les clubs sociaux, les espaces familiaux et les excursions faune autour de Nanyuki."
     },
     "headerTitle": "Activités, Bien-être & Découvertes",
-    "headerLead": "Ce qui distingue Cedar Retreat est sa volonté d’offrir un véritable art de vivre où bien-être, amitié, sécurité et sens animent le quotidien.",
+    "headerLead": "Ce qui distingue Anderson Gardens est sa volonté d’offrir un véritable art de vivre où bien-être, amitié, sécurité et sens animent le quotidien.",
     "everydayHeading": "Bien-être, vie sociale et quotidien",
     "everydayCopy": "Qu’il s’agisse d’une promenade matinale dans les jardins, d’un déjeuner entre amis, d’un moment au bord de la piscine chauffée ou d’ateliers animés par les résidents, chaque journée invite à vivre pleinement.",
     "poolTitle": "Piscine chauffée & Programmes de bien-être",
@@ -228,8 +228,8 @@
   },
   "resources": {
     "meta": {
-      "title": "Ressources & Guide famille | Cedar Retreat Nanyuki",
-      "description": "Informations pratiques sur le bien-être, les partenariats médicaux, les liaisons via l’aérodrome de Nanyuki, l’accueil des familles et la FAQ de Cedar Retreat Nanyuki."
+      "title": "Ressources & Guide famille | Anderson Gardens Nanyuki",
+      "description": "Informations pratiques sur le bien-être, les partenariats médicaux, les liaisons via l’aérodrome de Nanyuki, l’accueil des familles et la FAQ de Anderson Gardens Nanyuki."
     },
     "headerTitle": "Ressources & Guide pour les familles",
     "headerLead": "Informations pratiques pour les futurs résidents et pour les enfants adultes organisant une visite ou une installation depuis Nairobi ou l’étranger.",
@@ -253,8 +253,8 @@
     "emailLabel": "Écrire à {{email}}",
     "faqs": [
       {
-        "question": "Quels types d’hébergement propose Cedar Retreat Nanyuki ?",
-        "answer": "Cedar Retreat propose des résidences privées soigneusement conçues : Cottages Suite Individuelle, Cottages Une Chambre et Cottages Rondavel Signature, tous intégrés dans des jardins matures avec services personnalisés."
+        "question": "Quels types d’hébergement propose Anderson Gardens Nanyuki ?",
+        "answer": "Anderson Gardens propose des résidences privées soigneusement conçues : Cottages Suite Individuelle, Cottages Une Chambre et Cottages Rondavel Signature, tous intégrés dans des jardins matures avec services personnalisés."
       },
       {
         "question": "Quels services de bien-être et de santé sont disponibles sur place ?",
@@ -262,7 +262,7 @@
       },
       {
         "question": "La famille et les petits-enfants peuvent-ils séjourner sur place ?",
-        "answer": "Oui. La famille est au cœur de Cedar Retreat. Des hébergements dédiés permettent aux enfants, petits-enfants et amis de séjourner confortablement au domaine, avec aires de jeux et espaces de convivialité."
+        "answer": "Oui. La famille est au cœur de Anderson Gardens. Des hébergements dédiés permettent aux enfants, petits-enfants et amis de séjourner confortablement au domaine, avec aires de jeux et espaces de convivialité."
       },
       {
         "question": "Que peut-on faire à Nanyuki et dans les environs ?",
@@ -287,6 +287,10 @@
           {
             "label": "Kenya eFNS : Informations sur l’immigration",
             "href": "https://fns.immigration.go.ke/infopack/permits/"
+          },
+          {
+            "label": "Besoin d’aide pour votre statut migratoire ? Demander une assistance",
+            "href": "/immigration-assistance"
           }
         ],
         "cta": {
@@ -296,11 +300,11 @@
       },
       {
         "question": "Que se passe-t-il si mon état de santé se dégrade ?",
-        "answer": "Cedar Retreat est conçu autour de la vie autonome, du confort et du bien-être. Toutefois, la résidence autonome diffère des soins infirmiers résidentiels ou d’une prise en charge hospitalière.\n\nAvant de vous installer, nous invitons les futurs résidents à échanger avec notre équipe sur leurs besoins de santé afin de comprendre les dispositifs d’accompagnement disponibles, les prestataires médicaux externes, les procédures d’urgence et les frais éventuels.\n\nLes résidents doivent également conserver un accès à des soins médicaux adaptés et à des contacts d’urgence."
+        "answer": "Anderson Gardens est conçu autour de la vie autonome, du confort et du bien-être. Toutefois, la résidence autonome diffère des soins infirmiers résidentiels ou d’une prise en charge hospitalière.\n\nAvant de vous installer, nous invitons les futurs résidents à échanger avec notre équipe sur leurs besoins de santé afin de comprendre les dispositifs d’accompagnement disponibles, les prestataires médicaux externes, les procédures d’urgence et les frais éventuels.\n\nLes résidents doivent également conserver un accès à des soins médicaux adaptés et à des contacts d’urgence."
       },
       {
         "question": "Mon assurance me couvrira-t-elle ?",
-        "answer": "Les polices d’assurance varient, en particulier pour les séjours de longue durée hors de votre pays d’origine.\n\nNous vous recommandons de contacter votre assureur avant votre installation pour confirmer par écrit que votre contrat couvre :\n• Le séjour de longue durée au Kenya.\n• Les soins médicaux courants et d’urgence.\n• L’hospitalisation et les soins spécialisés.\n• L’évacuation médicale et le rapatriement, le cas échéant.\n\nCedar Retreat peut vous éclairer sur les modalités d’hébergement, mais l’éligibilité et la couverture doivent être confirmées directement auprès de votre assureur."
+        "answer": "Les polices d’assurance varient, en particulier pour les séjours de longue durée hors de votre pays d’origine.\n\nNous vous recommandons de contacter votre assureur avant votre installation pour confirmer par écrit que votre contrat couvre :\n• Le séjour de longue durée au Kenya.\n• Les soins médicaux courants et d’urgence.\n• L’hospitalisation et les soins spécialisés.\n• L’évacuation médicale et le rapatriement, le cas échéant.\n\nAnderson Gardens peut vous éclairer sur les modalités d’hébergement, mais l’éligibilité et la couverture doivent être confirmées directement auprès de votre assureur."
       },
       {
         "question": "Que comprennent les frais mensuels ?",
@@ -308,35 +312,35 @@
       },
       {
         "question": "La propriété est-elle accessible aux personnes à mobilité réduite ?",
-        "answer": "Cedar Retreat vise à offrir un cadre de vie confortable aux seniors attachés à leur autonomie.\n\nL’accessibilité peut varier selon les cottages et les espaces communs. Nous vous encourageons à organiser une visite sur place pour évaluer les allées, marches, entrées, salles de bains et autres aménagements utiles à votre mobilité.\n\nSi des adaptations sont nécessaires, elles doivent être discutées avec notre équipe avant de confirmer votre logement."
+        "answer": "Anderson Gardens vise à offrir un cadre de vie confortable aux seniors attachés à leur autonomie.\n\nL’accessibilité peut varier selon les cottages et les espaces communs. Nous vous encourageons à organiser une visite sur place pour évaluer les allées, marches, entrées, salles de bains et autres aménagements utiles à votre mobilité.\n\nSi des adaptations sont nécessaires, elles doivent être discutées avec notre équipe avant de confirmer votre logement."
       },
       {
         "question": "Comment se déroulent les visites familiales ?",
-        "answer": "Les liens familiaux occupent une place essentielle à Cedar Retreat.\n\nLa communauté dispose d’hébergements dédiés aux familles, permettant aux enfants, petits-enfants et amis de séjourner sur place.\n\nCes hébergements sont soumis aux disponibilités et aux modalités de réservation. Les tarifs applicables et les règles d’accueil des visiteurs peuvent être confirmés avec notre équipe avant l’arrivée."
+        "answer": "Les liens familiaux occupent une place essentielle à Anderson Gardens.\n\nLa communauté dispose d’hébergements dédiés aux familles, permettant aux enfants, petits-enfants et amis de séjourner sur place.\n\nCes hébergements sont soumis aux disponibilités et aux modalités de réservation. Les tarifs applicables et les règles d’accueil des visiteurs peuvent être confirmés avec notre équipe avant l’arrivée."
       },
       {
         "question": "Que se passe-t-il si mes besoins évoluent ?",
-        "answer": "Cedar Retreat est pensé pour une vie autonome, où chaque résident préserve son intimité, son indépendance et son rythme quotidien.\n\nSi votre santé, votre mobilité ou vos besoins d’accompagnement évoluent, nous vous encourageons, vous et votre famille, à en discuter avec notre direction.\n\nEnsemble, nous examinerons les solutions disponibles pour déterminer si la résidence reste adaptée à vos besoins. Cedar Retreat ne remplace pas un établissement médicalisé ou de soins infirmiers spécialisés."
+        "answer": "Anderson Gardens est pensé pour une vie autonome, où chaque résident préserve son intimité, son indépendance et son rythme quotidien.\n\nSi votre santé, votre mobilité ou vos besoins d’accompagnement évoluent, nous vous encourageons, vous et votre famille, à en discuter avec notre direction.\n\nEnsemble, nous examinerons les solutions disponibles pour déterminer si la résidence reste adaptée à vos besoins. Anderson Gardens ne remplace pas un établissement médicalisé ou de soins infirmiers spécialisés."
       },
       {
         "question": "La vie quotidienne est-elle sûre et fiable ?",
-        "answer": "Cedar Retreat s’engage à offrir un environnement résidentiel géré avec rigueur où chacun profite de son confort, de son intimité et d’une réelle tranquillité d’esprit.\n\nLes futurs résidents sont invités à se renseigner sur la sécurité du site, la gestion sur place, les procédures d’accès, l’eau et l’électricité, la connexion internet, les dispositifs d’urgence et les plans de continuité.\n\nCes éléments peuvent être présentés et démontrés lors d’une visite sur place."
+        "answer": "Anderson Gardens s’engage à offrir un environnement résidentiel géré avec rigueur où chacun profite de son confort, de son intimité et d’une réelle tranquillité d’esprit.\n\nLes futurs résidents sont invités à se renseigner sur la sécurité du site, la gestion sur place, les procédures d’accès, l’eau et l’électricité, la connexion internet, les dispositifs d’urgence et les plans de continuité.\n\nCes éléments peuvent être présentés et démontrés lors d’une visite sur place."
       }
     ],
     "privacyHeading": "Confidentialité & Standards d’accueil",
-    "privacyCopy": "Cedar Retreat Nanyuki respecte la vie privée et la dignité de chaque résident et de sa famille. Les informations saisies dans le formulaire de visite servent uniquement à organiser votre accueil ; merci de ne pas mentionner de données médicales confidentielles en ligne."
+    "privacyCopy": "Anderson Gardens Nanyuki respecte la vie privée et la dignité de chaque résident et de sa famille. Les informations saisies dans le formulaire de visite servent uniquement à organiser votre accueil ; merci de ne pas mentionner de données médicales confidentielles en ligne."
   },
   "immigrationHelp": {
     "meta": {
-      "title": "Aide à l’immigration | Cedar Retreat Nanyuki",
+      "title": "Aide à l’immigration | Anderson Gardens Nanyuki",
       "description": "Demandez une aide facultative pour votre statut d’immigration, visa ou permis de résidence au Kenya. Vos informations peuvent être transmises à un conseil juridique indépendant ; des frais peuvent s’appliquer."
     },
     "headerTitle": "Aide à l’immigration",
     "headerLead": "Un soutien facultatif pour les personnes qui souhaitent s’installer au Kenya et ne savent pas quel visa ou permis de résidence leur convient.",
     "backLink": "← Retour aux questions fréquentes",
     "noticeTitle": "À lire avant l’envoi",
-    "noticeBody1": "Ces informations peuvent être traitées par un conseil juridique indépendant, qui est un tiers et ne fait pas partie de Cedar Retreat Nanyuki. Ses services peuvent être soumis à des frais, qu’il vous expliquera directement avant le début de toute démarche.",
-    "noticeBody2": "Cedar Retreat ne fournit pas de conseils juridiques ou en matière d’immigration, et l’utilisation de ce formulaire ne vous oblige ni à faire appel au conseil ni à vous installer à Cedar Retreat.",
+    "noticeBody1": "Ces informations peuvent être traitées par un conseil juridique indépendant, qui est un tiers et ne fait pas partie de Anderson Gardens Nanyuki. Ses services peuvent être soumis à des frais, qu’il vous expliquera directement avant le début de toute démarche.",
+    "noticeBody2": "Anderson Gardens ne fournit pas de conseils juridiques ou en matière d’immigration, et l’utilisation de ce formulaire ne vous oblige ni à faire appel au conseil ni à vous installer à Anderson Gardens.",
     "nextTitle": "Et ensuite ?",
     "nextBody": "Votre demande est transmise à notre équipe. Avec votre consentement, elle est communiquée au conseil, qui vous contactera à l’aide des coordonnées que vous indiquez.",
     "formTitle": "Parlez-nous de votre situation",
@@ -372,26 +376,26 @@
     "stayUnsure": "Pas encore décidé",
     "situationLabel": "Décrivez votre situation",
     "situationPlaceholder": "Indiquez ce pour quoi vous avez besoin d’aide (choix du permis, renouvellements, personnes à charge, etc.). N’indiquez pas de numéro de passeport ni de pièce d’identité.",
-    "consentLabel": "Je comprends que Cedar Retreat Nanyuki peut transmettre les informations que je fournis à un conseil juridique ou en immigration indépendant (un tiers) afin qu’il me contacte, que Cedar Retreat ne fournit pas de conseils juridiques et que ce conseil peut facturer ses services.",
+    "consentLabel": "Je comprends que Anderson Gardens Nanyuki peut transmettre les informations que je fournis à un conseil juridique ou en immigration indépendant (un tiers) afin qu’il me contacte, que Anderson Gardens ne fournit pas de conseils juridiques et que ce conseil peut facturer ses services.",
     "optional": "Facultatif",
     "submit": "Demander une aide à l’immigration",
     "submitting": "Envoi…",
-    "note": "Votre demande sera envoyée à Cedar Retreat Nanyuki. N’indiquez ni numéro de passeport ou de pièce d’identité, ni détails de santé privés.",
+    "note": "Votre demande sera envoyée à Anderson Gardens Nanyuki. N’indiquez ni numéro de passeport ou de pièce d’identité, ni détails de santé privés.",
     "successNote": "Merci. Votre demande a bien été envoyée et nous vous répondrons rapidement.",
     "errorNote": "Nous n’avons pas pu envoyer votre demande. Veuillez réessayer ou nous contacter par téléphone ou par e-mail."
   },
   "media": {
     "meta": {
-      "title": "Photos & Vidéos | Cedar Retreat Nanyuki – Retirement Living",
-      "description": "Visionnez les photos et visites vidéo de Cedar Retreat Nanyuki : cottages, vérandas, salles de bains et jardins paisibles au pied du mont Kenya."
+      "title": "Photos & Vidéos | Anderson Gardens Nanyuki – Retirement Living",
+      "description": "Visionnez les photos et visites vidéo de Anderson Gardens Nanyuki : cottages, vérandas, salles de bains et jardins paisibles au pied du mont Kenya."
     },
     "headerTitle": "Photos & Visites Vidéo",
-    "headerLead": "Découvrez Cedar Retreat Nanyuki en images — particulièrement utile pour les familles qui préparent une visite depuis Nairobi ou l’étranger.",
+    "headerLead": "Découvrez Anderson Gardens Nanyuki en images — particulièrement utile pour les familles qui préparent une visite depuis Nairobi ou l’étranger.",
     "videosHeading": "Visites vidéo",
-    "videosIntro": "Parcourez les jardins, les vérandas et les résidences de Cedar Retreat Nanyuki.",
+    "videosIntro": "Parcourez les jardins, les vérandas et les résidences de Anderson Gardens Nanyuki.",
     "videoFallback": "Votre navigateur ne prend pas en charge la lecture vidéo.",
-    "video1Title": "Aperçu de Cedar Retreat",
-    "video2Title": "Autre vue de Cedar Retreat",
+    "video1Title": "Aperçu de Anderson Gardens",
+    "video2Title": "Autre vue de Anderson Gardens",
     "galleryHeading": "Galerie photo",
     "galleryIntro": "Cliquez sur une photographie pour l’afficher en grand format.",
     "viewLarger": "Agrandir l’image : {{title}}",
@@ -412,7 +416,7 @@
     },
     "photoAlts": {
       "hero": "Deux résidents échangeant avec convivialité sur une véranda de jardin",
-      "livingRoom": "Intérieur confortable de Cedar Retreat avec lit et coin salon",
+      "livingRoom": "Intérieur confortable de Anderson Gardens avec lit et coin salon",
       "sittingArea": "Pièce lumineuse dédiée à la détente",
       "bathroom": "Salle de bains spacieuse avec douche à l’italienne",
       "veranda": "Véranda ombragée bordant le jardin",
@@ -424,8 +428,8 @@
   },
   "contact": {
     "meta": {
-      "title": "Contact & Visite | Cedar Retreat Nanyuki – Retirement Living",
-      "description": "Contactez Cedar Retreat Nanyuki à info@cedarretreat.org ou au +254 185 424 632 pour tout renseignement ou pour organiser une visite."
+      "title": "Contact & Visite | Anderson Gardens Nanyuki – Retirement Living",
+      "description": "Contactez Anderson Gardens Nanyuki à info@cedarretreat.org ou au +254 185 424 632 pour tout renseignement ou pour organiser une visite."
     },
     "headerTitle": "Contact & Planifier une visite",
     "headerLead": "Que vous prépariez votre propre retraite ou celle d’un proche, contactez-nous par téléphone, e-mail ou WhatsApp.",
@@ -447,5 +451,48 @@
     "title": "Page introuvable",
     "description": "La page que vous recherchez n’existe pas ou a été déplacée.",
     "goHome": "Retour à l’accueil"
+  },
+  "immigration": {
+    "meta": {
+      "title": "Assistance Immigration | Anderson Gardens Nanyuki – Retirement Living",
+      "description": "Demandez un accompagnement juridique tiers concernant les visas kényans, le permis de classe K et les options de résidence pour Anderson Gardens Nanyuki."
+    },
+    "headerTitle": "Assistance Immigration & Résidence",
+    "headerLead": "Si vous avez besoin d’aide concernant les visas kényans, le permis de résident ordinaire de classe K ou votre statut de séjour, partagez vos informations ci-dessous.",
+    "infoHeading": "Fonctionnement de ce service d’aide",
+    "infoP1": "S’installer au Kenya implique de choisir le visa ou le permis de séjour adapté à votre nationalité, votre âge, vos revenus et la durée prévue de votre séjour.",
+    "infoP2": "En remplissant ce formulaire, notre équipe peut vous mettre en relation avec un conseil juridique indépendant familier des démarches de résidence au Kenya.",
+    "disclosureTitle": "Conseil juridique tiers & Honoraires :",
+    "disclosureBody": "Veuillez noter que les informations transmises via ce formulaire peuvent être traitées par un conseil juridique tiers indépendant et peuvent être soumises à des honoraires distincts.",
+    "backToFaqs": "Retour aux questions fréquentes",
+    "formTitle": "Demande sur votre statut migratoire",
+    "formSubtitle": "Décrivez votre situation actuelle et votre projet.",
+    "nameLabel": "Votre nom complet",
+    "emailLabel": "Votre adresse e-mail",
+    "phoneLabel": "Votre numéro de téléphone ou WhatsApp",
+    "nationalityLabel": "Nationalité / Pays du passeport",
+    "nationalityPlaceholder": "ex. Française, Suisse, Belge",
+    "statusLabel": "Statut migratoire actuel au Kenya",
+    "selectOption": "Sélectionner une option",
+    "statusAbroad": "Projet d’installation depuis l’étranger",
+    "statusVisitor": "Actuellement au Kenya avec un visa visiteur / eTA",
+    "statusPermit": "Titulaire d’un permis ou passeport de séjour kényan",
+    "statusCitizen": "Citoyen kényan ou résident permanent",
+    "statusUnsure": "Incertain — besoin de conseils",
+    "stayLabel": "Durée de séjour envisagée",
+    "stayShort": "Séjours de courte durée ou saisonniers",
+    "stayMedium": "1 à 3 ans",
+    "stayLong": "Retraite à long terme ou permanente",
+    "permitLabel": "Permis ou option de résidence envisagé",
+    "permitClassK": "Permis de résident ordinaire de classe K",
+    "permitDependant": "Pass personne à charge ou familial",
+    "permitVisitor": "Prolongation visa visiteur / eTA",
+    "permitAssessment": "Incertain — demander une évaluation juridique",
+    "notesLabel": "Précisions ou questions complémentaires",
+    "notesPlaceholder": "Indiquez tout contexte utile ou vos questions pour le conseil juridique",
+    "consentLabel": "Je comprends que ma demande peut être traitée par un conseil juridique tiers et être soumise à des honoraires distincts.",
+    "submit": "Demander une assistance immigration",
+    "formNote": "Votre demande est transmise pour examen. Merci de ne pas communiquer de numéro de passeport à ce stade.",
+    "successNote": "Votre demande d’assistance immigration a bien été envoyée."
   }
 }
