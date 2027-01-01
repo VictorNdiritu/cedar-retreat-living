@@ -14,7 +14,7 @@
     "languageLabel": "Sprache"
   },
   "footer": {
-    "aboutBlurb": "Anderson Gardens Nanyuki ist eine private Luxus-Seniorenresidenz am Fuße des Mount Kenya, sorgfältig gestaltet für aktive Menschen, die Komfort, Selbstbestimmung, Wohlbefinden und echte Gemeinschaft schätzen.",
+    "aboutBlurb": "Anderson Gardens ist eine private Luxus-Seniorenresidenz am Fuße des Mount Kenya, sorgfältig gestaltet für aktive Menschen, die Komfort, Selbstbestimmung, Wohlbefinden und echte Gemeinschaft schätzen.",
     "addressHeading": "Adresse & Kontakt",
     "addressLine": "Nanyuki, Laikipia County, Kenia",
     "mapLink": "Nanyuki auf Google Maps ansehen",
@@ -23,11 +23,11 @@
     "faqs": "Häufige Fragen",
     "guide": "Besuchs- & Umzugsratgeber",
     "privacy": "Datenschutz & Standards",
-    "copyright": "© {{year}} Anderson Gardens Nanyuki – Retirement Living. Gut im Ruhestand leben. Am Mount Kenya.",
+    "copyright": "© {{year}} Anderson Gardens – Retirement Living. Gut im Ruhestand leben. Am Mount Kenya.",
     "backToTop": "Nach oben"
   },
   "visitForm": {
-    "defaultHeading": "Besuch im Anderson Gardens Nanyuki planen",
+    "defaultHeading": "Besuch im Anderson Gardens planen",
     "defaultDescription": "Ob Sie Anderson Gardens für sich selbst oder für Ihre Eltern in Betracht ziehen – unser Team freut sich auf persönliche Besuche und ruhige Gespräche.",
     "telLabel": "Telefon & WhatsApp",
     "emailLabel": "E-Mail",
@@ -52,10 +52,10 @@
     "messagePlaceholder": "Ihre Fragen, Wunschtermine oder bevorzugte Wohnform",
     "submit": "Besuchsanfrage senden",
     "submitting": "Wird gesendet…",
-    "note": "Ihre Anfrage wird an Anderson Gardens Nanyuki gesendet. Bitte geben Sie keine vertraulichen Gesundheitsdaten an.",
+    "note": "Ihre Anfrage wird an Anderson Gardens gesendet. Bitte geben Sie keine vertraulichen Gesundheitsdaten an.",
     "successNote": "Ihre Besuchsanfrage wurde erfolgreich übermittelt.",
     "errorNote": "Ihre Anfrage konnte gerade nicht gesendet werden. Bitte versuchen Sie es erneut oder kontaktieren Sie uns telefonisch bzw. per E-Mail.",
-    "waGreeting": "Guten Tag Anderson Gardens Nanyuki, ich möchte gerne einen Besuch vereinbaren.",
+    "waGreeting": "Guten Tag Anderson Gardens, ich möchte gerne einen Besuch vereinbaren.",
     "waName": "Name: {{name}}",
     "waPhone": "Telefon: {{phone}}",
     "waFor": "Anfrage für: {{forWho}}",
@@ -64,20 +64,20 @@
   },
   "home": {
     "meta": {
-      "title": "Anderson Gardens Nanyuki – Retirement Living | Gut leben am Mount Kenya",
-      "description": "Willkommen im Anderson Gardens Nanyuki, einer privaten Luxus-Ruhestandsgemeinschaft am Mount Kenya für aktive Erwachsene mit Fokus auf Komfort, Selbstständigkeit und Wohlbefinden."
+      "title": "Anderson Gardens – Retirement Living | Gut leben am Mount Kenya",
+      "description": "Willkommen im Anderson Gardens, einer privaten Luxus-Ruhestandsgemeinschaft am Mount Kenya für aktive Erwachsene mit Fokus auf Komfort, Selbstständigkeit und Wohlbefinden."
     },
-    "heroTitle": "Anderson Gardens Nanyuki",
+    "heroTitle": "Anderson Gardens",
     "heroTagline": "Gut im Ruhestand leben. Voll und ganz. Am Mount Kenya.",
-    "heroCopy": "Willkommen im Anderson Gardens Nanyuki, einer privaten Luxus-Seniorengemeinschaft für aktive Menschen, die Komfort, Unabhängigkeit, Gesundheit und echte Begegnungen in einer der schönsten Regionen Afrikas suchen.",
+    "heroCopy": "Willkommen im Anderson Gardens, einer privaten Luxus-Seniorengemeinschaft für aktive Menschen, die Komfort, Unabhängigkeit, Gesundheit und echte Begegnungen in einer der schönsten Regionen Afrikas suchen.",
     "heroExplore": "Wohnformen entdecken",
     "welcomeHeading": "Kein klassisches Altersheim. Ein Ort zum Aufblühen.",
     "welcomeP1": "Eingebettet in die ruhige Landschaft von Nanyuki vor der eindrucksvollen Kulisse des Mount Kenya verbindet Anderson Gardens Natur, Gastfreundschaft, Wellness und Gemeinschaft zu einem erfüllenden Lebensabschnitt.",
     "welcomeP2": "Die Bewohner genießen die Ruhe und Sicherheit einer professionell geführten Anlage und bewahren zugleich die Privatsphäre und Würde ihres eigenen Hauses – umgeben von gewachsenen Gärten, heimischen Bäumen und weiten Grünflächen.",
     "welcomeLink": "Mehr über das Leben in Nanyuki",
-    "verandaCaption": "Schattige Veranda an den gepflegten Gärten von Anderson Gardens Nanyuki",
+    "verandaCaption": "Schattige Veranda an den gepflegten Gärten von Anderson Gardens",
     "quote": "„Im Anderson Gardens wird der Ruhestand als Zeit der Freiheit, Entdeckung und persönlichen Erfüllung neu gedacht – wo Selbstständigkeit geschätzt, Gesundheit gefördert und jeder Tag aktiv genossen wird.“",
-    "quoteCite": "Anderson Gardens Nanyuki – Retirement Living",
+    "quoteCite": "Anderson Gardens – Retirement Living",
     "residencesHeading": "Residenzen für selbstbestimmtes Wohnen",
     "residencesIntro": "Jede Unterkunft fügt sich harmonisch in die Natur ein und bietet modernen Komfort, Sicherheit und individuellen Service.",
     "residences": {
@@ -91,7 +91,7 @@
       "guestDesc": "Private Gästesuiten, damit Kinder, Enkel und Freunde komfortabel vor Ort übernachten können."
     },
     "residencesLink": "Details & Ausstattung der Cottages ansehen",
-    "livingRoomCaption": "Heller Wohnbereich im Anderson Gardens Nanyuki",
+    "livingRoomCaption": "Heller Wohnbereich im Anderson Gardens",
     "wellnessFamilyHeading": "Gesundheit, Pflege und Familie im Mittelpunkt",
     "wellnessTitle": "Wellness & Medizinische Versorgung",
     "wellnessCopy": "Im Anderson Gardens dreht sich alles um Wohlbefinden: Ein beheizter Swimmingpool für Entspannung, Hydrotherapie und gelenkschonende Bewegung ergänzt ein umfassendes Wellness-Zentrum mit Physiotherapie, Fitnessprogrammen, Mobilitätsunterstützung, Massagen, Gesundheitsbildung und Prävention. Regelmäßige Gesundheitschecks und Notfallpartnerschaften bieten verlässliche Sicherheit.",
@@ -104,11 +104,11 @@
   },
   "about": {
     "meta": {
-      "title": "Über uns | Anderson Gardens Nanyuki – Retirement Living",
-      "description": "Erfahren Sie mehr über Anderson Gardens Nanyuki – eine private Luxus-Seniorenresidenz am Mount Kenya mit Natur, Gastfreundschaft, Wellness und internationaler Atmosphäre."
+      "title": "Über uns | Anderson Gardens – Retirement Living",
+      "description": "Erfahren Sie mehr über Anderson Gardens – eine private Luxus-Seniorenresidenz am Mount Kenya mit Natur, Gastfreundschaft, Wellness und internationaler Atmosphäre."
     },
     "headerTitle": "Gut im Ruhestand leben. Voll und ganz. Am Mount Kenya.",
-    "headerLead": "Willkommen im Anderson Gardens Nanyuki, einer privaten Luxus-Ruhestandsgemeinschaft für aktive Menschen mit Anspruch auf Komfort, Selbstständigkeit, Gesundheit und Gemeinschaft.",
+    "headerLead": "Willkommen im Anderson Gardens, einer privaten Luxus-Ruhestandsgemeinschaft für aktive Menschen mit Anspruch auf Komfort, Selbstständigkeit, Gesundheit und Gemeinschaft.",
     "storyHeading": "Kein klassisches Altersheim.",
     "storyP1": "Es ist ein Ort, an dem Selbstständigkeit gefeiert, Wohlbefinden gefördert wird und jeder Tag neue Möglichkeiten für Begegnungen, Entdeckungen und Lebensfreude bietet.",
     "storyP2": "Im Anderson Gardens wird der Ruhestand als Zeit der Freiheit und persönlichen Entfaltung neu definiert. Bewohner genießen die Geborgenheit einer professionell geführten Gemeinschaft bei voller Privatsphäre im eigenen Cottage, umgeben von Gärten, alten Bäumen und offenen Grünflächen.",
@@ -120,7 +120,7 @@
     "accessTitle": "Anbindung an Nairobi und weltweit",
     "accessCopy": "Auch die Erreichbarkeit überzeugt: Der Flugplatz Nanyuki bietet bequeme Verbindungen nach Nairobi und darüber hinaus, während die internationalen Flughäfen Nairobis weltweite Reisen ermöglichen. So bleiben Sie für Familie aus dem Ausland und eigene Reisen stets bestens angebunden.",
     "pillarsHeading": "Ein Lebensstil, nicht nur eine Unterkunft",
-    "pillarsIntro": "Anderson Gardens Nanyuki – Retirement Living ist ein Ort der Zugehörigkeit und Lebensqualität – um einen der schönsten Lebensabschnitte in Sicherheit, Freundschaft und vor der Kulisse des Mount Kenya zu genießen.",
+    "pillarsIntro": "Anderson Gardens – Retirement Living ist ein Ort der Zugehörigkeit und Lebensqualität – um einen der schönsten Lebensabschnitte in Sicherheit, Freundschaft und vor der Kulisse des Mount Kenya zu genießen.",
     "pillar1Title": "Selbstständigkeit & Privatsphäre",
     "pillar1Copy": "Professionell betreute Sicherheit bei voller Wahrung Ihrer persönlichen Privatsphäre und Würde.",
     "pillar2Title": "Medizinische Verlässlichkeit",
@@ -130,8 +130,8 @@
   },
   "living": {
     "meta": {
-      "title": "Wohnen & Wellness | Anderson Gardens Nanyuki",
-      "description": "Entdecken Sie Single Ensuite Cottages, One-Bedroom Cottages, Signature Rondavel Cottages, Familiensuiten, beheizten Pool und Pflegeangebot im Anderson Gardens Nanyuki."
+      "title": "Wohnen & Wellness | Anderson Gardens",
+      "description": "Entdecken Sie Single Ensuite Cottages, One-Bedroom Cottages, Signature Rondavel Cottages, Familiensuiten, beheizten Pool und Pflegeangebot im Anderson Gardens."
     },
     "headerTitle": "Wohnformen & Residenzen",
     "headerLead": "Unsere durchdachten Residenzen bieten Komfort, Bequemlichkeit und Sicherheit für ein selbstbestimmtes Leben inmitten gepflegter Gärten.",
@@ -202,7 +202,7 @@
   },
   "activities": {
     "meta": {
-      "title": "Aktivitäten, Wellness & Ausflüge | Anderson Gardens Nanyuki",
+      "title": "Aktivitäten, Wellness & Ausflüge | Anderson Gardens",
       "description": "Entdecken Sie Fitnessprogramme, Hydrotherapie, Clubs, Familienangebote und Safari-Ausflüge rund um Nanyuki und den Mount Kenya."
     },
     "headerTitle": "Aktivitäten, Wellness & Entdeckungen",
@@ -228,7 +228,7 @@
   },
   "resources": {
     "meta": {
-      "title": "Ratgeber & Informationen | Anderson Gardens Nanyuki",
+      "title": "Ratgeber & Informationen | Anderson Gardens",
       "description": "Praktische Infos zu Wellness, medizinischen Partnerschaften, Anreise über den Flugplatz Nanyuki, Gästeunterkünften und häufigen Fragen."
     },
     "headerTitle": "Ratgeber & Familieninformationen",
@@ -253,7 +253,7 @@
     "emailLabel": "E-Mail an {{email}}",
     "faqs": [
       {
-        "question": "Welche Wohnformen bietet Anderson Gardens Nanyuki?",
+        "question": "Welche Wohnformen bietet Anderson Gardens?",
         "answer": "Anderson Gardens bietet Single Ensuite Cottages, One-Bedroom Cottages und Signature Rondavel Cottages – alle eingebettet in gepflegte Gärten mit modernen Annehmlichkeiten und individuellem Service."
       },
       {
@@ -328,18 +328,18 @@
       }
     ],
     "privacyHeading": "Datenschutz & Anfragestandards",
-    "privacyCopy": "Anderson Gardens Nanyuki achtet die Privatsphäre und Würde jedes Bewohners und jeder Familie. Ihre Angaben im Besuchsformular dienen ausschließlich zur Terminvereinbarung und Beantwortung Ihrer Fragen."
+    "privacyCopy": "Anderson Gardens achtet die Privatsphäre und Würde jedes Bewohners und jeder Familie. Ihre Angaben im Besuchsformular dienen ausschließlich zur Terminvereinbarung und Beantwortung Ihrer Fragen."
   },
   "immigrationHelp": {
     "meta": {
-      "title": "Hilfe bei Einreise und Aufenthalt | Anderson Gardens Nanyuki",
+      "title": "Hilfe bei Einreise und Aufenthalt | Anderson Gardens",
       "description": "Fordern Sie optionale Unterstützung zu Ihrem Aufenthaltsstatus, Visum oder Aufenthaltstitel in Kenia an. Ihre Angaben können an eine unabhängige Rechtsberatung weitergegeben werden; es können Gebühren anfallen."
     },
     "headerTitle": "Hilfe bei Einreise und Aufenthalt",
     "headerLead": "Optionale Unterstützung für alle, die in Kenia leben möchten und nicht wissen, welches Visum oder welcher Aufenthaltstitel für sie gilt.",
     "backLink": "← Zurück zu den FAQs",
     "noticeTitle": "Bitte vor dem Absenden lesen",
-    "noticeBody1": "Diese Angaben können von einer unabhängigen Rechtsberatung bearbeitet werden, die ein Dritter und nicht Teil von Anderson Gardens Nanyuki ist. Für deren Leistungen können Gebühren anfallen, die Ihnen direkt vor Beginn jeder Tätigkeit erläutert werden.",
+    "noticeBody1": "Diese Angaben können von einer unabhängigen Rechtsberatung bearbeitet werden, die ein Dritter und nicht Teil von Anderson Gardens ist. Für deren Leistungen können Gebühren anfallen, die Ihnen direkt vor Beginn jeder Tätigkeit erläutert werden.",
     "noticeBody2": "Anderson Gardens erteilt keine Rechts- oder Einwanderungsberatung. Die Nutzung dieses Formulars verpflichtet Sie weder zur Beauftragung der Rechtsberatung noch zu einem Umzug nach Anderson Gardens.",
     "nextTitle": "Wie es weitergeht",
     "nextBody": "Ihre Anfrage geht an unser Team. Mit Ihrer Einwilligung wird sie an die Rechtsberatung weitergeleitet, die Sie über die von Ihnen angegebenen Kontaktdaten kontaktiert.",
@@ -376,23 +376,23 @@
     "stayUnsure": "Noch nicht entschieden",
     "situationLabel": "Beschreiben Sie Ihre Situation",
     "situationPlaceholder": "Teilen Sie uns mit, wobei Sie Hilfe benötigen, z. B. Wahl des Titels, Verlängerungen, Angehörige. Bitte geben Sie keine Pass- oder Ausweisnummern an.",
-    "consentLabel": "Ich verstehe, dass Anderson Gardens Nanyuki meine Angaben an eine unabhängige Rechts- oder Einwanderungsberatung (Dritter) weitergeben darf, damit diese mich kontaktiert, dass Anderson Gardens keine Rechtsberatung erteilt und dass die Beratung für ihre Leistungen Gebühren verlangen kann.",
+    "consentLabel": "Ich verstehe, dass Anderson Gardens meine Angaben an eine unabhängige Rechts- oder Einwanderungsberatung (Dritter) weitergeben darf, damit diese mich kontaktiert, dass Anderson Gardens keine Rechtsberatung erteilt und dass die Beratung für ihre Leistungen Gebühren verlangen kann.",
     "optional": "Optional",
     "submit": "Hilfe anfordern",
     "submitting": "Wird gesendet…",
-    "note": "Ihre Anfrage wird an Anderson Gardens Nanyuki gesendet. Bitte geben Sie keine Pass- oder Ausweisnummern und keine privaten Gesundheitsdaten an.",
+    "note": "Ihre Anfrage wird an Anderson Gardens gesendet. Bitte geben Sie keine Pass- oder Ausweisnummern und keine privaten Gesundheitsdaten an.",
     "successNote": "Vielen Dank. Ihre Anfrage wurde übermittelt, wir melden uns in Kürze.",
     "errorNote": "Ihre Anfrage konnte gerade nicht gesendet werden. Bitte versuchen Sie es erneut oder kontaktieren Sie uns telefonisch oder per E-Mail."
   },
   "media": {
     "meta": {
-      "title": "Fotos & Videos | Anderson Gardens Nanyuki – Retirement Living",
-      "description": "Entdecken Sie Fotos und Videorundgänge von Anderson Gardens Nanyuki – Cottages, Veranden, Bäder und Gärten am Mount Kenya."
+      "title": "Fotos & Videos | Anderson Gardens – Retirement Living",
+      "description": "Entdecken Sie Fotos und Videorundgänge von Anderson Gardens – Cottages, Veranden, Bäder und Gärten am Mount Kenya."
     },
     "headerTitle": "Fotos & Videorundgänge",
-    "headerLead": "Lernen Sie Anderson Gardens Nanyuki kennen – ideal auch für Angehörige, die sich vorab aus Nairobi oder dem Ausland informieren.",
+    "headerLead": "Lernen Sie Anderson Gardens kennen – ideal auch für Angehörige, die sich vorab aus Nairobi oder dem Ausland informieren.",
     "videosHeading": "Videorundgänge",
-    "videosIntro": "Ein Rundgang durch die Gartenanlage, Veranden und Residenzen von Anderson Gardens Nanyuki.",
+    "videosIntro": "Ein Rundgang durch die Gartenanlage, Veranden und Residenzen von Anderson Gardens.",
     "videoFallback": "Ihr Browser unterstützt keine Videowiedergabe.",
     "video1Title": "Einblick in Anderson Gardens",
     "video2Title": "Weitere Ansichten von Anderson Gardens",
@@ -428,8 +428,8 @@
   },
   "contact": {
     "meta": {
-      "title": "Kontakt & Besuch | Anderson Gardens Nanyuki – Retirement Living",
-      "description": "Kontaktieren Sie Anderson Gardens Nanyuki unter info@cedarretreat.org oder +254 185 424 632 für Fragen oder eine Besichtigung."
+      "title": "Kontakt & Besuch | Anderson Gardens – Retirement Living",
+      "description": "Kontaktieren Sie Anderson Gardens unter info@cedarretreat.org oder +254 185 424 632 für Fragen oder eine Besichtigung."
     },
     "headerTitle": "Kontakt & Besuch planen",
     "headerLead": "Ob für Sie selbst oder für Ihre Eltern – erreichen Sie uns telefonisch, per E-Mail oder über WhatsApp.",
@@ -454,8 +454,8 @@
   },
   "immigration": {
     "meta": {
-      "title": "Einwanderungshilfe | Anderson Gardens Nanyuki – Retirement Living",
-      "description": "Fordern Sie rechtliche Orientierung durch Dritte zu Visa für Kenia, Class-K-Genehmigungen und Aufenthaltsoptionen für Anderson Gardens Nanyuki an."
+      "title": "Einwanderungshilfe | Anderson Gardens – Retirement Living",
+      "description": "Fordern Sie rechtliche Orientierung durch Dritte zu Visa für Kenia, Class-K-Genehmigungen und Aufenthaltsoptionen für Anderson Gardens an."
     },
     "headerTitle": "Hilfe zu Einwanderung & Aufenthalt",
     "headerLead": "Wenn Sie Unterstützung zu kenianischen Visa, dem Class K Ordinary Resident Permit oder Ihrem Aufenthaltsstatus benötigen, teilen Sie uns unten Ihre Angaben mit.",

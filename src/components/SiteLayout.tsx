@@ -100,9 +100,9 @@ export function SiteLayout({
           <a
             className="brand-link"
             href={buildLocalizedPath("/", activeLang)}
-            aria-label="Anderson Gardens Nanyuki"
+            aria-label="Anderson Gardens"
           >
-            <img className="brand-logo" src={cedarRetreatLogo} alt="Anderson Gardens Nanyuki" />
+            <img className="brand-logo" src={cedarRetreatLogo} alt="Anderson Gardens" />
           </a>
 
           <nav className="desktop-nav" aria-label="Main navigation">
@@ -154,7 +154,7 @@ export function SiteLayout({
               href={buildLocalizedPath("/", activeLang)}
               onClick={() => setMenuOpen(false)}
             >
-              <img className="brand-logo" src={cedarRetreatLogo} alt="Anderson Gardens Nanyuki" />
+              <img className="brand-logo" src={cedarRetreatLogo} alt="Anderson Gardens" />
             </a>
             <button
               type="button"
@@ -209,9 +209,9 @@ export function SiteLayout({
             <a
               className="footer-brand"
               href={buildLocalizedPath("/", activeLang)}
-              aria-label="Anderson Gardens Nanyuki"
+              aria-label="Anderson Gardens"
             >
-              <img src={cedarRetreatLogo} alt="Anderson Gardens Nanyuki" loading="lazy" />
+              <img src={cedarRetreatLogo} alt="Anderson Gardens" loading="lazy" />
             </a>
             <p className="footer-about-blurb">{t("footer.aboutBlurb")}</p>
           </div>

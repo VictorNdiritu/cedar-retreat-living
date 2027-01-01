@@ -93,7 +93,7 @@ export const cedarContact = {
 
 export const cedarFaqs = [
   {
-    question: "What accommodation options are available at Anderson Gardens Nanyuki?",
+    question: "What accommodation options are available at Anderson Gardens?",
     answer:
       "Anderson Gardens offers thoughtfully designed private residences including Single Ensuite Cottages, One-Bedroom Cottages, and Signature Rondavel Cottages—each blending into mature gardens and indigenous trees while providing modern comforts and personalized services.",
   },
